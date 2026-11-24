@@ -3099,6 +3099,2668 @@
     "amz": [4.6, 510, "2026-11-11"],
     "aud": [4.8, 147, "2026-11-11"]
    }
+  },
+  "the-warmth-of-other-suns-2010": {
+   "t": "The Warmth of Other Suns",
+   "y": 2010,
+   "by": "Isabel Wilkerson",
+   "g": "History",
+   "sum": "Isabel Wilkerson's sweeping chronicle of the Great Migration, told through the lives of three individuals who journeyed from the Jim Crow South to the North and West.",
+   "img": "b10129368",
+   "aw": ["National Book Critics Circle Award 2010"],
+   "ids": {
+    "gr": "8171378"
+   },
+   "s": {
+    "gr": [4.48, 123864, "2026-11-23"],
+    "amz": [4.8, 25403, "2026-11-23"],
+    "aud": [4.8, 14794, "2026-11-23"]
+   }
+  },
+  "the-new-jim-crow-2010": {
+   "t": "The New Jim Crow",
+   "y": 2010,
+   "by": "Michelle Alexander",
+   "g": "History / Social Science",
+   "sum": "Legal scholar Michelle Alexander examines how mass incarceration and the War on Drugs created a modern racial caste system in the United States.",
+   "img": "b14826736",
+   "ids": {
+    "gr": "6792458"
+   },
+   "s": {
+    "gr": [4.52, 121135, "2026-11-23"],
+    "amz": [4.8, 16665, "2026-11-23"],
+    "aud": [4.8, 12945, "2026-11-23"]
+   }
+  },
+  "say-nothing-2018": {
+   "t": "Say Nothing",
+   "y": 2018,
+   "by": "Patrick Radden Keefe",
+   "g": "History / True Crime",
+   "sum": "Beginning with the 1972 abduction of a Belfast mother of ten, Patrick Radden Keefe investigates the Troubles through the secret lives of IRA militants and the cost of silence.",
+   "img": "b9242450",
+   "aw": ["National Book Critics Circle Award 2019", "Orwell Prize 2019"],
+   "ids": {
+    "gr": "40163119"
+   },
+   "s": {
+    "gr": [4.47, 204317, "2026-11-23"],
+    "amz": [4.6, 21612, "2026-11-23"],
+    "aud": [4.7, 9214, "2026-11-23"]
+   }
+  },
+  "evicted-2016": {
+   "t": "Evicted",
+   "y": 2016,
+   "by": "Matthew Desmond",
+   "g": "Social Science",
+   "sum": "Sociologist Matthew Desmond follows eight Milwaukee families on the brink of homelessness to expose how housing instability and predatory evictions trap millions in poverty.",
+   "img": "b12915110",
+   "aw": ["Pulitzer Prize for General Nonfiction 2017"],
+   "ids": {
+    "gr": "25852784"
+   },
+   "s": {
+    "gr": [4.47, 119430, "2026-11-23"],
+    "amz": [4.6, 10952, "2026-11-23"],
+    "aud": [4.7, 6160, "2026-11-23"]
+   }
+  },
+  "team-of-rivals-2005": {
+   "t": "Team of Rivals",
+   "y": 2005,
+   "by": "Doris Kearns Goodwin",
+   "g": "History",
+   "sum": "Doris Kearns Goodwin traces how Abraham Lincoln won the presidency against three seasoned political rivals—and then brought them into his cabinet to hold the Union together.",
+   "img": "b9286949",
+   "ids": {
+    "gr": "2199"
+   },
+   "s": {
+    "gr": [4.29, 206585, "2026-11-23"],
+    "amz": [4.8, 9856, "2026-11-23"],
+    "aud": [4.8, 11487, "2026-11-23"]
+   }
+  },
+  "never-split-the-difference-2016": {
+   "t": "Never Split the Difference",
+   "y": 2016,
+   "by": "Chris Voss",
+   "g": "Business",
+   "sum": "Former FBI lead hostage negotiator Chris Voss shares nine field-tested persuasion tactics—from tactical empathy to calibrated questions—for high-stakes conversations.",
+   "img": "b8365942",
+   "ids": {
+    "gr": "123857637"
+   },
+   "s": {
+    "gr": [4.33, 232685, "2026-11-23"],
+    "amz": [4.7, 52090, "2026-11-23"],
+    "aud": [4.8, 66579, "2026-11-23"]
+   }
+  },
+  "never-finished-2022": {
+   "t": "Never Finished",
+   "y": 2022,
+   "by": "David Goggins",
+   "g": "Personal Development",
+   "sum": "Ultra-endurance athlete David Goggins dives back into his mental playbook, sharing raw stories and relentless mindset strategies for pushing past self-imposed ceilings.",
+   "img": "b13180934",
+   "ids": {
+    "gr": "63079845"
+   },
+   "s": {
+    "gr": [4.38, 51544, "2026-11-23"],
+    "amz": [4.8, 14572, "2026-11-23"],
+    "aud": [4.9, 32713, "2026-11-23"]
+   }
+  },
+  "daring-greatly-2012": {
+   "t": "Daring Greatly",
+   "y": 2012,
+   "by": "Brené Brown",
+   "g": "Personal Development",
+   "sum": "Drawing on twelve years of research, Brené Brown argues that vulnerability is not weakness, but our clearest measure of courage and authentic connection.",
+   "img": "b7367250",
+   "ids": {
+    "gr": "13588356"
+   },
+   "s": {
+    "gr": [4.29, 251347, "2026-11-23"],
+    "amz": [4.7, 31368, "2026-11-23"],
+    "aud": [4.9, 21969, "2026-11-23"]
+   }
+  },
+  "the-four-agreements-1997": {
+   "t": "The Four Agreements",
+   "y": 1997,
+   "by": "Don Miguel Ruiz",
+   "g": "Personal Development",
+   "sum": "Rooted in ancient Toltec wisdom, Don Miguel Ruiz offers four simple personal commitments to break free from self-limiting beliefs and find inner peace.",
+   "img": "b924521",
+   "ids": {
+    "gr": "6596"
+   },
+   "s": {
+    "gr": [4.19, 557811, "2026-11-23"],
+    "amz": [4.7, 122255, "2026-11-23"],
+    "aud": [4.8, 62606, "2026-11-23"]
+   }
+  },
+  "extreme-ownership-2015": {
+   "t": "Extreme Ownership",
+   "y": 2015,
+   "by": "Jocko Willink, Leif Babin",
+   "g": "Business",
+   "sum": "Navy SEAL officers Jocko Willink and Leif Babin translate harrowing combat lessons from Ramadi into leadership principles centered on total accountability.",
+   "img": "b12835042",
+   "ids": {
+    "gr": "23848190"
+   },
+   "s": {
+    "gr": [4.24, 107616, "2026-11-23"],
+    "amz": [4.7, 39609, "2026-11-23"],
+    "aud": [4.8, 76674, "2026-11-23"]
+   }
+  },
+  "the-gifts-of-imperfection-2010": {
+   "t": "The Gifts of Imperfection",
+   "y": 2010,
+   "by": "Brené Brown",
+   "g": "Personal Development",
+   "sum": "Brené Brown shares ten guideposts for letting go of perfectionism and comparison to cultivate resilience, belonging, and wholehearted living.",
+   "img": "nb44",
+   "ids": {
+    "gr": "7015403"
+   },
+   "s": {
+    "gr": [4.24, 232641, "2026-11-23"],
+    "amz": [4.7, 44262, "2026-11-23"],
+    "aud": [4.8, 11219, "2026-11-23"]
+   }
+  },
+  "the-stand-1978": {
+   "t": "The Stand",
+   "y": 1978,
+   "by": "Stephen King",
+   "g": "Dystopian / Horror",
+   "sum": "After a weaponized flu wipes out ninety-nine percent of humanity, the scattered survivors are drawn into a mythic showdown between a benevolent prophet in Boulder and a dark figure in Las Vegas.",
+   "img": "b9255992",
+   "ids": {
+    "gr": "87591651"
+   },
+   "s": {
+    "gr": [4.35, 871000, "2026-11-23"],
+    "amz": [4.6, 59160, "2026-11-23"],
+    "aud": [4.7, 82674, "2026-11-23"]
+   }
+  },
+  "11-22-63-2011": {
+   "t": "11/22/63",
+   "y": 2011,
+   "by": "Stephen King",
+   "g": "Science Fiction",
+   "sum": "A Maine high school teacher steps through a portal to 1958 with one mission: stop the assassination of John F. Kennedy—if the stubborn past lets him.",
+   "img": "b10713447",
+   "aw": ["Goodreads Choice: Science Fiction 2011"],
+   "ids": {
+    "gr": "10644930"
+   },
+   "s": {
+    "gr": [4.35, 722000, "2026-11-23"],
+    "amz": [4.6, 18090, "2026-11-23"],
+    "aud": [4.7, 75662, "2026-11-23"]
+   }
+  },
+  "being-mortal-2014": {
+   "t": "Being Mortal",
+   "y": 2014,
+   "by": "Atul Gawande",
+   "g": "Health / Science",
+   "sum": "Surgeon Atul Gawande confronts the limits of modern medicine at the end of life, arguing for care that prioritizes dignity, autonomy, and what matters most to patients.",
+   "img": "b8477368",
+   "ids": {
+    "gr": "20696006"
+   },
+   "s": {
+    "gr": [4.49, 229000, "2026-11-23"],
+    "amz": [4.7, 49905, "2026-11-23"],
+    "aud": [4.8, 14449, "2026-11-23"]
+   }
+  },
+  "braiding-sweetgrass-2013": {
+   "t": "Braiding Sweetgrass",
+   "y": 2013,
+   "by": "Robin Wall Kimmerer",
+   "g": "Science / Nature",
+   "sum": "Botanist and Indigenous scholar Robin Wall Kimmerer weaves ecology and traditional knowledge to explore our reciprocal relationship with the living world.",
+   "img": "b7281575",
+   "ids": {
+    "gr": "17465709"
+   },
+   "s": {
+    "gr": [4.49, 194000, "2026-11-23"],
+    "amz": [4.7, 23737, "2026-11-23"],
+    "aud": [4.8, 12391, "2026-11-23"]
+   }
+  },
+  "adult-children-of-emotionally-immature-parents-2015": {
+   "t": "Adult Children of Emotionally Immature Parents",
+   "y": 2015,
+   "by": "Lindsay C. Gibson",
+   "g": "Psychology",
+   "sum": "Psychologist Lindsay C. Gibson outlines how growing up with emotionally unavailable parents shapes adulthood—and offers practical ways to set boundaries and heal.",
+   "img": "b11301956",
+   "ids": {
+    "gr": "23129659"
+   },
+   "s": {
+    "gr": [4.34, 106000, "2026-11-23"],
+    "amz": [4.8, 28671, "2026-11-23"],
+    "aud": [4.8, 8859, "2026-11-23"]
+   }
+  },
+  "cosmos-1980": {
+   "t": "Cosmos",
+   "y": 1980,
+   "by": "Carl Sagan",
+   "g": "Science",
+   "sum": "Carl Sagan traces fifteen billion years of cosmic evolution, weaving together astronomy, human curiosity, and the fragile beauty of our pale blue dot.",
+   "img": "b8283901",
+   "aw": ["Hugo Award for Best Non-Fiction Book 1981"],
+   "ids": {
+    "gr": "55030"
+   },
+   "s": {
+    "gr": [4.4, 164000, "2026-11-23"],
+    "amz": [4.7, 8826, "2026-11-23"],
+    "aud": [4.7, 9806, "2026-11-23"]
+   }
+  },
+  "the-anxious-generation-2024": {
+   "t": "The Anxious Generation",
+   "y": 2024,
+   "by": "Jonathan Haidt",
+   "g": "Science / Psychology",
+   "sum": "Social psychologist Jonathan Haidt investigates how the shift from play-based childhoods to smartphones and social media sparked a global surge in youth mental illness.",
+   "img": "b15104803",
+   "aw": ["Goodreads Choice: Nonfiction 2024"],
+   "ids": {
+    "gr": "171681821"
+   },
+   "s": {
+    "gr": [4.29, 228000, "2026-11-23"],
+    "amz": [4.6, 14009, "2026-11-23"],
+    "aud": [4.8, 7571, "2026-11-23"]
+   }
+  },
+  "how-not-to-die-2015": {
+   "t": "How Not to Die",
+   "y": 2015,
+   "by": "Michael Greger",
+   "g": "Health / Science",
+   "sum": "Physician Michael Greger reviews nutritional science on leading causes of disease, detailing how whole-food, plant-centered habits support longevity.",
+   "img": "b7398330",
+   "ids": {
+    "gr": "25663961"
+   },
+   "s": {
+    "gr": [4.41, 52200, "2026-11-23"],
+    "amz": [4.7, 28962, "2026-11-23"],
+    "aud": [4.7, 75, "2026-11-23"]
+   }
+  },
+  "an-immense-world-2022": {
+   "t": "An Immense World",
+   "y": 2022,
+   "by": "Ed Yong",
+   "g": "Science / Nature",
+   "sum": "Science writer Ed Yong takes readers inside the astonishing sensory universes of animals—from magnetic birds to electric fish—revealing realities invisible to human senses.",
+   "img": "b12835209",
+   "aw": ["Carnegie Medal for Nonfiction 2023"],
+   "ids": {
+    "gr": "59575939"
+   },
+   "s": {
+    "gr": [4.46, 40000, "2026-11-23"],
+    "amz": [4.7, 5835, "2026-11-23"],
+    "aud": [4.8, 2163, "2026-11-23"]
+   }
+  },
+  "the-emperor-of-all-maladies-2010": {
+   "t": "The Emperor of All Maladies",
+   "y": 2010,
+   "by": "Siddhartha Mukherjee",
+   "g": "Science / Health",
+   "sum": "Oncologist Siddhartha Mukherjee delivers a gripping biography of cancer, following centuries of doctors, patients, and breakthroughs from ancient descriptions to targeted therapies.",
+   "img": "b11320203",
+   "aw": ["Pulitzer Prize for General Nonfiction 2011"],
+   "ids": {
+    "gr": "7170627"
+   },
+   "s": {
+    "gr": [4.34, 119000, "2026-11-23"],
+    "amz": [4.7, 9954, "2026-11-23"],
+    "aud": [4.8, 70, "2026-11-23"]
+   }
+  },
+  "reminders-of-him-2022": {
+   "t": "Reminders of Him",
+   "y": 2022,
+   "by": "Colleen Hoover",
+   "g": "Romance",
+   "sum": "After serving five years in prison for a tragic mistake, a mother returns to town hoping to reunite with her four-year-old daughter, finding an unexpected ally in a guarded bar owner.",
+   "img": "b12504366",
+   "ids": {
+    "gr": "58341222"
+   },
+   "s": {
+    "gr": [4.32, 1800000, "2026-11-23"],
+    "amz": [4.7, 414404, "2026-11-23"],
+    "aud": [4.7, 47155, "2026-11-23"]
+   }
+  },
+  "play-along-2024": {
+   "t": "Play Along",
+   "y": 2024,
+   "by": "Liz Tomforde",
+   "g": "Sports Romance",
+   "sum": "To save her career after a disastrous night in Vegas, a meticulous physical therapist agrees to fake a marriage with a charming, golden-retriever-energy pro baseball player.",
+   "img": "b15148767",
+   "ids": {
+    "gr": "199285128"
+   },
+   "s": {
+    "gr": [4.46, 426000, "2026-11-23"],
+    "amz": [4.6, 120115, "2026-11-23"],
+    "aud": [4.8, 3243, "2026-11-23"]
+   }
+  },
+  "the-right-move-2023": {
+   "t": "The Right Move",
+   "y": 2023,
+   "by": "Liz Tomforde",
+   "g": "Sports Romance",
+   "sum": "When a Chicago nurse needs a roommate after a bad breakup, moving in with her brother's grumpy NBA-star best friend turns a strict no-dating rule upside down.",
+   "img": "nb46",
+   "ids": {
+    "gr": "84943172"
+   },
+   "s": {
+    "gr": [4.37, 606094, "2026-11-23"],
+    "amz": [4.5, 133877, "2026-11-23"],
+    "aud": [4.7, 1909, "2026-11-23"]
+   }
+  },
+  "just-for-the-summer-2024": {
+   "t": "Just for the Summer",
+   "y": 2024,
+   "by": "Abby Jimenez",
+   "g": "Romance",
+   "sum": "Two strangers cursed to see their exes find soulmates right after every breakup team up for a casual summer fling in Minnesota—hoping to cancel their luck out.",
+   "img": "b14602781",
+   "ids": {
+    "gr": "195820807"
+   },
+   "s": {
+    "gr": [4.33, 1200000, "2026-11-23"],
+    "amz": [4.5, 163303, "2026-11-23"],
+    "aud": [4.7, 12994, "2026-11-23"]
+   }
+  },
+  "yours-truly-2023": {
+   "t": "Yours Truly",
+   "y": 2023,
+   "by": "Abby Jimenez",
+   "g": "Romance",
+   "sum": "Convinced a cocky new ER doctor is gunning for her promotion, a stressed-out physician finds her defenses crumbling when he writes her an unexpectedly vulnerable letter.",
+   "img": "b13186198",
+   "ids": {
+    "gr": "61918816"
+   },
+   "s": {
+    "gr": [4.29, 990000, "2026-11-23"],
+    "amz": [4.5, 136678, "2026-11-23"],
+    "aud": [4.7, 10401, "2026-11-23"]
+   }
+  },
+  "part-of-your-world-2022": {
+   "t": "Part of Your World",
+   "y": 2022,
+   "by": "Abby Jimenez",
+   "g": "Romance",
+   "sum": "A workaholic ER doctor from a storied medical dynasty falls for a small-town carpenter after getting stranded in rural Minnesota, forcing her to choose between expectations and home.",
+   "img": "nb47",
+   "ids": {
+    "gr": "58684524"
+   },
+   "s": {
+    "gr": [4.24, 1014669, "2026-11-23"],
+    "amz": [4.4, 101179, "2026-11-23"],
+    "aud": [4.8, 17502, "2026-11-23"]
+   }
+  },
+  "the-notebook-1996": {
+   "t": "The Notebook",
+   "y": 1996,
+   "by": "Nicholas Sparks",
+   "g": "Romance",
+   "sum": "In a quiet North Carolina nursing home, an elderly man reads from a faded notebook to a woman losing her memory—reliving the summer romance that defined their lives.",
+   "img": "b7382153",
+   "ids": {
+    "gr": "33648131"
+   },
+   "s": {
+    "gr": [4.17, 1800000, "2026-11-23"],
+    "amz": [4.6, 15603, "2026-11-23"],
+    "aud": [4.4, 2981, "2026-11-23"]
+   }
+  },
+  "love-and-other-words-2018": {
+   "t": "Love and Other Words",
+   "y": 2018,
+   "by": "Christina Lauren",
+   "g": "Romance",
+   "sum": "Reuniting unexpectedly a decade after a sudden heartbreak, two childhood best friends confront the secret that tore them apart and the love that never quite faded.",
+   "img": "nb48",
+   "ids": {
+    "gr": "36206591"
+   },
+   "s": {
+    "gr": [4.19, 879102, "2026-11-23"],
+    "amz": [4.5, 54218, "2026-11-23"],
+    "aud": [4.5, 6771, "2026-11-23"]
+   }
+  },
+  "the-way-of-kings-2010": {
+   "t": "The Way of Kings",
+   "y": 2010,
+   "img": "b14658316",
+   "ids": {
+    "gr": "7235533"
+   },
+   "s": {
+    "gr": [4.66, 739469, "2026-11-23"],
+    "amz": [4.8, 90343, "2026-11-23"],
+    "aud": [4.8, 114488, "2026-11-23"]
+   }
+  },
+  "words-of-radiance-2014": {
+   "t": "Words of Radiance",
+   "y": 2014,
+   "ids": {
+    "gr": "17332218"
+   },
+   "s": {
+    "gr": [4.76, 542367, "2026-11-23"],
+    "amz": [4.8, 93917, "2026-11-23"],
+    "aud": [4.9, 90533, "2026-11-23"]
+   }
+  },
+  "oathbringer-2017": {
+   "t": "Oathbringer",
+   "y": 2017,
+   "ids": {
+    "gr": "34002132"
+   },
+   "s": {
+    "gr": [4.59, 401000, "2026-11-23"],
+    "amz": [4.8, 77688, "2026-11-23"],
+    "aud": [4.8, 67804, "2026-11-23"]
+   }
+  },
+  "rhythm-of-war-2020": {
+   "t": "Rhythm of War",
+   "y": 2020,
+   "ids": {
+    "gr": "49021976"
+   },
+   "s": {
+    "gr": [4.56, 274000, "2026-11-23"],
+    "amz": [4.8, 57818, "2026-11-23"],
+    "aud": [4.8, 42516, "2026-11-23"]
+   }
+  },
+  "wind-and-truth-2024": {
+   "t": "Wind and Truth",
+   "y": 2024,
+   "ids": {
+    "gr": "203578847"
+   },
+   "s": {
+    "gr": [4.35, 169000, "2026-11-23"],
+    "amz": [4.7, 36726, "2026-11-23"],
+    "aud": [4.6, 23045, "2026-11-23"]
+   }
+  },
+  "the-final-empire-2006": {
+   "t": "The Final Empire",
+   "y": 2006,
+   "img": "b14658160",
+   "ids": {
+    "gr": "68428"
+   },
+   "s": {
+    "gr": [4.48, 1105975, "2026-11-23"],
+    "amz": [4.6, 14970, "2026-11-23"],
+    "aud": [4.8, 98734, "2026-11-23"]
+   }
+  },
+  "the-well-of-ascension-2007": {
+   "t": "The Well of Ascension",
+   "y": 2007,
+   "ids": {
+    "gr": "68429"
+   },
+   "s": {
+    "gr": [4.37, 743000, "2026-11-23"],
+    "amz": [4.6, 44794, "2026-11-23"],
+    "aud": [4.8, 74675, "2026-11-23"]
+   }
+  },
+  "the-hero-of-ages-2008": {
+   "t": "The Hero of Ages",
+   "y": 2008,
+   "ids": {
+    "gr": "2767793"
+   },
+   "s": {
+    "gr": [4.56, 670426, "2026-11-23"],
+    "amz": [4.8, 43551, "2026-11-23"],
+    "aud": [4.8, 75821, "2026-11-23"]
+   }
+  },
+  "the-name-of-the-wind-2007": {
+   "t": "The Name of the Wind",
+   "y": 2007,
+   "img": "b11480483",
+   "ids": {
+    "gr": "186074"
+   },
+   "s": {
+    "gr": [4.52, 1128514, "2026-11-23"],
+    "amz": [4.7, 89928, "2026-11-23"],
+    "aud": [4.7, 109534, "2026-11-23"]
+   }
+  },
+  "the-wise-man-s-fear-2011": {
+   "t": "The Wise Man's Fear",
+   "y": 2011,
+   "aw": ["Goodreads Choice: Fantasy 2011"],
+   "ids": {
+    "gr": "1215032"
+   },
+   "s": {
+    "gr": [4.55, 644777, "2026-11-23"],
+    "amz": [4.7, 78137, "2026-11-23"],
+    "aud": [4.8, 85779, "2026-11-23"]
+   }
+  },
+  "a-game-of-thrones-1996": {
+   "t": "A Game of Thrones",
+   "y": 1996,
+   "img": "b9269962",
+   "ids": {
+    "gr": "13496"
+   },
+   "s": {
+    "gr": [4.45, 2837909, "2026-11-23"],
+    "amz": [4.7, 83777, "2026-11-23"],
+    "aud": [4.8, 149150, "2026-11-23"]
+   }
+  },
+  "a-clash-of-kings-1998": {
+   "t": "A Clash of Kings",
+   "y": 1998,
+   "ids": {
+    "gr": "10572"
+   },
+   "s": {
+    "gr": [4.42, 1000000, "2026-11-23"],
+    "amz": [4.7, 46414, "2026-11-23"],
+    "aud": [4.8, 91773, "2026-11-23"]
+   }
+  },
+  "a-storm-of-swords-2000": {
+   "t": "A Storm of Swords",
+   "y": 2000,
+   "ids": {
+    "gr": "62291"
+   },
+   "s": {
+    "gr": [4.55, 877295, "2026-11-23"],
+    "amz": [4.8, 35590, "2026-11-23"],
+    "aud": [4.8, 78707, "2026-11-23"]
+   }
+  },
+  "a-feast-for-crows-2005": {
+   "t": "A Feast for Crows",
+   "y": 2005,
+   "ids": {
+    "gr": "13497"
+   },
+   "s": {
+    "gr": [4.18, 818000, "2026-11-23"],
+    "amz": [4.5, 35665, "2026-11-23"],
+    "aud": [4.6, 57990, "2026-11-23"]
+   }
+  },
+  "a-dance-with-dragons-2011": {
+   "t": "A Dance with Dragons",
+   "y": 2011,
+   "ids": {
+    "gr": "10664113"
+   },
+   "s": {
+    "gr": [4.35, 760000, "2026-11-23"],
+    "amz": [4.6, 51019, "2026-11-23"],
+    "aud": [4.7, 60102, "2026-11-23"]
+   }
+  },
+  "six-of-crows-2015": {
+   "t": "Six of Crows",
+   "y": 2015,
+   "img": "b12667417",
+   "ids": {
+    "gr": "23437156"
+   },
+   "s": {
+    "gr": [4.45, 1229698, "2026-11-23"],
+    "amz": [4.5, 53954, "2026-11-23"],
+    "aud": [4.5, 23091, "2026-11-23"]
+   }
+  },
+  "crooked-kingdom-2016": {
+   "t": "Crooked Kingdom",
+   "y": 2016,
+   "ids": {
+    "gr": "22299763"
+   },
+   "s": {
+    "gr": [4.56, 817580, "2026-11-23"],
+    "amz": [4.6, 45393, "2026-11-23"],
+    "aud": [4.7, 18381, "2026-11-23"]
+   }
+  },
+  "the-lightning-thief-2005": {
+   "t": "The Lightning Thief",
+   "y": 2005,
+   "img": "b7239831",
+   "ids": {
+    "gr": "123675190"
+   },
+   "s": {
+    "gr": [4.31, 3591855, "2026-11-23"],
+    "amz": [4.7, 65977, "2026-11-23"],
+    "aud": [4.7, 34496, "2026-11-23"]
+   }
+  },
+  "the-sea-of-monsters-2006": {
+   "t": "The Sea of Monsters",
+   "y": 2006,
+   "ids": {
+    "gr": "40727118"
+   },
+   "s": {
+    "gr": [4.24, 1400000, "2026-11-23"],
+    "amz": [4.7, 43088, "2026-11-23"],
+    "aud": [4.7, 21419, "2026-11-23"]
+   }
+  },
+  "the-titan-s-curse-2007": {
+   "t": "The Titan's Curse",
+   "y": 2007,
+   "ids": {
+    "gr": "561456"
+   },
+   "s": {
+    "gr": [4.37, 1200000, "2026-11-23"],
+    "amz": [4.7, 40221, "2026-11-23"],
+    "aud": [4.7, 18551, "2026-11-23"]
+   }
+  },
+  "the-battle-of-the-labyrinth-2008": {
+   "t": "The Battle of the Labyrinth",
+   "y": 2008,
+   "ids": {
+    "gr": "8130423"
+   },
+   "s": {
+    "gr": [4.42, 1200000, "2026-11-23"],
+    "amz": [4.8, 39749, "2026-11-23"],
+    "aud": [4.8, 16601, "2026-11-23"]
+   }
+  },
+  "the-last-olympian-2009": {
+   "t": "The Last Olympian",
+   "y": 2009,
+   "ids": {
+    "gr": "4556058"
+   },
+   "s": {
+    "gr": [4.55, 1203091, "2026-11-23"],
+    "amz": [4.8, 40939, "2026-11-23"],
+    "aud": [4.8, 16772, "2026-11-23"]
+   }
+  },
+  "the-chalice-of-the-gods-2023": {
+   "t": "The Chalice of the Gods",
+   "y": 2023,
+   "ids": {
+    "gr": "63035432"
+   },
+   "s": {
+    "gr": [4.24, 202000, "2026-11-23"],
+    "amz": [4.7, 15840, "2026-11-23"],
+    "aud": [4.7, 2210, "2026-11-23"]
+   }
+  },
+  "wrath-of-the-triple-goddess-2024": {
+   "t": "Wrath of the Triple Goddess",
+   "y": 2024,
+   "ids": {
+    "gr": "199190261"
+   },
+   "s": {
+    "gr": [4.12, 67500, "2026-11-23"],
+    "amz": [4.7, 9967, "2026-11-23"],
+    "aud": [4.8, 1329, "2026-11-23"]
+   }
+  },
+  "the-will-of-the-many-2023": {
+   "t": "The Will of the Many",
+   "y": 2023,
+   "img": "b15247547",
+   "ids": {
+    "gr": "58416952"
+   },
+   "s": {
+    "gr": [4.56, 303986, "2026-11-23"],
+    "amz": [4.7, 29663, "2026-11-23"],
+    "aud": [4.8, 14567, "2026-11-23"]
+   }
+  },
+  "the-strength-of-the-few-2025": {
+   "t": "The Strength of the Few",
+   "y": 2025,
+   "ids": {
+    "gr": "169485073"
+   },
+   "s": {
+    "gr": [4.28, 144671, "2026-11-23"],
+    "amz": [4.6, 20113, "2026-11-23"],
+    "aud": [4.7, 7851, "2026-11-23"]
+   }
+  },
+  "red-rising-2014": {
+   "t": "Red Rising",
+   "y": 2014,
+   "img": "b7316188",
+   "ids": {
+    "gr": "15839976"
+   },
+   "s": {
+    "gr": [4.27, 1038318, "2026-11-23"],
+    "amz": [4.6, 116367, "2026-11-23"],
+    "aud": [4.7, 82271, "2026-11-23"]
+   }
+  },
+  "golden-son-2015": {
+   "t": "Golden Son",
+   "y": 2015,
+   "ids": {
+    "gr": "18966819"
+   },
+   "s": {
+    "gr": [4.51, 647000, "2026-11-23"],
+    "amz": [4.7, 82945, "2026-11-23"],
+    "aud": [4.8, 57153, "2026-11-23"]
+   }
+  },
+  "morning-star-2016": {
+   "t": "Morning Star",
+   "y": 2016,
+   "aw": ["Goodreads Choice: Science Fiction 2016"],
+   "ids": {
+    "gr": "18966806"
+   },
+   "s": {
+    "gr": [4.55, 525864, "2026-11-23"],
+    "amz": [4.7, 62847, "2026-11-23"],
+    "aud": [4.8, 55743, "2026-11-23"]
+   }
+  },
+  "iron-gold-2018": {
+   "t": "Iron Gold",
+   "y": 2018,
+   "ids": {
+    "gr": "33257757"
+   },
+   "s": {
+    "gr": [4.21, 251000, "2026-11-23"],
+    "amz": [4.5, 35321, "2026-11-23"],
+    "aud": [4.6, 25561, "2026-11-23"]
+   }
+  },
+  "dark-age-2019": {
+   "t": "Dark Age",
+   "y": 2019,
+   "ids": {
+    "gr": "29226553"
+   },
+   "s": {
+    "gr": [4.52, 187000, "2026-11-23"],
+    "amz": [4.7, 31711, "2026-11-23"],
+    "aud": [4.7, 19532, "2026-11-23"]
+   }
+  },
+  "light-bringer-2023": {
+   "t": "Light Bringer",
+   "y": 2023,
+   "ids": {
+    "gr": "29227774"
+   },
+   "s": {
+    "gr": [4.78, 153625, "2026-11-23"],
+    "amz": [4.9, 31427, "2026-11-23"],
+    "aud": [4.9, 13490, "2026-11-23"]
+   }
+  },
+  "leviathan-wakes-2011": {
+   "t": "Leviathan Wakes",
+   "y": 2011,
+   "img": "b7314237",
+   "ids": {
+    "gr": "8855321"
+   },
+   "s": {
+    "gr": [4.31, 343642, "2026-11-23"],
+    "amz": [4.6, 61092, "2026-11-23"],
+    "aud": [4.7, 34206, "2026-11-23"]
+   }
+  },
+  "caliban-s-war-2012": {
+   "t": "Caliban's War",
+   "y": 2012,
+   "ids": {
+    "gr": "12591698"
+   },
+   "s": {
+    "gr": [4.39, 196000, "2026-11-23"],
+    "amz": [4.7, 43479, "2026-11-23"],
+    "aud": [4.9, 25082, "2026-11-23"]
+   }
+  },
+  "abaddon-s-gate-2013": {
+   "t": "Abaddon's Gate",
+   "y": 2013,
+   "ids": {
+    "gr": "16131032"
+   },
+   "s": {
+    "gr": [4.28, 165000, "2026-11-23"],
+    "amz": [4.6, 39001, "2026-11-23"],
+    "aud": [4.8, 18172, "2026-11-23"]
+   }
+  },
+  "cibola-burn-2014": {
+   "t": "Cibola Burn",
+   "y": 2014,
+   "ids": {
+    "gr": "18656030"
+   },
+   "s": {
+    "gr": [4.24, 137000, "2026-11-23"],
+    "amz": [4.6, 37726, "2026-11-23"],
+    "aud": [4.7, 27059, "2026-11-23"]
+   }
+  },
+  "nemesis-games-2015": {
+   "t": "Nemesis Games",
+   "y": 2015,
+   "ids": {
+    "gr": "22886612"
+   },
+   "s": {
+    "gr": [4.45, 123000, "2026-11-23"],
+    "amz": [4.6, 36597, "2026-11-23"],
+    "aud": [4.8, 26095, "2026-11-23"]
+   }
+  },
+  "babylon-s-ashes-2016": {
+   "t": "Babylon's Ashes",
+   "y": 2016,
+   "ids": {
+    "gr": "25877663"
+   },
+   "s": {
+    "gr": [4.26, 106000, "2026-11-23"],
+    "amz": [4.5, 33164, "2026-11-23"],
+    "aud": [4.7, 22724, "2026-11-23"]
+   }
+  },
+  "persepolis-rising-2017": {
+   "t": "Persepolis Rising",
+   "y": 2017,
+   "ids": {
+    "gr": "28335696"
+   },
+   "s": {
+    "gr": [4.38, 94200, "2026-11-23"],
+    "amz": [4.6, 28979, "2026-11-23"],
+    "aud": [4.8, 20805, "2026-11-23"]
+   }
+  },
+  "tiamat-s-wrath-2019": {
+   "t": "Tiamat's Wrath",
+   "y": 2019,
+   "ids": {
+    "gr": "28335698"
+   },
+   "s": {
+    "gr": [4.57, 88765, "2026-11-23"],
+    "amz": [4.8, 31253, "2026-11-23"],
+    "aud": [4.9, 21973, "2026-11-23"]
+   }
+  },
+  "leviathan-falls-2021": {
+   "t": "Leviathan Falls",
+   "y": 2021,
+   "ids": {
+    "gr": "28335699"
+   },
+   "s": {
+    "gr": [4.54, 77400, "2026-11-23"],
+    "amz": [4.8, 30429, "2026-11-23"],
+    "aud": [4.9, 16663, "2026-11-23"]
+   }
+  },
+  "all-systems-red-2017": {
+   "t": "All Systems Red",
+   "y": 2017,
+   "img": "b9157148",
+   "aw": ["Hugo Award for Best Novella 2018", "Nebula Award for Best Novella 2018"],
+   "ids": {
+    "gr": "32758901"
+   },
+   "s": {
+    "gr": [4.1, 419658, "2026-11-23"],
+    "amz": [4.4, 70118, "2026-11-23"],
+    "aud": [4.5, 22859, "2026-11-23"]
+   }
+  },
+  "artificial-condition-2018": {
+   "t": "Artificial Condition",
+   "y": 2018,
+   "ids": {
+    "gr": "36223860"
+   },
+   "s": {
+    "gr": [4.24, 241000, "2026-11-23"],
+    "amz": [4.5, 41608, "2026-11-23"],
+    "aud": [4.7, 12526, "2026-11-23"]
+   }
+  },
+  "rogue-protocol-2018": {
+   "t": "Rogue Protocol",
+   "y": 2018,
+   "ids": {
+    "gr": "35519101"
+   },
+   "s": {
+    "gr": [4.23, 193000, "2026-11-23"],
+    "amz": [4.6, 34174, "2026-11-23"],
+    "aud": [4.7, 10005, "2026-11-23"]
+   }
+  },
+  "exit-strategy-2018": {
+   "t": "Exit Strategy",
+   "y": 2018,
+   "ids": {
+    "gr": "35519109"
+   },
+   "s": {
+    "gr": [4.36, 170000, "2026-11-23"],
+    "amz": [4.6, 33236, "2026-11-23"],
+    "aud": [4.8, 9806, "2026-11-23"]
+   }
+  },
+  "network-effect-2020": {
+   "t": "Network Effect",
+   "y": 2020,
+   "aw": ["Hugo Award for Best Novel 2021", "Nebula Award for Best Novel 2021"],
+   "ids": {
+    "gr": "52381770"
+   },
+   "s": {
+    "gr": [4.46, 142372, "2026-11-23"],
+    "amz": [4.7, 34581, "2026-11-23"],
+    "aud": [4.7, 10060, "2026-11-23"]
+   }
+  },
+  "fugitive-telemetry-2021": {
+   "t": "Fugitive Telemetry",
+   "y": 2021,
+   "ids": {
+    "gr": "53205854"
+   },
+   "s": {
+    "gr": [4.28, 117000, "2026-11-23"],
+    "amz": [4.6, 29887, "2026-11-23"],
+    "aud": [4.7, 7269, "2026-11-23"]
+   }
+  },
+  "system-collapse-2023": {
+   "t": "System Collapse",
+   "y": 2023,
+   "ids": {
+    "gr": "65211701"
+   },
+   "s": {
+    "gr": [4.24, 87800, "2026-11-23"],
+    "amz": [4.5, 22999, "2026-11-23"],
+    "aud": [4.7, 4445, "2026-11-23"]
+   }
+  },
+  "platform-decay-2026": {
+   "t": "Platform Decay",
+   "y": 2026,
+   "ids": {
+    "gr": "240019874"
+   },
+   "s": {
+    "gr": [4.21, 40900, "2026-11-23"],
+    "amz": [4.6, 11602, "2026-11-23"],
+    "aud": [4.6, 2491, "2026-11-23"]
+   }
+  },
+  "scythe-2016": {
+   "t": "Scythe",
+   "y": 2016,
+   "img": "b8184999",
+   "ids": {
+    "gr": "28954189"
+   },
+   "s": {
+    "gr": [4.31, 452771, "2026-11-23"],
+    "amz": [4.6, 23285, "2026-11-23"],
+    "aud": [4.7, 23956, "2026-11-23"]
+   }
+  },
+  "thunderhead-2018": {
+   "t": "Thunderhead",
+   "y": 2018,
+   "ids": {
+    "gr": "33555224"
+   },
+   "s": {
+    "gr": [4.37, 257000, "2026-11-23"],
+    "amz": [4.7, 17114, "2026-11-23"],
+    "aud": [4.8, 15032, "2026-11-23"]
+   }
+  },
+  "the-toll-2019": {
+   "t": "The Toll",
+   "y": 2019,
+   "ids": {
+    "gr": "43822024"
+   },
+   "s": {
+    "gr": [4.14, 190000, "2026-11-23"],
+    "amz": [4.6, 15820, "2026-11-23"],
+    "aud": [4.6, 11002, "2026-11-23"]
+   }
+  },
+  "we-are-legion-we-are-bob-2016": {
+   "t": "We Are Legion (We Are Bob)",
+   "y": 2016,
+   "img": "nb45",
+   "ids": {
+    "gr": "32109569"
+   },
+   "s": {
+    "gr": [4.23, 150762, "2026-11-23"],
+    "amz": [4.5, 35324, "2026-11-23"],
+    "aud": [4.7, 109692, "2026-11-23"]
+   }
+  },
+  "for-we-are-many-2017": {
+   "t": "For We Are Many",
+   "y": 2017,
+   "ids": {
+    "gr": "33395557"
+   },
+   "s": {
+    "gr": [4.36, 85900, "2026-11-23"],
+    "amz": [4.6, 21713, "2026-11-23"],
+    "aud": [4.8, 74851, "2026-11-23"]
+   }
+  },
+  "all-these-worlds-2017": {
+   "t": "All These Worlds",
+   "y": 2017,
+   "ids": {
+    "gr": "35506021"
+   },
+   "s": {
+    "gr": [4.39, 74100, "2026-11-23"],
+    "amz": [4.6, 24089, "2026-11-23"],
+    "aud": [4.8, 69584, "2026-11-23"]
+   }
+  },
+  "heaven-s-river-2020": {
+   "t": "Heaven's River",
+   "y": 2020,
+   "ids": {
+    "gr": "42950440"
+   },
+   "s": {
+    "gr": [4.28, 44200, "2026-11-23"],
+    "amz": [4.5, 14467, "2026-11-23"],
+    "aud": [4.8, 43058, "2026-11-23"]
+   }
+  },
+  "not-till-we-are-lost-2024": {
+   "t": "Not Till We Are Lost",
+   "y": 2024,
+   "ids": {
+    "gr": "159116833"
+   },
+   "s": {
+    "gr": [4.31, 25500, "2026-11-23"],
+    "amz": [4.6, 9050, "2026-11-23"],
+    "aud": [4.7, 14695, "2026-11-23"]
+   }
+  },
+  "the-infinite-extent-2026": {
+   "t": "The Infinite Extent",
+   "y": 2026,
+   "ids": {
+    "gr": "255460483"
+   },
+   "s": {
+    "gr": [4.15, 4486, "2026-11-23"],
+    "amz": [4.6, 44, "2026-11-23"],
+    "aud": [4.7, 6211, "2026-11-23"]
+   }
+  },
+  "the-three-body-problem-2008": {
+   "t": "The Three-Body Problem",
+   "y": 2008,
+   "img": "b10526598",
+   "aw": ["Hugo Award for Best Novel 2015"],
+   "ids": {
+    "gr": "20518872"
+   },
+   "s": {
+    "gr": [4.08, 547000, "2026-11-23"],
+    "amz": [4.4, 54257, "2026-11-23"],
+    "aud": [4.4, 31693, "2026-11-23"]
+   }
+  },
+  "the-dark-forest-2008": {
+   "t": "The Dark Forest",
+   "y": 2008,
+   "ids": {
+    "gr": "23168817"
+   },
+   "s": {
+    "gr": [4.4, 246000, "2026-11-23"],
+    "amz": [4.6, 34686, "2026-11-23"],
+    "aud": [4.6, 18349, "2026-11-23"]
+   }
+  },
+  "death-s-end-2010": {
+   "t": "Death's End",
+   "y": 2010,
+   "ids": {
+    "gr": "25451264"
+   },
+   "s": {
+    "gr": [4.4, 191000, "2026-11-23"],
+    "amz": [4.6, 25221, "2026-11-23"],
+    "aud": [4.6, 14213, "2026-11-23"]
+   }
+  },
+  "binding-13-2018": {
+   "t": "Binding 13",
+   "y": 2018,
+   "img": "b14590229",
+   "ids": {
+    "gr": "146943294"
+   },
+   "s": {
+    "gr": [4.44, 778000, "2026-11-23"],
+    "amz": [4.6, 30789, "2026-11-23"],
+    "aud": [4.6, 2447, "2026-11-23"]
+   }
+  },
+  "keeping-13-2018": {
+   "t": "Keeping 13",
+   "y": 2018,
+   "ids": {
+    "gr": "52511432"
+   },
+   "s": {
+    "gr": [4.51, 596000, "2026-11-23"],
+    "amz": [4.6, 72135, "2026-11-23"],
+    "aud": [4.8, 2293, "2026-11-23"]
+   }
+  },
+  "it-ends-with-us-2016": {
+   "t": "It Ends with Us",
+   "y": 2016,
+   "img": "b10473609",
+   "aw": ["Goodreads Choice: Romance 2016"],
+   "ids": {
+    "gr": "62627512"
+   },
+   "s": {
+    "gr": [4.06, 4800000, "2026-11-23"],
+    "amz": [4.7, 412318, "2026-11-23"],
+    "aud": [4.7, 88046, "2026-11-23"]
+   }
+  },
+  "it-starts-with-us-2022": {
+   "t": "It Starts with Us",
+   "y": 2022,
+   "ids": {
+    "gr": "60393672"
+   },
+   "s": {
+    "gr": [3.83, 2200000, "2026-11-23"],
+    "amz": [4.5, 235486, "2026-11-23"],
+    "aud": [4.6, 43977, "2026-11-23"]
+   }
+  },
+  "me-before-you-2012": {
+   "t": "Me Before You",
+   "y": 2012,
+   "img": "b14419339",
+   "ids": {
+    "gr": "17347634"
+   },
+   "s": {
+    "gr": [4.26, 1800000, "2026-11-23"],
+    "amz": [4.6, 72936, "2026-11-23"],
+    "aud": [4.6, 37328, "2026-11-23"]
+   }
+  },
+  "after-you-2015": {
+   "t": "After You",
+   "y": 2015,
+   "ids": {
+    "gr": "27774596"
+   },
+   "s": {
+    "gr": [3.75, 430000, "2026-11-23"],
+    "amz": [4.2, 97141, "2026-11-23"],
+    "aud": [4.4, 14581, "2026-11-23"]
+   }
+  },
+  "still-me-2018": {
+   "t": "Still Me",
+   "y": 2018,
+   "ids": {
+    "gr": "41839602"
+   },
+   "s": {
+    "gr": [4.1, 242000, "2026-11-23"],
+    "amz": [4.5, 62030, "2026-11-23"],
+    "aud": [4.7, 8117, "2026-11-23"]
+   }
+  },
+  "he-who-fights-with-monsters-2021": {
+   "t": "He Who Fights with Monsters",
+   "y": 2021,
+   "img": "b15267492",
+   "ids": {
+    "gr": "57189884"
+   },
+   "s": {
+    "gr": [4.32, 57700, "2026-11-23"],
+    "amz": [4.7, 26732, "2026-11-23"],
+    "aud": [4.7, 48801, "2026-11-23"]
+   }
+  },
+  "he-who-fights-with-monsters-2-2021": {
+   "t": "He Who Fights with Monsters 2",
+   "y": 2021,
+   "ids": {
+    "gr": "57456018"
+   },
+   "s": {
+    "gr": [4.5, 38000, "2026-11-23"],
+    "amz": [4.7, 21184, "2026-11-23"],
+    "aud": [4.9, 34047, "2026-11-23"]
+   }
+  },
+  "he-who-fights-with-monsters-3-2021": {
+   "t": "He Who Fights with Monsters 3",
+   "y": 2021,
+   "ids": {
+    "gr": "58088499"
+   },
+   "s": {
+    "gr": [4.46, 32900, "2026-11-23"],
+    "amz": [4.6, 17756, "2026-11-23"],
+    "aud": [4.8, 29170, "2026-11-23"]
+   }
+  },
+  "he-who-fights-with-monsters-4-2021": {
+   "t": "He Who Fights with Monsters 4",
+   "y": 2021,
+   "ids": {
+    "gr": "58821848"
+   },
+   "s": {
+    "gr": [4.48, 30200, "2026-11-23"],
+    "amz": [4.7, 17585, "2026-11-23"],
+    "aud": [4.8, 28981, "2026-11-23"]
+   }
+  },
+  "he-who-fights-with-monsters-5-2022": {
+   "t": "He Who Fights with Monsters 5",
+   "y": 2022,
+   "ids": {
+    "gr": "59906678"
+   },
+   "s": {
+    "gr": [4.43, 28200, "2026-11-23"],
+    "amz": [4.7, 17084, "2026-11-23"],
+    "aud": [4.8, 24641, "2026-11-23"]
+   }
+  },
+  "he-who-fights-with-monsters-6-2022": {
+   "t": "He Who Fights with Monsters 6",
+   "y": 2022,
+   "ids": {
+    "gr": "60725860"
+   },
+   "s": {
+    "gr": [4.45, 25700, "2026-11-23"],
+    "amz": [4.7, 15229, "2026-11-23"],
+    "aud": [4.9, 24307, "2026-11-23"]
+   }
+  },
+  "he-who-fights-with-monsters-7-2022": {
+   "t": "He Who Fights with Monsters 7",
+   "y": 2022,
+   "ids": {
+    "gr": "61379442"
+   },
+   "s": {
+    "gr": [4.53, 25100, "2026-11-23"],
+    "amz": [4.8, 15744, "2026-11-23"],
+    "aud": [4.9, 24261, "2026-11-23"]
+   }
+  },
+  "he-who-fights-with-monsters-8-2022": {
+   "t": "He Who Fights with Monsters 8",
+   "y": 2022,
+   "ids": {
+    "gr": "62331485"
+   },
+   "s": {
+    "gr": [4.47, 22900, "2026-11-23"],
+    "amz": [4.7, 13989, "2026-11-23"],
+    "aud": [4.8, 19323, "2026-11-23"]
+   }
+  },
+  "he-who-fights-with-monsters-9-2023": {
+   "t": "He Who Fights with Monsters 9",
+   "y": 2023,
+   "ids": {
+    "gr": "68046804"
+   },
+   "s": {
+    "gr": [4.5, 21100, "2026-11-23"],
+    "amz": [4.7, 13078, "2026-11-23"],
+    "aud": [4.8, 11995, "2026-11-23"]
+   }
+  },
+  "he-who-fights-with-monsters-10-2023": {
+   "t": "He Who Fights with Monsters 10",
+   "y": 2023,
+   "ids": {
+    "gr": "131499749"
+   },
+   "s": {
+    "gr": [4.49, 19300, "2026-11-23"],
+    "amz": [4.7, 12935, "2026-11-23"],
+    "aud": [4.8, 15161, "2026-11-23"]
+   }
+  },
+  "he-who-fights-with-monsters-11-2024": {
+   "t": "He Who Fights with Monsters 11",
+   "y": 2024,
+   "ids": {
+    "gr": "211179973"
+   },
+   "s": {
+    "gr": [4.56, 16800, "2026-11-23"],
+    "amz": [4.8, 11824, "2026-11-23"],
+    "aud": [4.9, 14764, "2026-11-23"]
+   }
+  },
+  "he-who-fights-with-monsters-12-2025": {
+   "t": "He Who Fights with Monsters 12",
+   "y": 2025,
+   "ids": {
+    "gr": "228243501"
+   },
+   "s": {
+    "gr": [4.54, 14000, "2026-11-23"],
+    "amz": [4.8, 11060, "2026-11-23"],
+    "aud": [4.8, 14309, "2026-11-23"]
+   }
+  },
+  "he-who-fights-with-monsters-13-2026": {
+   "t": "He Who Fights with Monsters 13",
+   "y": 2026,
+   "ids": {
+    "gr": "253489428"
+   },
+   "s": {
+    "gr": [4.53, 5609, "2026-11-23"],
+    "amz": [4.7, 5195, "2026-11-23"],
+    "aud": [4.8, 7000, "2026-11-23"]
+   }
+  },
+  "iron-prince-2020": {
+   "t": "Iron Prince",
+   "y": 2020,
+   "img": "b11316376",
+   "ids": {
+    "gr": "55559974"
+   },
+   "s": {
+    "gr": [4.57, 19700, "2026-11-23"],
+    "amz": [4.8, 18160, "2026-11-23"],
+    "aud": [4.8, 7722, "2026-11-23"]
+   }
+  },
+  "fire-and-song-2023": {
+   "t": "Fire and Song",
+   "y": 2023,
+   "ids": {
+    "gr": "188994646"
+   },
+   "s": {
+    "gr": [4.61, 11000, "2026-11-23"],
+    "amz": [4.8, 11287, "2026-11-23"],
+    "aud": [4.8, 5987, "2026-11-23"]
+   }
+  },
+  "the-primal-hunter-2022": {
+   "t": "The Primal Hunter",
+   "y": 2022,
+   "img": "b12884273",
+   "ids": {
+    "gr": "60111529"
+   },
+   "s": {
+    "gr": [4.23, 26400, "2026-11-23"],
+    "amz": [4.5, 16796, "2026-11-23"],
+    "aud": [4.6, 13881, "2026-11-23"]
+   }
+  },
+  "the-primal-hunter-2-2022": {
+   "t": "The Primal Hunter 2",
+   "y": 2022,
+   "ids": {
+    "gr": "60604264"
+   },
+   "s": {
+    "gr": [4.45, 17800, "2026-11-23"],
+    "amz": [4.7, 13191, "2026-11-23"],
+    "aud": [4.8, 10680, "2026-11-23"]
+   }
+  },
+  "the-primal-hunter-3-2022": {
+   "t": "The Primal Hunter 3",
+   "y": 2022,
+   "ids": {
+    "gr": "61252305"
+   },
+   "s": {
+    "gr": [4.5, 16300, "2026-11-23"],
+    "amz": [4.7, 12557, "2026-11-23"],
+    "aud": [4.9, 9782, "2026-11-23"]
+   }
+  },
+  "the-primal-hunter-4-2022": {
+   "t": "The Primal Hunter 4",
+   "y": 2022,
+   "ids": {
+    "gr": "61868425"
+   },
+   "s": {
+    "gr": [4.51, 15500, "2026-11-23"],
+    "amz": [4.7, 12323, "2026-11-23"],
+    "aud": [4.9, 9342, "2026-11-23"]
+   }
+  },
+  "the-primal-hunter-5-2023": {
+   "t": "The Primal Hunter 5",
+   "y": 2023,
+   "ids": {
+    "gr": "63921744"
+   },
+   "s": {
+    "gr": [4.53, 14500, "2026-11-23"],
+    "amz": [4.7, 11610, "2026-11-23"],
+    "aud": [4.9, 6287, "2026-11-23"]
+   }
+  },
+  "the-primal-hunter-6-2023": {
+   "t": "The Primal Hunter 6",
+   "y": 2023,
+   "ids": {
+    "gr": "122761762"
+   },
+   "s": {
+    "gr": [4.53, 13400, "2026-11-23"],
+    "amz": [4.7, 10974, "2026-11-23"],
+    "aud": [4.9, 5967, "2026-11-23"]
+   }
+  },
+  "the-primal-hunter-7-2023": {
+   "t": "The Primal Hunter 7",
+   "y": 2023,
+   "ids": {
+    "gr": "171511557"
+   },
+   "s": {
+    "gr": [4.56, 12700, "2026-11-23"],
+    "amz": [4.7, 10113, "2026-11-23"],
+    "aud": [4.9, 6444, "2026-11-23"]
+   }
+  },
+  "the-primal-hunter-8-2024": {
+   "t": "The Primal Hunter 8",
+   "y": 2024,
+   "ids": {
+    "gr": "198960763"
+   },
+   "s": {
+    "gr": [4.57, 11900, "2026-11-23"],
+    "amz": [4.8, 9470, "2026-11-23"],
+    "aud": [4.9, 7471, "2026-11-23"]
+   }
+  },
+  "the-primal-hunter-9-2024": {
+   "t": "The Primal Hunter 9",
+   "y": 2024,
+   "ids": {
+    "gr": "213233477"
+   },
+   "s": {
+    "gr": [4.6, 11400, "2026-11-23"],
+    "amz": [4.8, 9578, "2026-11-23"],
+    "aud": [4.9, 7339, "2026-11-23"]
+   }
+  },
+  "the-primal-hunter-10-2024": {
+   "t": "The Primal Hunter 10",
+   "y": 2024,
+   "ids": {
+    "gr": "212331495"
+   },
+   "s": {
+    "gr": [4.54, 10600, "2026-11-23"],
+    "amz": [4.7, 9043, "2026-11-23"],
+    "aud": [4.9, 6302, "2026-11-23"]
+   }
+  },
+  "the-primal-hunter-11-2024": {
+   "t": "The Primal Hunter 11",
+   "y": 2024,
+   "ids": {
+    "gr": "222825532"
+   },
+   "s": {
+    "gr": [4.53, 9752, "2026-11-23"],
+    "amz": [4.7, 8517, "2026-11-23"],
+    "aud": [4.8, 6237, "2026-11-23"]
+   }
+  },
+  "the-primal-hunter-12-2025": {
+   "t": "The Primal Hunter 12",
+   "y": 2025,
+   "ids": {
+    "gr": "221637570"
+   },
+   "s": {
+    "gr": [4.58, 9313, "2026-11-23"],
+    "amz": [4.8, 8824, "2026-11-23"],
+    "aud": [4.9, 6245, "2026-11-23"]
+   }
+  },
+  "the-primal-hunter-13-2025": {
+   "t": "The Primal Hunter 13",
+   "y": 2025,
+   "ids": {
+    "gr": "230400057"
+   },
+   "s": {
+    "gr": [4.57, 8029, "2026-11-23"],
+    "amz": [4.8, 7713, "2026-11-23"],
+    "aud": [4.9, 5679, "2026-11-23"]
+   }
+  },
+  "the-primal-hunter-14-2025": {
+   "t": "The Primal Hunter 14",
+   "y": 2025,
+   "ids": {
+    "gr": "238227569"
+   },
+   "s": {
+    "gr": [4.63, 7243, "2026-11-23"],
+    "amz": [4.8, 7529, "2026-11-23"],
+    "aud": [4.9, 4880, "2026-11-23"]
+   }
+  },
+  "the-primal-hunter-15-2026": {
+   "t": "The Primal Hunter 15",
+   "y": 2026,
+   "ids": {
+    "gr": "243668886"
+   },
+   "s": {
+    "gr": [4.54, 6200, "2026-11-23"],
+    "amz": [4.7, 6994, "2026-11-23"],
+    "aud": [4.9, 4528, "2026-11-23"]
+   }
+  },
+  "the-primal-hunter-16-2026": {
+   "t": "The Primal Hunter 16",
+   "y": 2026,
+   "ids": {
+    "gr": "249671540"
+   },
+   "s": {
+    "gr": [4.6, 4002, "2026-11-23"],
+    "amz": [4.7, 5483, "2026-11-23"]
+   }
+  },
+  "the-primal-hunter-17-2026": {
+   "t": "The Primal Hunter 17",
+   "y": 2026,
+   "ids": {
+    "gr": "255780259"
+   },
+   "s": {
+    "gr": [4.62, 540, "2026-11-23"],
+    "amz": [4.7, 479, "2026-11-23"]
+   }
+  },
+  "defiance-of-the-fall-2021": {
+   "t": "Defiance of the Fall",
+   "y": 2021,
+   "img": "nb49",
+   "ids": {
+    "gr": "57866482"
+   },
+   "s": {
+    "gr": [4.34, 17654, "2026-11-23"],
+    "amz": [4.7, 12688, "2026-11-23"],
+    "aud": [4.7, 11352, "2026-11-23"]
+   }
+  },
+  "defiance-of-the-fall-2-2021": {
+   "t": "Defiance of the Fall 2",
+   "y": 2021,
+   "ids": {
+    "gr": "58341974"
+   },
+   "s": {
+    "gr": [4.51, 13300, "2026-11-23"],
+    "amz": [4.7, 11629, "2026-11-23"],
+    "aud": [4.8, 9799, "2026-11-23"]
+   }
+  },
+  "defiance-of-the-fall-3-2021": {
+   "t": "Defiance of the Fall 3",
+   "y": 2021,
+   "ids": {
+    "gr": "58769603"
+   },
+   "s": {
+    "gr": [4.48, 12300, "2026-11-23"],
+    "amz": [4.7, 10121, "2026-11-23"],
+    "aud": [4.8, 8999, "2026-11-23"]
+   }
+  },
+  "defiance-of-the-fall-4-2022": {
+   "t": "Defiance of the Fall 4",
+   "y": 2022,
+   "ids": {
+    "gr": "59763121"
+   },
+   "s": {
+    "gr": [4.47, 11700, "2026-11-23"],
+    "amz": [4.7, 10250, "2026-11-23"],
+    "aud": [4.8, 8537, "2026-11-23"]
+   }
+  },
+  "defiance-of-the-fall-5-2022": {
+   "t": "Defiance of the Fall 5",
+   "y": 2022,
+   "ids": {
+    "gr": "60498348"
+   },
+   "s": {
+    "gr": [4.48, 11100, "2026-11-23"],
+    "amz": [4.7, 10268, "2026-11-23"],
+    "aud": [4.8, 7475, "2026-11-23"]
+   }
+  },
+  "defiance-of-the-fall-6-2022": {
+   "t": "Defiance of the Fall 6",
+   "y": 2022,
+   "ids": {
+    "gr": "61197352"
+   },
+   "s": {
+    "gr": [4.37, 9338, "2026-11-23"],
+    "amz": [4.6, 7766, "2026-11-23"],
+    "aud": [4.8, 7629, "2026-11-23"]
+   }
+  },
+  "defiance-of-the-fall-7-2022": {
+   "t": "Defiance of the Fall 7",
+   "y": 2022,
+   "ids": {
+    "gr": "61853193"
+   },
+   "s": {
+    "gr": [4.4, 8757, "2026-11-23"],
+    "amz": [4.6, 7758, "2026-11-23"],
+    "aud": [4.8, 7037, "2026-11-23"]
+   }
+  },
+  "defiance-of-the-fall-8-2023": {
+   "t": "Defiance of the Fall 8",
+   "y": 2023,
+   "ids": {
+    "gr": "63059438"
+   },
+   "s": {
+    "gr": [4.48, 8272, "2026-11-23"],
+    "amz": [4.7, 7477, "2026-11-23"],
+    "aud": [4.8, 6237, "2026-11-23"]
+   }
+  },
+  "defiance-of-the-fall-9-2023": {
+   "t": "Defiance of the Fall 9",
+   "y": 2023,
+   "ids": {
+    "gr": "142235363"
+   },
+   "s": {
+    "gr": [4.46, 7953, "2026-11-23"],
+    "amz": [4.7, 7677, "2026-11-23"],
+    "aud": [4.7, 3491, "2026-11-23"]
+   }
+  },
+  "defiance-of-the-fall-10-2023": {
+   "t": "Defiance of the Fall 10",
+   "y": 2023,
+   "ids": {
+    "gr": "134582757"
+   },
+   "s": {
+    "gr": [4.49, 7382, "2026-11-23"],
+    "amz": [4.7, 7216, "2026-11-23"],
+    "aud": [4.8, 3418, "2026-11-23"]
+   }
+  },
+  "defiance-of-the-fall-11-2023": {
+   "t": "Defiance of the Fall 11",
+   "y": 2023,
+   "ids": {
+    "gr": "195018071"
+   },
+   "s": {
+    "gr": [4.5, 6786, "2026-11-23"],
+    "amz": [4.7, 6626, "2026-11-23"],
+    "aud": [4.8, 4086, "2026-11-23"]
+   }
+  },
+  "defiance-of-the-fall-12-2024": {
+   "t": "Defiance of the Fall 12",
+   "y": 2024,
+   "ids": {
+    "gr": "200607509"
+   },
+   "s": {
+    "gr": [4.46, 6435, "2026-11-23"],
+    "amz": [4.7, 6418, "2026-11-23"],
+    "aud": [4.8, 4401, "2026-11-23"]
+   }
+  },
+  "defiance-of-the-fall-13-2024": {
+   "t": "Defiance of the Fall 13",
+   "y": 2024,
+   "ids": {
+    "gr": "208920345"
+   },
+   "s": {
+    "gr": [4.35, 5629, "2026-11-23"],
+    "amz": [4.6, 5674, "2026-11-23"],
+    "aud": [4.7, 3538, "2026-11-23"]
+   }
+  },
+  "defiance-of-the-fall-14-2024": {
+   "t": "Defiance of the Fall 14",
+   "y": 2024,
+   "ids": {
+    "gr": "215123616"
+   },
+   "s": {
+    "gr": [4.3, 3493, "2026-11-23"],
+    "amz": [4.6, 3790, "2026-11-23"],
+    "aud": [4.7, 2758, "2026-11-23"]
+   }
+  },
+  "defiance-of-the-fall-15-2025": {
+   "t": "Defiance of the Fall 15",
+   "y": 2025,
+   "ids": {
+    "gr": "222441115"
+   },
+   "s": {
+    "gr": [4.27, 3489, "2026-11-23"],
+    "amz": [4.5, 3791, "2026-11-23"],
+    "aud": [4.5, 2351, "2026-11-23"]
+   }
+  },
+  "defiance-of-the-fall-16-2025": {
+   "t": "Defiance of the Fall 16",
+   "y": 2025,
+   "ids": {
+    "gr": "238203551"
+   },
+   "s": {
+    "gr": [4.32, 2671, "2026-11-23"],
+    "amz": [4.6, 3048, "2026-11-23"],
+    "aud": [4.6, 1926, "2026-11-23"]
+   }
+  },
+  "defiance-of-the-fall-17-2026": {
+   "t": "Defiance of the Fall 17",
+   "y": 2026,
+   "ids": {
+    "gr": "244956157"
+   },
+   "s": {
+    "gr": [4.43, 1439, "2026-11-23"],
+    "amz": [4.6, 1527, "2026-11-23"],
+    "aud": [4.5, 952, "2026-11-23"]
+   }
+  },
+  "all-the-skills-2022": {
+   "t": "All the Skills",
+   "y": 2022,
+   "img": "b14552114",
+   "ids": {
+    "gr": "63645843"
+   },
+   "s": {
+    "gr": [4.5, 11800, "2026-11-23"],
+    "amz": [4.8, 9731, "2026-11-23"],
+    "aud": [4.8, 3805, "2026-11-23"]
+   }
+  },
+  "all-the-skills-2-2023": {
+   "t": "All the Skills 2",
+   "y": 2023,
+   "ids": {
+    "gr": "125660368"
+   },
+   "s": {
+    "gr": [4.52, 8626, "2026-11-23"],
+    "amz": [4.8, 7157, "2026-11-23"],
+    "aud": [4.8, 2953, "2026-11-23"]
+   }
+  },
+  "all-the-skills-3-2024": {
+   "t": "All the Skills 3",
+   "y": 2024,
+   "ids": {
+    "gr": "203150896"
+   },
+   "s": {
+    "gr": [4.35, 6060, "2026-11-23"],
+    "amz": [4.6, 4505, "2026-11-23"],
+    "aud": [4.7, 2580, "2026-11-23"]
+   }
+  },
+  "all-the-skills-4-2024": {
+   "t": "All the Skills 4",
+   "y": 2024,
+   "ids": {
+    "gr": "209808880"
+   },
+   "s": {
+    "gr": [4.52, 4957, "2026-11-23"],
+    "amz": [4.8, 4060, "2026-11-23"],
+    "aud": [4.8, 2296, "2026-11-23"]
+   }
+  },
+  "all-the-skills-5-2025": {
+   "t": "All the Skills 5",
+   "y": 2025,
+   "ids": {
+    "gr": "223536115"
+   },
+   "s": {
+    "gr": [4.48, 3745, "2026-11-23"],
+    "amz": [4.8, 3191, "2026-11-23"],
+    "aud": [4.8, 1825, "2026-11-23"]
+   }
+  },
+  "all-the-skills-6-2026": {
+   "t": "All the Skills 6",
+   "y": 2026,
+   "ids": {
+    "gr": "250638183"
+   },
+   "s": {
+    "gr": [4.57, 2244, "2026-11-23"],
+    "amz": [4.8, 2096, "2026-11-23"],
+    "aud": [4.8, 1238, "2026-11-23"]
+   }
+  },
+  "ritualist-2018": {
+   "t": "Ritualist",
+   "y": 2018,
+   "img": "b9286180",
+   "ids": {
+    "gr": "38739408"
+   },
+   "s": {
+    "gr": [4.3, 16400, "2026-11-23"],
+    "amz": [4.6, 9432, "2026-11-23"],
+    "aud": [4.7, 14155, "2026-11-23"]
+   }
+  },
+  "regicide-2018": {
+   "t": "Regicide",
+   "y": 2018,
+   "ids": {
+    "gr": "40708807"
+   },
+   "s": {
+    "gr": [4.43, 12000, "2026-11-23"],
+    "amz": [4.7, 8370, "2026-11-23"],
+    "aud": [4.8, 11786, "2026-11-23"]
+   }
+  },
+  "rexus-2019": {
+   "t": "Rexus",
+   "y": 2019,
+   "ids": {
+    "gr": "43258999"
+   },
+   "s": {
+    "gr": [4.25, 7077, "2026-11-23"],
+    "amz": [4.5, 6110, "2026-11-23"],
+    "aud": [4.7, 6001, "2026-11-23"]
+   }
+  },
+  "raze-2019": {
+   "t": "Raze",
+   "y": 2019,
+   "ids": {
+    "gr": "51016929"
+   },
+   "s": {
+    "gr": [4.41, 8962, "2026-11-23"],
+    "amz": [4.7, 7176, "2026-11-23"],
+    "aud": [4.8, 8675, "2026-11-23"]
+   }
+  },
+  "ruthless-2020": {
+   "t": "Ruthless",
+   "y": 2020,
+   "ids": {
+    "gr": "53202192"
+   },
+   "s": {
+    "gr": [4.48, 7766, "2026-11-23"],
+    "amz": [4.7, 7302, "2026-11-23"],
+    "aud": [4.8, 7099, "2026-11-23"]
+   }
+  },
+  "inflame-2021": {
+   "t": "Inflame",
+   "y": 2021,
+   "ids": {
+    "gr": "57199087"
+   },
+   "s": {
+    "gr": [4.35, 8476, "2026-11-23"],
+    "amz": [4.7, 6900, "2026-11-23"],
+    "aud": [4.8, 6163, "2026-11-23"]
+   }
+  },
+  "invent-2022": {
+   "t": "Invent",
+   "y": 2022,
+   "ids": {
+    "gr": "61242058"
+   },
+   "s": {
+    "gr": [4.33, 4633, "2026-11-23"],
+    "amz": [4.6, 4779, "2026-11-23"],
+    "aud": [4.7, 3848, "2026-11-23"]
+   }
+  },
+  "implode-2022": {
+   "t": "Implode",
+   "y": 2022,
+   "ids": {
+    "gr": "62810309"
+   },
+   "s": {
+    "gr": [4.37, 4019, "2026-11-23"],
+    "amz": [4.6, 4094, "2026-11-23"],
+    "aud": [4.7, 3375, "2026-11-23"]
+   }
+  },
+  "tenacity-2023": {
+   "t": "Tenacity",
+   "y": 2023,
+   "ids": {
+    "gr": "197878917"
+   },
+   "s": {
+    "gr": [4.31, 2879, "2026-11-23"],
+    "amz": [4.6, 2827, "2026-11-23"],
+    "aud": [4.7, 1473, "2026-11-23"]
+   }
+  },
+  "thesaurize-2023": {
+   "t": "Thesaurize",
+   "y": 2023,
+   "ids": {
+    "gr": "197878952"
+   },
+   "s": {
+    "gr": [4.41, 2527, "2026-11-23"],
+    "amz": [4.7, 2478, "2026-11-23"],
+    "aud": [4.8, 1353, "2026-11-23"]
+   }
+  },
+  "thunderplump-2023": {
+   "t": "Thunderplump",
+   "y": 2023,
+   "ids": {
+    "gr": "197878940"
+   },
+   "s": {
+    "gr": [4.46, 2462, "2026-11-23"],
+    "amz": [4.7, 2477, "2026-11-23"],
+    "aud": [4.8, 1692, "2026-11-23"]
+   }
+  },
+  "untapped-2025": {
+   "t": "Untapped",
+   "y": 2025,
+   "ids": {
+    "gr": "238364462"
+   },
+   "s": {
+    "gr": [4.38, 1129, "2026-11-23"],
+    "amz": [4.6, 986, "2026-11-23"],
+    "aud": [4.7, 705, "2026-11-23"]
+   }
+  },
+  "unmapped-2026": {
+   "t": "Unmapped",
+   "y": 2026,
+   "ids": {
+    "gr": "240027909"
+   },
+   "s": {
+    "gr": [4.43, 890, "2026-11-23"],
+    "amz": [4.7, 867, "2026-11-23"],
+    "aud": [4.8, 837, "2026-11-23"]
+   }
+  },
+  "uncapped-2026": {
+   "t": "Uncapped",
+   "y": 2026,
+   "ids": {
+    "gr": "251585073"
+   },
+   "s": {
+    "gr": [4.53, 865, "2026-11-23"],
+    "amz": [4.7, 1105, "2026-11-23"],
+    "aud": [4.8, 476, "2026-11-23"]
+   }
+  },
+  "catharsis-2016": {
+   "t": "Catharsis",
+   "y": 2016,
+   "img": "nb50",
+   "ids": {
+    "gr": "33827079"
+   },
+   "s": {
+    "gr": [4.37, 17639, "2026-11-23"],
+    "amz": [4.7, 11020, "2026-11-23"],
+    "aud": [4.6, 12114, "2026-11-23"]
+   }
+  },
+  "precipice-2017": {
+   "t": "Precipice",
+   "y": 2017,
+   "ids": {
+    "gr": "33839035"
+   },
+   "s": {
+    "gr": [4.42, 11500, "2026-11-23"],
+    "amz": [4.7, 7466, "2026-11-23"],
+    "aud": [4.8, 9284, "2026-11-23"]
+   }
+  },
+  "evolution-2018": {
+   "t": "Evolution",
+   "y": 2018,
+   "ids": {
+    "gr": "40206384"
+   },
+   "s": {
+    "gr": [4.38, 8226, "2026-11-23"],
+    "amz": [4.7, 6055, "2026-11-23"],
+    "aud": [4.7, 6522, "2026-11-23"]
+   }
+  },
+  "dominion-2019": {
+   "t": "Dominion",
+   "y": 2019,
+   "ids": {
+    "gr": "44154519"
+   },
+   "s": {
+    "gr": [4.41, 6408, "2026-11-23"],
+    "amz": [4.7, 5704, "2026-11-23"],
+    "aud": [4.7, 5077, "2026-11-23"]
+   }
+  },
+  "hellion-2021": {
+   "t": "Hellion",
+   "y": 2021,
+   "ids": {
+    "gr": "57314659"
+   },
+   "s": {
+    "gr": [4.66, 3931, "2026-11-23"],
+    "amz": [4.9, 4258, "2026-11-23"],
+    "aud": [4.8, 3362, "2026-11-23"]
+   }
+  },
+  "armageddon-2022": {
+   "t": "Armageddon",
+   "y": 2022,
+   "ids": {
+    "gr": "61997530"
+   },
+   "s": {
+    "gr": [4.52, 2606, "2026-11-23"],
+    "amz": [4.8, 2735, "2026-11-23"],
+    "aud": [4.7, 1932, "2026-11-23"]
+   }
+  },
+  "timeless-2023": {
+   "t": "Timeless",
+   "y": 2023,
+   "ids": {
+    "gr": "193755216"
+   },
+   "s": {
+    "gr": [4.49, 2066, "2026-11-23"],
+    "amz": [4.7, 2097, "2026-11-23"],
+    "aud": [4.6, 841, "2026-11-23"]
+   }
+  },
+  "crucible-2026": {
+   "t": "Crucible",
+   "y": 2026,
+   "ids": {
+    "gr": "245933348"
+   },
+   "s": {
+    "gr": [4.62, 1012, "2026-11-23"],
+    "amz": [4.8, 1136, "2026-11-23"],
+    "aud": [4.8, 544, "2026-11-23"]
+   }
+  },
+  "the-wandering-inn-2019": {
+   "t": "The Wandering Inn",
+   "y": 2019,
+   "img": "nb51",
+   "ids": {
+    "gr": "41033158"
+   },
+   "s": {
+    "gr": [4.2, 17749, "2026-11-23"],
+    "amz": [4.6, 5907, "2026-11-23"],
+    "aud": [4.4, 14709, "2026-11-23"]
+   }
+  },
+  "fae-and-fare-2019": {
+   "t": "Fae and Fare",
+   "y": 2019,
+   "ids": {
+    "gr": "41180829"
+   },
+   "s": {
+    "gr": [4.47, 11200, "2026-11-23"],
+    "amz": [4.7, 3845, "2026-11-23"],
+    "aud": [4.8, 8435, "2026-11-23"]
+   }
+  },
+  "flowers-of-esthelm-2020": {
+   "t": "Flowers of Esthelm",
+   "y": 2020,
+   "ids": {
+    "gr": "41241968"
+   },
+   "s": {
+    "gr": [4.49, 9811, "2026-11-23"],
+    "amz": [4.7, 2578, "2026-11-23"],
+    "aud": [4.8, 6725, "2026-11-23"]
+   }
+  },
+  "winter-solstice-2021": {
+   "t": "Winter Solstice",
+   "y": 2021,
+   "ids": {
+    "gr": "57913863"
+   },
+   "s": {
+    "gr": [4.53, 6099, "2026-11-23"],
+    "amz": [4.7, 2016, "2026-11-23"],
+    "aud": [4.8, 5918, "2026-11-23"]
+   }
+  },
+  "the-last-light-2021": {
+   "t": "The Last Light",
+   "y": 2021,
+   "ids": {
+    "gr": "58960282"
+   },
+   "s": {
+    "gr": [4.58, 5650, "2026-11-23"],
+    "amz": [4.8, 1957, "2026-11-23"],
+    "aud": [4.8, 5555, "2026-11-23"]
+   }
+  },
+  "the-general-of-izril-2022": {
+   "t": "The General of Izril",
+   "y": 2022,
+   "ids": {
+    "gr": "60525437"
+   },
+   "s": {
+    "gr": [4.59, 5075, "2026-11-23"],
+    "amz": [4.7, 1547, "2026-11-23"],
+    "aud": [4.8, 4823, "2026-11-23"]
+   }
+  },
+  "the-rains-of-liscor-2022": {
+   "t": "The Rains of Liscor",
+   "y": 2022,
+   "ids": {
+    "gr": "61235563"
+   },
+   "s": {
+    "gr": [4.63, 4707, "2026-11-23"],
+    "amz": [4.8, 1480, "2026-11-23"],
+    "aud": [4.9, 4642, "2026-11-23"]
+   }
+  },
+  "blood-of-liscor-2022": {
+   "t": "Blood of Liscor",
+   "y": 2022,
+   "ids": {
+    "gr": "63349132"
+   },
+   "s": {
+    "gr": [4.68, 4460, "2026-11-23"],
+    "amz": [4.8, 1343, "2026-11-23"],
+    "aud": [4.9, 4742, "2026-11-23"]
+   }
+  },
+  "tears-of-liscor-2023": {
+   "t": "Tears of Liscor",
+   "y": 2023,
+   "ids": {
+    "gr": "83738056"
+   },
+   "s": {
+    "gr": [4.7, 4211, "2026-11-23"],
+    "amz": [4.8, 1267, "2026-11-23"],
+    "aud": [4.9, 2877, "2026-11-23"]
+   }
+  },
+  "the-wind-runner-2023": {
+   "t": "The Wind Runner",
+   "y": 2023,
+   "ids": {
+    "gr": "199017014"
+   },
+   "s": {
+    "gr": [4.41, 3727, "2026-11-23"],
+    "amz": [4.6, 1061, "2026-11-23"],
+    "aud": [4.7, 2412, "2026-11-23"]
+   }
+  },
+  "the-titan-of-baleros-2023": {
+   "t": "The Titan of Baleros",
+   "y": 2023,
+   "ids": {
+    "gr": "176941314"
+   },
+   "s": {
+    "gr": [4.6, 3525, "2026-11-23"],
+    "amz": [4.8, 902, "2026-11-23"],
+    "aud": [4.9, 2840, "2026-11-23"]
+   }
+  },
+  "the-witch-of-webs-2024": {
+   "t": "The Witch of Webs",
+   "y": 2024,
+   "ids": {
+    "gr": "209352535"
+   },
+   "s": {
+    "gr": [4.52, 3217, "2026-11-23"],
+    "amz": [4.7, 883, "2026-11-23"],
+    "aud": [4.8, 2768, "2026-11-23"]
+   }
+  },
+  "the-empress-of-beasts-2024": {
+   "t": "The Empress of Beasts",
+   "y": 2024,
+   "ids": {
+    "gr": "215345163"
+   },
+   "s": {
+    "gr": [4.56, 2913, "2026-11-23"],
+    "amz": [4.8, 834, "2026-11-23"],
+    "aud": [4.9, 2470, "2026-11-23"]
+   }
+  },
+  "hell-s-wardens-2024": {
+   "t": "Hell's Wardens",
+   "y": 2024,
+   "ids": {
+    "gr": "216967891"
+   },
+   "s": {
+    "gr": [4.69, 2819, "2026-11-23"],
+    "amz": [4.8, 774, "2026-11-23"],
+    "aud": [4.9, 2419, "2026-11-23"]
+   }
+  },
+  "garden-of-sanctuary-2025": {
+   "t": "Garden of Sanctuary",
+   "y": 2025,
+   "ids": {
+    "gr": "222679474"
+   },
+   "s": {
+    "gr": [4.63, 2469, "2026-11-23"],
+    "amz": [4.8, 730, "2026-11-23"],
+    "aud": [4.9, 2402, "2026-11-23"]
+   }
+  },
+  "king-of-duels-2025": {
+   "t": "King of Duels",
+   "y": 2025,
+   "ids": {
+    "gr": "231765213"
+   },
+   "s": {
+    "gr": [4.4, 2186, "2026-11-23"],
+    "amz": [4.7, 605, "2026-11-23"],
+    "aud": [4, 2364, "2026-11-23"]
+   }
+  },
+  "lady-of-fire-2025": {
+   "t": "Lady of Fire",
+   "y": 2025,
+   "ids": {
+    "gr": "240029407"
+   },
+   "s": {
+    "gr": [4.6, 1917, "2026-11-23"],
+    "amz": [4.7, 600, "2026-11-23"],
+    "aud": [4.8, 1811, "2026-11-23"]
+   }
+  },
+  "archmage-s-ire-2026": {
+   "t": "Archmage's Ire",
+   "y": 2026,
+   "ids": {
+    "gr": "245435813"
+   },
+   "s": {
+    "gr": [4.53, 1346, "2026-11-23"],
+    "amz": [4.8, 490, "2026-11-23"],
+    "aud": [4.8, 1556, "2026-11-23"]
+   }
+  },
+  "couriers-outbound-2026": {
+   "t": "Couriers Outbound",
+   "y": 2026,
+   "ids": {
+    "gr": "247802999"
+   },
+   "s": {
+    "gr": [4.61, 1119, "2026-11-23"],
+    "amz": [4.8, 427, "2026-11-23"],
+    "aud": [4.9, 1624, "2026-11-23"]
+   }
+  },
+  "memory-s-flame-2026": {
+   "t": "Memory's Flame",
+   "y": 2026,
+   "ids": {
+    "gr": "257401954"
+   },
+   "s": {
+    "gr": [4.66, 280, "2026-11-23"],
+    "amz": [5, 3, "2026-11-23"],
+    "aud": [4.9, 950, "2026-11-23"]
+   }
+  },
+  "shadeslinger-2021": {
+   "t": "Shadeslinger",
+   "y": 2021,
+   "img": "nb52",
+   "ids": {
+    "gr": "56683041"
+   },
+   "s": {
+    "gr": [4.31, 4994, "2026-11-23"],
+    "amz": [4.6, 3686, "2026-11-23"],
+    "aud": [4.7, 8454, "2026-11-23"]
+   }
+  },
+  "black-sand-baron-2021": {
+   "t": "Black Sand Baron",
+   "y": 2021,
+   "ids": {
+    "gr": "59054912"
+   },
+   "s": {
+    "gr": [4.51, 3618, "2026-11-23"],
+    "amz": [4.8, 2721, "2026-11-23"],
+    "aud": [4.9, 6908, "2026-11-23"]
+   }
+  },
+  "gilded-ghost-2022": {
+   "t": "Gilded Ghost",
+   "y": 2022,
+   "ids": {
+    "gr": "61894296"
+   },
+   "s": {
+    "gr": [4.45, 2672, "2026-11-23"],
+    "amz": [4.7, 1932, "2026-11-23"],
+    "aud": [4.9, 5039, "2026-11-23"]
+   }
+  },
+  "shattersoul-2023": {
+   "t": "Shattersoul",
+   "y": 2023,
+   "ids": {
+    "gr": "150365586"
+   },
+   "s": {
+    "gr": [4.45, 1910, "2026-11-23"],
+    "amz": [4.7, 1156, "2026-11-23"],
+    "aud": [4.8, 1932, "2026-11-23"]
+   }
+  },
+  "emperor-s-end-2024": {
+   "t": "Emperor's End",
+   "y": 2024,
+   "ids": {
+    "gr": "213837271"
+   },
+   "s": {
+    "gr": [4.59, 1464, "2026-11-23"],
+    "amz": [4.8, 1002, "2026-11-23"],
+    "aud": [4.9, 2304, "2026-11-23"]
+   }
+  },
+  "lunatic-s-landing-2025": {
+   "t": "Lunatic's Landing",
+   "y": 2025,
+   "ids": {
+    "gr": "243765080"
+   },
+   "s": {
+    "gr": [4.36, 775, "2026-11-23"],
+    "amz": [4.7, 493, "2026-11-23"],
+    "aud": [4.8, 1241, "2026-11-23"]
+   }
+  },
+  "system-change-2022": {
+   "t": "System Change",
+   "y": 2022,
+   "img": "b14599995",
+   "ids": {
+    "gr": "61588227"
+   },
+   "s": {
+    "gr": [4.38, 11100, "2026-11-23"],
+    "amz": [4.7, 11449, "2026-11-23"],
+    "aud": [4.6, 3414, "2026-11-23"]
+   }
+  },
+  "torith-2022": {
+   "t": "Torith",
+   "y": 2022,
+   "ids": {
+    "gr": "63137388"
+   },
+   "s": {
+    "gr": [4.5, 8664, "2026-11-23"],
+    "amz": [4.7, 9936, "2026-11-23"],
+    "aud": [4.8, 2367, "2026-11-23"]
+   }
+  },
+  "savannah-2023": {
+   "t": "Savannah",
+   "y": 2023,
+   "ids": {
+    "gr": "111171153"
+   },
+   "s": {
+    "gr": [4.47, 7128, "2026-11-23"],
+    "amz": [4.7, 7865, "2026-11-23"],
+    "aud": [4.8, 2106, "2026-11-23"]
+   }
+  },
+  "trials-of-cydaria-2023": {
+   "t": "Trials of Cydaria",
+   "y": 2023,
+   "ids": {
+    "gr": "149613364"
+   },
+   "s": {
+    "gr": [4.48, 6815, "2026-11-23"],
+    "amz": [4.7, 8009, "2026-11-23"],
+    "aud": [4.7, 2057, "2026-11-23"]
+   }
+  },
+  "system-interference-2024": {
+   "t": "System Interference",
+   "y": 2024,
+   "ids": {
+    "gr": "195597909"
+   },
+   "s": {
+    "gr": [4.47, 5894, "2026-11-23"],
+    "amz": [4.7, 6436, "2026-11-23"],
+    "aud": [4.8, 2105, "2026-11-23"]
+   }
+  },
+  "indaria-2024": {
+   "t": "Indaria",
+   "y": 2024,
+   "ids": {
+    "gr": "207595574"
+   },
+   "s": {
+    "gr": [4.32, 4984, "2026-11-23"],
+    "amz": [4.6, 5629, "2026-11-23"],
+    "aud": [4.7, 1871, "2026-11-23"]
+   }
+  },
+  "requirements-2024": {
+   "t": "Requirements",
+   "y": 2024,
+   "ids": {
+    "gr": "214631265"
+   },
+   "s": {
+    "gr": [4.38, 4153, "2026-11-23"],
+    "amz": [4.6, 5140, "2026-11-23"],
+    "aud": [4.7, 1681, "2026-11-23"]
+   }
+  },
+  "system-clash-2025": {
+   "t": "System Clash",
+   "y": 2025,
+   "ids": {
+    "gr": "221761781"
+   },
+   "s": {
+    "gr": [4.61, 3324, "2026-11-23"],
+    "amz": [4.8, 4448, "2026-11-23"],
+    "aud": [4.8, 1532, "2026-11-23"]
+   }
+  },
+  "system-origin-2026": {
+   "t": "System Origin",
+   "y": 2026,
+   "ids": {
+    "gr": "243687635"
+   },
+   "s": {
+    "gr": [4.58, 1156, "2026-11-23"],
+    "amz": [4.8, 1828, "2026-11-23"],
+    "aud": [4.8, 608, "2026-11-23"]
+   }
   }
  },
  "series": {
@@ -3369,10 +6031,938 @@
      "no": "#8 · New"
     }
    ]
+  },
+  "the-stormlight-archive": {
+   "t": "The Stormlight Archive",
+   "by": "Brandon Sanderson",
+   "g": "Fantasy",
+   "sum": "On a storm-wracked world of magic armor and ancient oaths, a broken slave-soldier, a tormented highprince, and a young scholar are drawn into a looming war that threatens humanity's return.",
+   "members": [
+    {
+     "w": "the-way-of-kings-2010",
+     "no": "#1"
+    },
+    {
+     "w": "words-of-radiance-2014",
+     "no": "#2"
+    },
+    {
+     "w": "oathbringer-2017",
+     "no": "#3"
+    },
+    {
+     "w": "rhythm-of-war-2020",
+     "no": "#4"
+    },
+    {
+     "w": "wind-and-truth-2024",
+     "no": "#5"
+    }
+   ]
+  },
+  "mistborn": {
+   "t": "Mistborn",
+   "by": "Brandon Sanderson",
+   "g": "Fantasy",
+   "sum": "In a world choked by ash and ruled by an immortal tyrant, a street thief with rare magical powers joins an audacious crew to pull off the ultimate heist: overthrowing an empire.",
+   "members": [
+    {
+     "w": "the-final-empire-2006",
+     "no": "#1"
+    },
+    {
+     "w": "the-well-of-ascension-2007",
+     "no": "#2"
+    },
+    {
+     "w": "the-hero-of-ages-2008",
+     "no": "#3"
+    }
+   ]
+  },
+  "the-kingkiller-chronicle": {
+   "t": "The Kingkiller Chronicle",
+   "by": "Patrick Rothfuss",
+   "g": "Fantasy",
+   "sum": "In a quiet inn, a legendary arcanist and fugitive breaks his silence to tell the true story of his youth, from a troupe of traveling players to a perilous university of magic.",
+   "members": [
+    {
+     "w": "the-name-of-the-wind-2007",
+     "no": "#1"
+    },
+    {
+     "w": "the-wise-man-s-fear-2011",
+     "no": "#2"
+    }
+   ]
+  },
+  "a-song-of-ice-and-fire": {
+   "t": "A Song of Ice and Fire",
+   "by": "George R.R. Martin",
+   "g": "Fantasy",
+   "sum": "Across a sprawling continent of noble houses, shifting loyalties, and looming winter, rival dynasties scheme and bleed for the Iron Throne while an ancient threat wakes beyond the northern wall.",
+   "members": [
+    {
+     "w": "a-game-of-thrones-1996",
+     "no": "#1"
+    },
+    {
+     "w": "a-clash-of-kings-1998",
+     "no": "#2"
+    },
+    {
+     "w": "a-storm-of-swords-2000",
+     "no": "#3"
+    },
+    {
+     "w": "a-feast-for-crows-2005",
+     "no": "#4"
+    },
+    {
+     "w": "a-dance-with-dragons-2011",
+     "no": "#5"
+    }
+   ]
+  },
+  "six-of-crows": {
+   "t": "Six of Crows",
+   "by": "Leigh Bardugo",
+   "g": "Fantasy",
+   "sum": "A ruthless teenage prodigy assembles five outcasts from Ketterdam's underworld for an impossible heist at the most heavily guarded prison in the world.",
+   "members": [
+    {
+     "w": "six-of-crows-2015",
+     "no": "#1"
+    },
+    {
+     "w": "crooked-kingdom-2016",
+     "no": "#2"
+    }
+   ]
+  },
+  "percy-jackson-and-the-olympians": {
+   "t": "Percy Jackson and the Olympians",
+   "by": "Rick Riordan",
+   "g": "Fantasy",
+   "sum": "Twelve-year-old Percy Jackson discovers he is a demigod son of Poseidon and must quest across modern America with friends from Camp Half-Blood to prevent a war among the Greek gods.",
+   "members": [
+    {
+     "w": "the-lightning-thief-2005",
+     "no": "#1"
+    },
+    {
+     "w": "the-sea-of-monsters-2006",
+     "no": "#2"
+    },
+    {
+     "w": "the-titan-s-curse-2007",
+     "no": "#3"
+    },
+    {
+     "w": "the-battle-of-the-labyrinth-2008",
+     "no": "#4"
+    },
+    {
+     "w": "the-last-olympian-2009",
+     "no": "#5"
+    },
+    {
+     "w": "the-chalice-of-the-gods-2023",
+     "no": "#6"
+    },
+    {
+     "w": "wrath-of-the-triple-goddess-2024",
+     "no": "#7"
+    }
+   ]
+  },
+  "hierarchy": {
+   "t": "Hierarchy",
+   "by": "James Islington",
+   "g": "Fantasy",
+   "sum": "In a brutal meritocratic republic powered by the surrendered will of its citizens, a fugitive orphan infiltrates an elite academy to uncover a conspiracy tied to his family's murder.",
+   "members": [
+    {
+     "w": "the-will-of-the-many-2023",
+     "no": "#1"
+    },
+    {
+     "w": "the-strength-of-the-few-2025",
+     "no": "#2"
+    }
+   ]
+  },
+  "red-rising": {
+   "t": "Red Rising",
+   "by": "Pierce Brown",
+   "g": "Science Fiction",
+   "sum": "To avenge his wife and free his enslaved caste on a terraformed Mars, a lowborn miner undergoes genetic transformation to infiltrate the ruling Golds' lethal war academy.",
+   "members": [
+    {
+     "w": "red-rising-2014",
+     "no": "#1"
+    },
+    {
+     "w": "golden-son-2015",
+     "no": "#2"
+    },
+    {
+     "w": "morning-star-2016",
+     "no": "#3"
+    },
+    {
+     "w": "iron-gold-2018",
+     "no": "#4"
+    },
+    {
+     "w": "dark-age-2019",
+     "no": "#5"
+    },
+    {
+     "w": "light-bringer-2023",
+     "no": "#6"
+    }
+   ]
+  },
+  "the-expanse": {
+   "t": "The Expanse",
+   "by": "James S.A. Corey",
+   "g": "Science Fiction",
+   "sum": "When humanity has colonized the solar system, a rogue freighter crew and a washed-up detective stumble upon a missing woman and a conspiracy that could ignite interplanetary war.",
+   "members": [
+    {
+     "w": "leviathan-wakes-2011",
+     "no": "#1"
+    },
+    {
+     "w": "caliban-s-war-2012",
+     "no": "#2"
+    },
+    {
+     "w": "abaddon-s-gate-2013",
+     "no": "#3"
+    },
+    {
+     "w": "cibola-burn-2014",
+     "no": "#4"
+    },
+    {
+     "w": "nemesis-games-2015",
+     "no": "#5"
+    },
+    {
+     "w": "babylon-s-ashes-2016",
+     "no": "#6"
+    },
+    {
+     "w": "persepolis-rising-2017",
+     "no": "#7"
+    },
+    {
+     "w": "tiamat-s-wrath-2019",
+     "no": "#8"
+    },
+    {
+     "w": "leviathan-falls-2021",
+     "no": "#9"
+    }
+   ]
+  },
+  "the-murderbot-diaries": {
+   "t": "The Murderbot Diaries",
+   "by": "Martha Wells",
+   "g": "Science Fiction",
+   "sum": "A self-aware security android hacks its own governor module—and wants nothing more than to watch soap operas in peace, if only its vulnerable human clients could stop getting into trouble.",
+   "members": [
+    {
+     "w": "all-systems-red-2017",
+     "no": "#1"
+    },
+    {
+     "w": "artificial-condition-2018",
+     "no": "#2"
+    },
+    {
+     "w": "rogue-protocol-2018",
+     "no": "#3"
+    },
+    {
+     "w": "exit-strategy-2018",
+     "no": "#4"
+    },
+    {
+     "w": "network-effect-2020",
+     "no": "#5"
+    },
+    {
+     "w": "fugitive-telemetry-2021",
+     "no": "#6"
+    },
+    {
+     "w": "system-collapse-2023",
+     "no": "#7"
+    },
+    {
+     "w": "platform-decay-2026",
+     "no": "#8"
+    }
+   ]
+  },
+  "arc-of-a-scythe": {
+   "t": "Arc of a Scythe",
+   "by": "Neal Shusterman",
+   "g": "Young Adult / Dystopian",
+   "sum": "In an age where humanity has conquered death, an order of elite scythes decides who must die—and two apprentices face a chilling conspiracy that threatens the moral fabric of their world.",
+   "members": [
+    {
+     "w": "scythe-2016",
+     "no": "#1"
+    },
+    {
+     "w": "thunderhead-2018",
+     "no": "#2"
+    },
+    {
+     "w": "the-toll-2019",
+     "no": "#3"
+    }
+   ]
+  },
+  "bobiverse": {
+   "t": "Bobiverse",
+   "by": "Dennis E. Taylor",
+   "g": "Science Fiction",
+   "sum": "Killed seconds after signing up for cryonics, a software engineer wakes up centuries later as the AI brain of an interstellar probe, cloning himself to explore and safeguard humanity's future.",
+   "members": [
+    {
+     "w": "we-are-legion-we-are-bob-2016",
+     "no": "#1"
+    },
+    {
+     "w": "for-we-are-many-2017",
+     "no": "#2"
+    },
+    {
+     "w": "all-these-worlds-2017",
+     "no": "#3"
+    },
+    {
+     "w": "heaven-s-river-2020",
+     "no": "#4"
+    },
+    {
+     "w": "not-till-we-are-lost-2024",
+     "no": "#5"
+    },
+    {
+     "w": "the-infinite-extent-2026",
+     "no": "#6"
+    }
+   ]
+  },
+  "remembrance-of-earths-past": {
+   "t": "Remembrance of Earth's Past",
+   "by": "Cixin Liu",
+   "g": "Science Fiction",
+   "sum": "Beginning with a secret military signal sent during China's Cultural Revolution, humanity confronts the arrival of an alien fleet four centuries away—and the cold physics of cosmic survival.",
+   "members": [
+    {
+     "w": "the-three-body-problem-2008",
+     "no": "#1"
+    },
+    {
+     "w": "the-dark-forest-2008",
+     "no": "#2"
+    },
+    {
+     "w": "death-s-end-2010",
+     "no": "#3"
+    }
+   ]
+  },
+  "boys-of-tommen-johnny-and-shannon": {
+   "t": "Boys of Tommen: Johnny & Shannon",
+   "by": "Chloe Walsh",
+   "g": "Sports Romance",
+   "sum": "At an elite Irish rugby school, a star player hiding an injury and a quiet new girl escaping a brutal home forge a fierce, protective bond across two intertwined volumes.",
+   "members": [
+    {
+     "w": "binding-13-2018",
+     "no": "#1"
+    },
+    {
+     "w": "keeping-13-2018",
+     "no": "#2"
+    }
+   ]
+  },
+  "it-ends-with-us": {
+   "t": "It Ends with Us",
+   "by": "Colleen Hoover",
+   "g": "Romance",
+   "sum": "When a Boston floral shop owner falls for a charismatic neurosurgeon, the reappearance of her first love forces her to confront painful truths about loyalty, abuse, and breaking the cycle.",
+   "members": [
+    {
+     "w": "it-ends-with-us-2016",
+     "no": "#1"
+    },
+    {
+     "w": "it-starts-with-us-2022",
+     "no": "#2"
+    }
+   ]
+  },
+  "me-before-you": {
+   "t": "Me Before You",
+   "by": "Jojo Moyes",
+   "g": "Romance",
+   "sum": "Out of work and desperate, a quirky small-town woman takes a job caring for a cynical former adventurer left quadriplegic after an accident—changing both of their futures.",
+   "members": [
+    {
+     "w": "me-before-you-2012",
+     "no": "#1"
+    },
+    {
+     "w": "after-you-2015",
+     "no": "#2"
+    },
+    {
+     "w": "still-me-2018",
+     "no": "#3"
+    }
+   ]
+  },
+  "he-who-fights-with-monsters": {
+   "t": "He Who Fights with Monsters",
+   "by": "Shirtaloon",
+   "g": "LitRPG / Fantasy",
+   "sum": "Waking up naked in a hedge maze on a magical world, an ordinary Australian with quick wit and dark-affliction powers learns to survive monsters, politics, and cosmic gods.",
+   "members": [
+    {
+     "w": "he-who-fights-with-monsters-2021",
+     "no": "#1"
+    },
+    {
+     "w": "he-who-fights-with-monsters-2-2021",
+     "no": "#2"
+    },
+    {
+     "w": "he-who-fights-with-monsters-3-2021",
+     "no": "#3"
+    },
+    {
+     "w": "he-who-fights-with-monsters-4-2021",
+     "no": "#4"
+    },
+    {
+     "w": "he-who-fights-with-monsters-5-2022",
+     "no": "#5"
+    },
+    {
+     "w": "he-who-fights-with-monsters-6-2022",
+     "no": "#6"
+    },
+    {
+     "w": "he-who-fights-with-monsters-7-2022",
+     "no": "#7"
+    },
+    {
+     "w": "he-who-fights-with-monsters-8-2022",
+     "no": "#8"
+    },
+    {
+     "w": "he-who-fights-with-monsters-9-2023",
+     "no": "#9"
+    },
+    {
+     "w": "he-who-fights-with-monsters-10-2023",
+     "no": "#10"
+    },
+    {
+     "w": "he-who-fights-with-monsters-11-2024",
+     "no": "#11"
+    },
+    {
+     "w": "he-who-fights-with-monsters-12-2025",
+     "no": "#12"
+    },
+    {
+     "w": "he-who-fights-with-monsters-13-2026",
+     "no": "#13"
+    }
+   ]
+  },
+  "warformed-stormweaver": {
+   "t": "Warformed: Stormweaver",
+   "by": "Bryce O'Connor, Luke Chmilenko",
+   "g": "LitRPG / Sci-Fi",
+   "sum": "Despite a degenerative bone disorder, a fiercely determined orphan wins admission to a prestigious military academy where cadets fight inside evolving futuristic armor.",
+   "members": [
+    {
+     "w": "iron-prince-2020",
+     "no": "#1"
+    },
+    {
+     "w": "fire-and-song-2023",
+     "no": "#2"
+    }
+   ]
+  },
+  "the-primal-hunter": {
+   "t": "The Primal Hunter",
+   "by": "Zogarth",
+   "g": "LitRPG / Fantasy",
+   "sum": "When Earth is suddenly absorbed into a vast magical multiverse, a quiet office archer discovers an ancient bloodline that turns him into an apex hunter in a world ruled by survival.",
+   "members": [
+    {
+     "w": "the-primal-hunter-2022",
+     "no": "#1"
+    },
+    {
+     "w": "the-primal-hunter-2-2022",
+     "no": "#2"
+    },
+    {
+     "w": "the-primal-hunter-3-2022",
+     "no": "#3"
+    },
+    {
+     "w": "the-primal-hunter-4-2022",
+     "no": "#4"
+    },
+    {
+     "w": "the-primal-hunter-5-2023",
+     "no": "#5"
+    },
+    {
+     "w": "the-primal-hunter-6-2023",
+     "no": "#6"
+    },
+    {
+     "w": "the-primal-hunter-7-2023",
+     "no": "#7"
+    },
+    {
+     "w": "the-primal-hunter-8-2024",
+     "no": "#8"
+    },
+    {
+     "w": "the-primal-hunter-9-2024",
+     "no": "#9"
+    },
+    {
+     "w": "the-primal-hunter-10-2024",
+     "no": "#10"
+    },
+    {
+     "w": "the-primal-hunter-11-2024",
+     "no": "#11"
+    },
+    {
+     "w": "the-primal-hunter-12-2025",
+     "no": "#12"
+    },
+    {
+     "w": "the-primal-hunter-13-2025",
+     "no": "#13"
+    },
+    {
+     "w": "the-primal-hunter-14-2025",
+     "no": "#14"
+    },
+    {
+     "w": "the-primal-hunter-15-2026",
+     "no": "#15"
+    },
+    {
+     "w": "the-primal-hunter-16-2026",
+     "no": "#16"
+    },
+    {
+     "w": "the-primal-hunter-17-2026",
+     "no": "#17"
+    }
+   ]
+  },
+  "defiance-of-the-fall": {
+   "t": "Defiance of the Fall",
+   "by": "TheFirstDefier",
+   "g": "LitRPG / Fantasy",
+   "sum": "Trapped alone in the woods when the System integrates Earth into a brutal cosmic game, a rugged survivalist fights off invading demons with grit, an axe, and relentless cultivation.",
+   "members": [
+    {
+     "w": "defiance-of-the-fall-2021",
+     "no": "#1"
+    },
+    {
+     "w": "defiance-of-the-fall-2-2021",
+     "no": "#2"
+    },
+    {
+     "w": "defiance-of-the-fall-3-2021",
+     "no": "#3"
+    },
+    {
+     "w": "defiance-of-the-fall-4-2022",
+     "no": "#4"
+    },
+    {
+     "w": "defiance-of-the-fall-5-2022",
+     "no": "#5"
+    },
+    {
+     "w": "defiance-of-the-fall-6-2022",
+     "no": "#6"
+    },
+    {
+     "w": "defiance-of-the-fall-7-2022",
+     "no": "#7"
+    },
+    {
+     "w": "defiance-of-the-fall-8-2023",
+     "no": "#8"
+    },
+    {
+     "w": "defiance-of-the-fall-9-2023",
+     "no": "#9"
+    },
+    {
+     "w": "defiance-of-the-fall-10-2023",
+     "no": "#10"
+    },
+    {
+     "w": "defiance-of-the-fall-11-2023",
+     "no": "#11"
+    },
+    {
+     "w": "defiance-of-the-fall-12-2024",
+     "no": "#12"
+    },
+    {
+     "w": "defiance-of-the-fall-13-2024",
+     "no": "#13"
+    },
+    {
+     "w": "defiance-of-the-fall-14-2024",
+     "no": "#14"
+    },
+    {
+     "w": "defiance-of-the-fall-15-2025",
+     "no": "#15"
+    },
+    {
+     "w": "defiance-of-the-fall-16-2025",
+     "no": "#16"
+    },
+    {
+     "w": "defiance-of-the-fall-17-2026",
+     "no": "#17"
+    }
+   ]
+  },
+  "all-the-skills": {
+   "t": "All the Skills",
+   "by": "Honour Rae",
+   "g": "LitRPG / Fantasy",
+   "sum": "In a world where magical powers reside in rare collectible cards, a resourceful boy steals a legendary card that binds him to dragons and draws him into dangerous royal intrigue.",
+   "members": [
+    {
+     "w": "all-the-skills-2022",
+     "no": "#1"
+    },
+    {
+     "w": "all-the-skills-2-2023",
+     "no": "#2"
+    },
+    {
+     "w": "all-the-skills-3-2024",
+     "no": "#3"
+    },
+    {
+     "w": "all-the-skills-4-2024",
+     "no": "#4"
+    },
+    {
+     "w": "all-the-skills-5-2025",
+     "no": "#5"
+    },
+    {
+     "w": "all-the-skills-6-2026",
+     "no": "#6"
+    }
+   ]
+  },
+  "completionist-chronicles": {
+   "t": "Completionist Chronicles",
+   "by": "Dakota Krout",
+   "g": "LitRPG / Fantasy",
+   "sum": "Disabled veteran Joe transfers his consciousness into an immersive VR fantasy realm—only to choose a hidden ritualist class that breaks every rule of the game.",
+   "members": [
+    {
+     "w": "ritualist-2018",
+     "no": "#1"
+    },
+    {
+     "w": "regicide-2018",
+     "no": "#2"
+    },
+    {
+     "w": "rexus-2019",
+     "no": "#3"
+    },
+    {
+     "w": "raze-2019",
+     "no": "#4"
+    },
+    {
+     "w": "ruthless-2020",
+     "no": "#5"
+    },
+    {
+     "w": "inflame-2021",
+     "no": "#6"
+    },
+    {
+     "w": "invent-2022",
+     "no": "#7"
+    },
+    {
+     "w": "implode-2022",
+     "no": "#8"
+    },
+    {
+     "w": "tenacity-2023",
+     "no": "#9"
+    },
+    {
+     "w": "thesaurize-2023",
+     "no": "#10"
+    },
+    {
+     "w": "thunderplump-2023",
+     "no": "#11"
+    },
+    {
+     "w": "untapped-2025",
+     "no": "#12"
+    },
+    {
+     "w": "unmapped-2026",
+     "no": "#13"
+    },
+    {
+     "w": "uncapped-2026",
+     "no": "#14"
+    }
+   ]
+  },
+  "awaken-online": {
+   "t": "Awaken Online",
+   "by": "Travis Bagwell",
+   "g": "LitRPG / Fantasy",
+   "sum": "An ostracized high schooler escapes into a hyper-realistic VR game, choosing the path of a necromancer villain and building an undead empire that draws the eyes of the world.",
+   "members": [
+    {
+     "w": "catharsis-2016",
+     "no": "#1"
+    },
+    {
+     "w": "precipice-2017",
+     "no": "#2"
+    },
+    {
+     "w": "evolution-2018",
+     "no": "#3"
+    },
+    {
+     "w": "dominion-2019",
+     "no": "#4"
+    },
+    {
+     "w": "hellion-2021",
+     "no": "#5"
+    },
+    {
+     "w": "armageddon-2022",
+     "no": "#6"
+    },
+    {
+     "w": "timeless-2023",
+     "no": "#7"
+    },
+    {
+     "w": "crucible-2026",
+     "no": "#8"
+    }
+   ]
+  },
+  "the-wandering-inn": {
+   "t": "The Wandering Inn",
+   "by": "pirateaba",
+   "g": "LitRPG / Fantasy",
+   "sum": "Pulled out of nowhere into a world of monsters, levels, and magic, a young woman from Earth decides she isn't cut out to be a hero—so she opens an inn for adventurers instead.",
+   "members": [
+    {
+     "w": "the-wandering-inn-2019",
+     "no": "#1"
+    },
+    {
+     "w": "fae-and-fare-2019",
+     "no": "#2"
+    },
+    {
+     "w": "flowers-of-esthelm-2020",
+     "no": "#3"
+    },
+    {
+     "w": "winter-solstice-2021",
+     "no": "#4"
+    },
+    {
+     "w": "the-last-light-2021",
+     "no": "#5"
+    },
+    {
+     "w": "the-general-of-izril-2022",
+     "no": "#6"
+    },
+    {
+     "w": "the-rains-of-liscor-2022",
+     "no": "#7"
+    },
+    {
+     "w": "blood-of-liscor-2022",
+     "no": "#8"
+    },
+    {
+     "w": "tears-of-liscor-2023",
+     "no": "#9"
+    },
+    {
+     "w": "the-wind-runner-2023",
+     "no": "#10"
+    },
+    {
+     "w": "the-titan-of-baleros-2023",
+     "no": "#11"
+    },
+    {
+     "w": "the-witch-of-webs-2024",
+     "no": "#12"
+    },
+    {
+     "w": "the-empress-of-beasts-2024",
+     "no": "#13"
+    },
+    {
+     "w": "hell-s-wardens-2024",
+     "no": "#14"
+    },
+    {
+     "w": "garden-of-sanctuary-2025",
+     "no": "#15"
+    },
+    {
+     "w": "king-of-duels-2025",
+     "no": "#16"
+    },
+    {
+     "w": "lady-of-fire-2025",
+     "no": "#17"
+    },
+    {
+     "w": "archmage-s-ire-2026",
+     "no": "#18"
+    },
+    {
+     "w": "couriers-outbound-2026",
+     "no": "#19"
+    },
+    {
+     "w": "memory-s-flame-2026",
+     "no": "#20"
+    }
+   ]
+  },
+  "the-ripple-system": {
+   "t": "The Ripple System",
+   "by": "Kyle Kirrin",
+   "g": "LitRPG / Fantasy",
+   "sum": "A wealthy loner buys every early-access slot in a revolutionary VRMMO to play completely solo, armed only with a devastating head start and a sarcastic, sentient talking axe.",
+   "members": [
+    {
+     "w": "shadeslinger-2021",
+     "no": "#1"
+    },
+    {
+     "w": "black-sand-baron-2021",
+     "no": "#2"
+    },
+    {
+     "w": "gilded-ghost-2022",
+     "no": "#3"
+    },
+    {
+     "w": "shattersoul-2023",
+     "no": "#4"
+    },
+    {
+     "w": "emperor-s-end-2024",
+     "no": "#5"
+    },
+    {
+     "w": "lunatic-s-landing-2025",
+     "no": "#6"
+    }
+   ]
+  },
+  "system-universe": {
+   "t": "System Universe",
+   "by": "SunriseCV",
+   "g": "LitRPG / Fantasy",
+   "sum": "Already maxed out in one magic-powered apocalypse, a seasoned warrior falls through a void and wakes up in a brand-new System world where his old stats break all expectations.",
+   "members": [
+    {
+     "w": "system-change-2022",
+     "no": "#1"
+    },
+    {
+     "w": "torith-2022",
+     "no": "#2"
+    },
+    {
+     "w": "savannah-2023",
+     "no": "#3"
+    },
+    {
+     "w": "trials-of-cydaria-2023",
+     "no": "#4"
+    },
+    {
+     "w": "system-interference-2024",
+     "no": "#5"
+    },
+    {
+     "w": "indaria-2024",
+     "no": "#6"
+    },
+    {
+     "w": "requirements-2024",
+     "no": "#7"
+    },
+    {
+     "w": "system-clash-2025",
+     "no": "#8"
+    },
+    {
+     "w": "system-origin-2026",
+     "no": "#9"
+    }
+   ]
   }
  },
  "lists": {
-  "M": ["dungeon-crawler-carl", "harry-potter", "throne-of-glass", "the-empyrean", "the-hunger-games", "project-hail-mary-2021", "can-t-hurt-me-2018", "becoming-2018", "atomic-habits-2018", "born-a-crime-2016", "greenlights-2020", "the-martian-2011", "where-the-crawdads-sing-2018", "the-midnight-library-2020", "i-m-glad-my-mom-died-2022", "the-nightingale-2015", "house-of-earth-and-blood-2020", "theo-of-golden-2025", "the-correspondent-2025", "the-seven-husbands-of-evelyn-hugo-2017", "lessons-in-chemistry-2022", "a-court-of-thorns-and-roses-2015", "verity-2019", "the-invisible-life-of-addie-larue-2020", "all-the-light-we-cannot-see-2014", "the-let-them-theory-2024", "the-four-winds-2021", "the-love-hypothesis-2021", "malibu-rising-2021", "the-great-alone-2018", "the-women-2024", "remarkably-bright-creatures-2022", "daisy-jones-and-the-six-2019", "the-7-habits-of-highly-effective-people-1989", "educated-2018", "the-song-of-achilles-2011", "circe-2018", "the-book-thief-2005", "the-help-2009", "the-dutch-house-2019", "cloud-cuckoo-land-2021", "the-vanishing-half-2020", "anxious-people-2020", "the-lincoln-highway-2021", "tomorrow-and-tomorrow-and-tomorrow-2022", "demon-copperhead-2022", "carrie-soto-is-back-2022", "the-rose-code-2021", "the-alice-network-2017", "the-tattooist-of-auschwitz-2018", "a-promised-land-2020", "caste-2020", "sapiens-2011", "the-psychology-of-money-2020", "the-power-of-habit-2012", "shoe-dog-2016", "bad-blood-2018", "empire-of-pain-2021", "the-wager-2023", "killers-of-the-flower-moon-2017", "the-boys-in-the-boat-2013", "unbroken-2010", "the-immortal-life-of-henrietta-lacks-2010", "the-glass-castle-2005", "when-breath-becomes-air-2016", "outlive-2023", "why-we-sleep-2017", "the-subtle-art-of-not-giving-a-f-ck-2016", "gone-girl-2012", "the-girl-on-the-train-2015", "big-little-lies-2014", "the-silent-patient-2019", "the-maid-2022", "the-housemaid-2022", "none-of-this-is-true-2023", "the-guest-list-2020", "the-paris-apartment-2022", "the-thursday-murder-club-2020", "magpie-murders-2016", "the-lincoln-lawyer-2005", "atmosphere-2025", "the-calamity-club-2026", "mad-mabel-2026", "yesteryear-2026", "hollow-bones-2026", "the-french-illusion-2026", "a-man-called-ove-2012", "the-kite-runner-2003", "a-thousand-splendid-suns-2007", "pachinko-2017", "the-covenant-of-water-2023", "lonesome-dove-1985", "hamnet-2020", "the-road-2006", "life-of-pi-2001", "just-mercy-2014", "the-body-keeps-the-score-2014", "thinking-fast-and-slow-2011", "into-thin-air-1997", "the-pillars-of-the-earth-1989", "threshing-day-2026", "the-ballad-of-songbirds-and-snakes-2020", "sunrise-on-the-reaping-2025"],
+  "M": ["dungeon-crawler-carl", "harry-potter", "throne-of-glass", "the-empyrean", "the-hunger-games", "project-hail-mary-2021", "can-t-hurt-me-2018", "becoming-2018", "atomic-habits-2018", "born-a-crime-2016", "greenlights-2020", "the-martian-2011", "where-the-crawdads-sing-2018", "the-midnight-library-2020", "i-m-glad-my-mom-died-2022", "the-nightingale-2015", "house-of-earth-and-blood-2020", "theo-of-golden-2025", "the-correspondent-2025", "the-seven-husbands-of-evelyn-hugo-2017", "lessons-in-chemistry-2022", "a-court-of-thorns-and-roses-2015", "verity-2019", "the-invisible-life-of-addie-larue-2020", "all-the-light-we-cannot-see-2014", "the-let-them-theory-2024", "the-four-winds-2021", "the-love-hypothesis-2021", "malibu-rising-2021", "the-great-alone-2018", "the-women-2024", "remarkably-bright-creatures-2022", "daisy-jones-and-the-six-2019", "the-7-habits-of-highly-effective-people-1989", "educated-2018", "the-song-of-achilles-2011", "circe-2018", "the-book-thief-2005", "the-help-2009", "the-dutch-house-2019", "cloud-cuckoo-land-2021", "the-vanishing-half-2020", "anxious-people-2020", "the-lincoln-highway-2021", "tomorrow-and-tomorrow-and-tomorrow-2022", "demon-copperhead-2022", "carrie-soto-is-back-2022", "the-rose-code-2021", "the-alice-network-2017", "the-tattooist-of-auschwitz-2018", "a-promised-land-2020", "caste-2020", "sapiens-2011", "the-psychology-of-money-2020", "the-power-of-habit-2012", "shoe-dog-2016", "bad-blood-2018", "empire-of-pain-2021", "the-wager-2023", "killers-of-the-flower-moon-2017", "the-boys-in-the-boat-2013", "unbroken-2010", "the-immortal-life-of-henrietta-lacks-2010", "the-glass-castle-2005", "when-breath-becomes-air-2016", "outlive-2023", "why-we-sleep-2017", "the-subtle-art-of-not-giving-a-f-ck-2016", "gone-girl-2012", "the-girl-on-the-train-2015", "big-little-lies-2014", "the-silent-patient-2019", "the-maid-2022", "the-housemaid-2022", "none-of-this-is-true-2023", "the-guest-list-2020", "the-paris-apartment-2022", "the-thursday-murder-club-2020", "magpie-murders-2016", "the-lincoln-lawyer-2005", "atmosphere-2025", "the-calamity-club-2026", "mad-mabel-2026", "yesteryear-2026", "hollow-bones-2026", "the-french-illusion-2026", "a-man-called-ove-2012", "the-kite-runner-2003", "a-thousand-splendid-suns-2007", "pachinko-2017", "the-covenant-of-water-2023", "lonesome-dove-1985", "hamnet-2020", "the-road-2006", "life-of-pi-2001", "just-mercy-2014", "the-body-keeps-the-score-2014", "thinking-fast-and-slow-2011", "into-thin-air-1997", "the-pillars-of-the-earth-1989", "threshing-day-2026", "the-ballad-of-songbirds-and-snakes-2020", "sunrise-on-the-reaping-2025", "the-warmth-of-other-suns-2010", "the-new-jim-crow-2010", "say-nothing-2018", "evicted-2016", "team-of-rivals-2005", "never-split-the-difference-2016", "never-finished-2022", "daring-greatly-2012", "the-four-agreements-1997", "extreme-ownership-2015", "the-gifts-of-imperfection-2010", "the-stand-1978", "11-22-63-2011", "being-mortal-2014", "braiding-sweetgrass-2013", "adult-children-of-emotionally-immature-parents-2015", "cosmos-1980", "the-anxious-generation-2024", "how-not-to-die-2015", "an-immense-world-2022", "the-emperor-of-all-maladies-2010", "reminders-of-him-2022", "play-along-2024", "the-right-move-2023", "just-for-the-summer-2024", "yours-truly-2023", "part-of-your-world-2022", "the-notebook-1996", "love-and-other-words-2018", "the-stormlight-archive", "mistborn", "the-kingkiller-chronicle", "a-song-of-ice-and-fire", "six-of-crows", "percy-jackson-and-the-olympians", "hierarchy", "red-rising", "the-expanse", "the-murderbot-diaries", "arc-of-a-scythe", "bobiverse", "remembrance-of-earths-past", "boys-of-tommen-johnny-and-shannon", "it-ends-with-us", "me-before-you", "he-who-fights-with-monsters", "warformed-stormweaver", "the-primal-hunter", "defiance-of-the-fall", "all-the-skills", "completionist-chronicles", "awaken-online", "the-wandering-inn", "the-ripple-system", "system-universe"],
   "C": ["the-lord-of-the-rings", "how-to-win-friends-and-influence-people-1936", "man-s-search-for-meaning-1946", "endurance-1959", "night-1956", "think-and-grow-rich-1937", "dune-1965", "the-hobbit-1937", "dracula-2026", "pride-and-prejudice-1813", "jane-eyre-1847", "wuthering-heights-1847", "frankenstein-1818", "moby-dick-1851", "great-expectations-1861", "les-miserables-1862", "the-count-of-monte-cristo-1844", "little-women-1868", "crime-and-punishment-1866", "anna-karenina-1877", "the-picture-of-dorian-gray-1890", "the-great-gatsby-1925", "to-kill-a-mockingbird-1960", "1984-1949", "animal-farm-1945", "brave-new-world-1932", "of-mice-and-men-1937", "east-of-eden-1952", "fahrenheit-451-1953", "the-catcher-in-the-rye-1951", "lord-of-the-flies-1954", "catch-22-1961", "slaughterhouse-five-1969", "one-hundred-years-of-solitude-1967", "rebecca-1938", "the-diary-of-a-young-girl-1947", "meditations-180", "in-cold-blood-1966", "silent-spring-1962"],
   "N": ["the-poison-daughter-2026", "the-lion-and-the-deathless-dark-2026", "whistler-2026", "dolly-all-the-time-2026", "a-trade-of-blood-2026", "tempting-venom-2026", "land-2026", "grim-tidings-2026", "daughters-of-the-sun-and-moon-2026", "the-secrets-we-hide-2026", "moonfall", "the-stonewater-kingdom", "dearly-beloathed", "dungeon-crawler-carl-2", "threshing-day-2026", "in-the-shadow-of-eight-2026", "hollow-bones-2026", "the-washwoman-at-the-rivers-end-2026", "dead-beat-2026", "the-pirate-queen-2026", "into-the-fading-twilight-2026", "sunlight-finds-you-2026", "trust-fall-2026", "under-the-iron-sky-2026", "the-wretched-divine-2026", "bad-words-2026", "the-last-king-of-faerie-2026", "dangerous-impulses-2026", "defy-the-dusk-2026", "victorious-2026"]
  }
