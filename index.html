@@ -216,6 +216,9 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:13px}
   .mtable td[data-l]{color:var(--ink)}
   .tabs{gap:4px}
   .tab{flex:1 1 auto;padding:8px 6px;font-size:13px;text-align:center}
+  .seg{max-width:100%;overflow-x:auto;scrollbar-width:none}
+  .seg::-webkit-scrollbar{display:none}
+  .seg button{padding:7px 11px;font-size:13px;min-block-size:36px;white-space:nowrap}
   .controls{position:static}
   .lede{text-align:left}
   .logo{font-size:28px}
@@ -245,6 +248,7 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:13px}
     </nav>
     <div class="row0">
       <div class="seg" role="group" aria-label="Era">
+        <button type="button" data-e="A" aria-pressed="false">All</button>
         <button type="button" data-e="M" aria-pressed="true">Modern</button>
         <button type="button" data-e="C" aria-pressed="false">Classics</button>
         <button type="button" data-e="N" aria-pressed="false">Current</button>
@@ -307,7 +311,7 @@ const COLORS=['var(--s1)','var(--s2)','var(--s3)'];
 
 /* ---------- State ---------- */
 const st={m:'books',e:'M',q:'',g:'',sort:'rank',dec:'',saved:false,series:false,aw:false};
-function fromHash(){const h=location.hash.slice(1).split('/');if(!CFG[h[0]])return false;st.m=h[0];st.e=h[1]==='classics'?'C':h[1]==='current'?'N':'M';return true;}
+function fromHash(){const h=location.hash.slice(1).split('/');if(!CFG[h[0]])return false;st.m=h[0];st.e=h[1]==='all'?'A':h[1]==='classics'?'C':h[1]==='current'?'N':'M';return true;}
 try{fromHash();}catch(e){}
 let push=false; // next render adds a history entry instead of replacing the current one
 
@@ -388,11 +392,11 @@ function setupControls(){
   const c=CFG[st.m],list=DATA[st.m][st.e];
   document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.m===st.m));
   document.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.e===st.e));
-  document.getElementById('eraNote').textContent=st.e==='C'?c.cutText:st.e==='N'?c.curText:`Modern: ${c.cut} onward`;
+  document.getElementById('eraNote').textContent=st.e==='A'?'All eras combined':st.e==='C'?c.cutText:st.e==='N'?c.curText:`Modern: ${c.cut} onward`;
   document.getElementById('sub').textContent=c.sub;
   const books=DATA[st.m].M.length+DATA[st.m].C.length;
   document.getElementById('lede').innerHTML=`Ratings checked ${checkedText(st.m,true)} · <a href="#method">How it’s ranked</a>`;
-  document.querySelectorAll('.seg button').forEach(b=>{b.innerHTML=({M:'Modern',C:'Classics',N:'Current'}[b.dataset.e])+`<span class="n">${DATA[st.m][b.dataset.e].length}</span>`;});
+  document.querySelectorAll('.seg button').forEach(b=>{b.innerHTML=({A:'All',M:'Modern',C:'Classics',N:'Current'}[b.dataset.e])+`<span class="n">${DATA[st.m][b.dataset.e].length}</span>`;});
   const sortSel=document.getElementById('sort');sortSel.innerHTML=SORTS().map(([v,l])=>`<option value="${v}">Sort: ${l}</option>`).join('');sortSel.value=st.sort=SORTS().some(s=>s[0]===st.sort)?st.sort:'rank';
   const gf=document.getElementById('genreField'),gs=document.getElementById('genre');
   if(FAMILIES[st.m]){gf.hidden=false;document.getElementById('row1').classList.remove('nogenre');const cnt={};list.forEach(x=>{const f=familyOf(x);cnt[f]=(cnt[f]||0)+1;});gs.innerHTML='<option value="">All genres</option>'+Object.keys(cnt).sort().map(f=>`<option value="${esc(f)}">${esc(f)} (${cnt[f]})</option>`).join('');gs.value=st.g=cnt[st.g]?st.g:'';}
@@ -442,7 +446,7 @@ function render(){
   arr.sort(sorter(st.sort));
   document.getElementById('list').innerHTML=arr.map(x=>item(x,st.dec?local.get(x):x.rank)).join('');
   const lab={books:'books',movies:'movies',games:'games',tv:'TV series',anime:'anime'}[st.m];
-  document.getElementById('heading').textContent=st.saved?'My list':`${{C:'Classic',N:'Current',M:'Modern'}[st.e]} ${lab}${st.dec?`, ${st.dec==='pre'?'before 1900':st.dec+'s'}`:', ranked'}`;
+  document.getElementById('heading').textContent=st.saved?'My list':`${{A:'All',C:'Classic',N:'Current',M:'Modern'}[st.e]} ${lab}${st.dec?`, ${st.dec==='pre'?'before 1900':st.dec+'s'}`:', ranked'}`;
   document.getElementById('count').textContent=arr.length?`${arr.length} entr${arr.length===1?'y':'ies'}${st.dec?' · numbered within this decade':''}`:'';
   document.getElementById('empty').hidden=arr.length>0;
   document.querySelectorAll('#decades .pill').forEach(p=>p.setAttribute('aria-pressed',p.dataset.d===st.dec));
@@ -450,7 +454,7 @@ function render(){
   document.getElementById('fSeries').setAttribute('aria-pressed',st.series);
   document.getElementById('fAw').setAttribute('aria-pressed',st.aw);
   {const n=fActive(),fc=document.getElementById('fcount');fc.hidden=!n;fc.textContent=n;}
-  const want='#'+st.m+({C:'/classics',N:'/current'}[st.e]||'');
+  const want='#'+st.m+({A:'/all',C:'/classics',N:'/current'}[st.e]||'');
   if(location.hash!==want)try{history[push?'pushState':'replaceState'](null,'',want);}catch(e){}
   push=false;
 }
@@ -492,8 +496,19 @@ function checkedText(m,short){
   if(a[0]===b[0]&&a[1]===b[1])return `${a[2]}–${b[2]} ${mon(a[1])} ${a[0]}`;
   return `${one(a)} – ${one(b)}`;
 }
+function buildAll(x){
+  const seenId=new Set(),seenMem=new Set(),out=[];
+  for(const e of ['M','C','N'])for(const it of x[e]){
+    if(seenId.has(it.id))continue;
+    if(it.books&&it.books.some(b=>seenMem.has(b.id)))continue;
+    seenId.add(it.id);
+    if(it.books)it.books.forEach(b=>seenMem.add(b.id));
+    out.push(it.books?{...it,books:it.books.map(b=>({...b}))}:{...it});
+  }
+  return out;
+}
 Promise.all(Object.keys(CFG).map(m=>fetch(`data/${m}.json`).then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).then(d=>{
-  FILES[m]=d;const x=expand(d);for(const e in x)rankList(m,x[e]);DATA[m]=x;
+  FILES[m]=d;const x=expand(d);x.A=buildAll(x);for(const e in x)rankList(m,x[e]);DATA[m]=x;
 }))).then(full,err=>{
   document.getElementById('list').innerHTML='';
   const em=document.getElementById('empty');em.hidden=false;em.textContent='The rankings couldn’t load. Check your connection and reload the page.';
