@@ -31,6 +31,7 @@
   --serif:"Newsreader",Georgia,"Times New Roman",serif;
   --sans:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   color-scheme:light;
+  accent-color:var(--accent);
 }
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
@@ -86,6 +87,9 @@ button,input,select{font:inherit;color:inherit}
 .seg button[aria-pressed="true"]{background:var(--surface);color:var(--accent);box-shadow:0 1px 3px rgba(0,0,0,.14),0 0 0 1px var(--accent-soft)}
 .seg button:not([aria-pressed="true"]):hover{color:var(--ink)}
 .era-note{font-size:13px;color:var(--muted)}
+.yrpick select{height:36px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-size:13px;font-weight:600;color:var(--muted);cursor:pointer;min-block-size:36px}
+.yrpick select:hover,.yrpick select:focus-visible{color:var(--ink);border-color:var(--muted)}
+.yrpick select.on{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
 .row1{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:8px}
 .row1.nogenre{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}
 .field{position:relative}
@@ -97,8 +101,10 @@ button,input,select{font:inherit;color:inherit}
 .pill[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .pill.saved[aria-pressed="true"]{background:var(--saved);border-color:var(--saved);color:#fff}
 .sep{width:1px;height:20px;background:var(--line);margin:0 4px}
-.decades{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;min-width:0;flex:0 1 auto}
-.decades::-webkit-scrollbar{display:none}
+.decades,.years{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;min-width:0;flex:0 1 auto}
+.decades::-webkit-scrollbar,.years::-webkit-scrollbar{display:none}
+.years[hidden]{display:none}
+.years{margin-top:8px}
 
 .status{display:flex;justify-content:space-between;gap:12px 20px;align-items:baseline;padding:22px 0 10px;flex-wrap:wrap}
 .status h2{font:600 26px/1.15 var(--serif);margin:0;letter-spacing:-.01em}
@@ -122,6 +128,7 @@ ol.list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
 .meta{font-size:12.5px;color:var(--muted);margin-top:6px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .meta .tag{background:var(--sunk);border-radius:5px;padding:1px 7px;color:var(--ink)}
 .meta .series{background:var(--accent);color:var(--surface);border-radius:5px;padding:1px 7px;font-weight:600}
+.meta .chart{background:var(--accent-soft);color:var(--accent);border-radius:5px;padding:1px 7px;font-weight:600}
 .sum{margin:8px 0 0;font-size:14px;line-height:1.5;color:var(--ink);max-width:62ch}
 .note{font-size:12.5px;color:var(--muted);margin-top:5px}
 .srcs{display:flex;gap:12px;margin-top:6px;flex-wrap:wrap}
@@ -219,6 +226,7 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:13px}
   .seg{max-width:100%;overflow-x:auto;scrollbar-width:none}
   .seg::-webkit-scrollbar{display:none}
   .seg button{padding:7px 11px;font-size:13px;min-block-size:36px;white-space:nowrap}
+  .yrpick select{font-size:max(1rem,1em);min-block-size:38px}
   .controls{position:static}
   .lede{text-align:left}
   .logo{font-size:28px}
@@ -237,7 +245,7 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:13px}
   </div>
 </header>
 
-<div class="controls" role="search">
+<search class="controls">
   <div class="wrap">
     <nav class="tabs" role="tablist" aria-label="Medium" id="tabs">
       <button class="tab" role="tab" data-m="books" aria-selected="true">Books</button>
@@ -252,6 +260,10 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:13px}
         <button type="button" data-e="M" aria-pressed="true">Modern</button>
         <button type="button" data-e="C" aria-pressed="false">Classics</button>
         <button type="button" data-e="N" aria-pressed="false">Current</button>
+      </div>
+      <div class="yrpick">
+        <label class="sr" for="year">Filter by year</label>
+        <select id="year" name="year"></select>
       </div>
       <span class="era-note" id="eraNote"></span>
       <button class="ftoggle" id="ftoggle" type="button" aria-expanded="false" aria-controls="filters"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search &amp; filters</span><b id="fcount" hidden></b></button>
@@ -279,9 +291,10 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:13px}
       <button class="pill" id="fSeries" type="button" aria-pressed="false">Series only</button>
       <button class="pill saved" id="fSaved" type="button" aria-pressed="false">My list (<span id="savedN">0</span>)</button>
     </div>
+    <div class="row2 years" id="years" role="group" aria-label="Year" hidden></div>
     </div>
   </div>
-</div>
+</search>
 
 <main class="wrap">
   <div class="status">
@@ -292,7 +305,7 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:13px}
     <p class="lede" id="lede"></p>
   </div>
   <ol class="list" id="list"></ol>
-  <div class="empty" id="empty" hidden><strong>Nothing matches those filters</strong>Try a broader genre or decade, or <button class="linkish" id="clear" type="button">clear all filters</button>.</div>
+  <div class="empty" id="empty" hidden><strong>Nothing matches those filters</strong>Try a broader genre, decade or year, or <button class="linkish" id="clear" type="button">clear all filters</button>.</div>
   <section class="method" id="method"></section>
   <footer id="foot"></footer>
 </main>
@@ -310,8 +323,8 @@ const trophy='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-
 const COLORS=['var(--s1)','var(--s2)','var(--s3)'];
 
 /* ---------- State ---------- */
-const st={m:'books',e:'M',q:'',g:'',sort:'rank',dec:'',saved:false,series:false,aw:false};
-function fromHash(){const h=location.hash.slice(1).split('/');if(!CFG[h[0]])return false;st.m=h[0];st.e=h[1]==='all'?'A':h[1]==='classics'?'C':h[1]==='current'?'N':'M';return true;}
+const st={m:'books',e:'M',q:'',g:'',sort:'rank',dec:'',yr:'',saved:false,series:false,aw:false};
+function fromHash(){const h=location.hash.slice(1).split('/');if(!CFG[h[0]])return false;st.m=h[0];const eras={all:'A',classics:'C',current:'N'};if(eras[h[1]]){st.e=eras[h[1]];st.yr=/^\d{4}$/.test(h[2]||'')?h[2]:'';}else if(/^\d{4}$/.test(h[1]||'')){st.e='M';st.yr=h[1];}else{st.e='M';st.yr='';}return true;}
 try{fromHash();}catch(e){}
 let push=false; // next render adds a history entry instead of replacing the current one
 
@@ -353,9 +366,10 @@ function coverHtml(x){
 function membersHtml(x){
   const src=CFG[st.m].src;
   const cell=(b,p)=>b.s[p.k]?`${p.f(b.s[p.k][0])}<span class="c sub"> ${fmt(b.s[p.k][1])}</span>`:'—';
+  const subParts=b=>[...(b.aw||[]).map(esc),...(st.m==='books'&&b.cw?[`${b.cw} wk${b.cw>1?'s':''} on Amazon Charts`]:[])].join(' · ');
   return `<details class="members"><summary>${{books:'Books',movies:'Films',games:'Games',anime:'Seasons'}[st.m]} in this series (${x.books.length})</summary><div class="mwrap"><table class="mtable">
     <thead><tr><th>Title</th>${src.map((p,i)=>`<th><i class="k" style="background:${COLORS[i]}"></i>${p.l}</th>`).join('')}<th>Score</th></tr></thead>
-    <tbody>${x.books.map(b=>`<tr><td>${b.no?`<span class="sub">${esc(b.no).replace('New','<b class="new">New</b>')}</span> `:''}${esc(b.t)}${b.aw?`<br><span class="sub">${b.aw.map(esc).join(' · ')}</span>`:''}</td>${src.map(p=>`<td data-l="${p.l.replace(' audience','').replace(' users','')}">${cell(b,p)}</td>`).join('')}<td class="s">${b===x.best?'★ ':''}${b.score.toFixed(2)}</td></tr>`).join('')}</tbody></table></div></details>`;
+    <tbody>${x.books.map(b=>{const sp=subParts(b);return `<tr><td>${b.no?`<span class="sub">${esc(b.no).replace('New','<b class="new">New</b>')}</span> `:''}${esc(b.t)}${sp?`<br><span class="sub">${sp}</span>`:''}</td>${src.map(p=>`<td data-l="${p.l.replace(' audience','').replace(' users','')}">${cell(b,p)}</td>`).join('')}<td class="s">${b===x.best?'★ ':''}${b.score.toFixed(2)}</td></tr>`;}).join('')}</tbody></table></div></details>`;
 }
 function item(x,label){
   const c=CFG[st.m],on=saved.has(sk(x));
@@ -367,7 +381,7 @@ function item(x,label){
     <div class="head">
       <h3 class="t">${esc(x.t)}</h3>
       <div class="by">${esc(x.by||'')}</div>
-      <div class="meta">${x.books?`<span class="series">Series · ${x.books.length} ${{books:'books',movies:'films',games:'games',anime:'seasons'}[st.m]}</span>`:''}${x.g?`<span class="tag">${esc(x.g)}</span>`:''}<span>${yr}</span></div>
+      <div class="meta">${x.books?`<span class="series">Series · ${x.books.length} ${{books:'books',movies:'films',games:'games',anime:'seasons'}[st.m]}</span>`:''}${x.g?`<span class="tag">${esc(x.g)}</span>`:''}<span>${yr}</span>${st.m==='books'&&x.cw?`<span class="chart">${x.cw} wk${x.cw>1?'s':''} on Amazon Charts</span>`:''}</div>
       </div>
     <div class="body">
       ${x.sum?`<p class="sum">${esc(x.sum)}</p>`:''}
@@ -387,7 +401,14 @@ const FAMILIES={
   movies:[['Animation',/animation/i],['Sci-fi & fantasy',/sci-fi|fantasy/i],['Crime & thriller',/crime|thriller|mystery|film-noir|horror/i],['Action & adventure',/action|adventure|war|western/i],['Comedy',/comedy|musical/i],['Drama',/drama|biography|romance|sport|family|music/i]]
 };
 function familyOf(x){const F=FAMILIES[st.m];if(!F)return '';const f=F.find(([,re])=>re.test(x.g||''));return f?f[0]:'Other';}
-const SORTS=()=>{const s=CFG[st.m].src;return [['rank','Rank'],...s.map(p=>[p.k,p.l+' rating']),['most','Most rated on '+s[0].l],['spread','Biggest disagreement'],['year','Newest first'],['title','Title A–Z']];};
+const SORTS=()=>{const s=CFG[st.m].src;return [['rank','Rank'],...s.map(p=>[p.k,p.l+' rating']),['most','Most rated on '+s[0].l],...(st.m==='books'?[['cw','Weeks on Amazon Charts']]:[]),['spread','Biggest disagreement'],['year','Newest first'],['title','Title A–Z']];};
+function renderYears(){
+  const el=document.getElementById('years');
+  if(!st.dec||st.dec==='pre'){el.hidden=true;el.innerHTML='';return;}
+  const yrs=[...new Set(DATA[st.m][st.e].flatMap(x=>x.years).filter(y=>String(Math.floor(y/10)*10)===st.dec))].sort((a,b)=>b-a);
+  el.hidden=!yrs.length;
+  el.innerHTML=[`<button class="pill" type="button" data-y="" aria-pressed="${!st.yr}">All ${st.dec}s</button>`,...yrs.map(y=>`<button class="pill" type="button" data-y="${y}" aria-pressed="${String(y)===st.yr}">${y}</button>`)].join('');
+}
 function setupControls(){
   const c=CFG[st.m],list=DATA[st.m][st.e];
   document.querySelectorAll('.tab').forEach(t=>t.setAttribute('aria-selected',t.dataset.m===st.m));
@@ -401,9 +422,15 @@ function setupControls(){
   const gf=document.getElementById('genreField'),gs=document.getElementById('genre');
   if(FAMILIES[st.m]){gf.hidden=false;document.getElementById('row1').classList.remove('nogenre');const cnt={};list.forEach(x=>{const f=familyOf(x);cnt[f]=(cnt[f]||0)+1;});gs.innerHTML='<option value="">All genres</option>'+Object.keys(cnt).sort().map(f=>`<option value="${esc(f)}">${esc(f)} (${cnt[f]})</option>`).join('');gs.value=st.g=cnt[st.g]?st.g:'';}
   else{gf.hidden=true;document.getElementById('row1').classList.add('nogenre');st.g='';}
+  const ycnt={};list.forEach(x=>[...new Set(x.years)].forEach(y=>{ycnt[y]=(ycnt[y]||0)+1;}));
+  if(st.yr&&!ycnt[st.yr]){if(st.e==='M'&&DATA[st.m].C.some(x=>x.years.includes(+st.yr))){st.e='C';return setupControls();}st.yr='';}
+  const yrs=Object.keys(ycnt).map(Number).sort((a,b)=>b-a);
+  const ysel=document.getElementById('year');ysel.innerHTML='<option value="">All years</option>'+yrs.map(y=>`<option value="${y}">${y} (${ycnt[y]})</option>`).join('');ysel.value=st.yr;
+  if(st.yr)st.dec=+st.yr<1900?'pre':String(Math.floor(+st.yr/10)*10);
   const decs=[...new Set(list.flatMap(x=>x.years).map(y=>y<1900?'pre':String(Math.floor(y/10)*10)))].sort((a,b)=>a==='pre'?-1:b==='pre'?1:b-a);
-  const del=document.getElementById('decades');del.innerHTML=['',...decs].map(d=>`<button class="pill" type="button" data-d="${d}" aria-pressed="${d===st.dec}">${d===''?'All years':d==='pre'?'Before 1900':d+'s'}</button>`).join('');
+  const del=document.getElementById('decades');del.innerHTML=['',...decs].map(d=>`<button class="pill" type="button" data-d="${d}" aria-pressed="${d===st.dec}">${d===''?'All decades':d==='pre'?'Before 1900':d+'s'}</button>`).join('');
   if(!decs.includes(st.dec))st.dec='';
+  renderYears();
   document.getElementById('fSeries').hidden=!list.some(x=>x.books);if(document.getElementById('fSeries').hidden)st.series=false;
   updSaved();
   methodHtml();
@@ -416,8 +443,8 @@ function methodHtml(){
   <div class="formula">adjusted = (n ÷ (n + m)) × rating + (m ÷ (n + m)) × typical
 
 ${s.map(p=>`${p.l.padEnd(18)} typical ${p.c.toFixed(2)}   m = ${p.m.toLocaleString()}`).join('\n')}</div></div>
-  <div><h3>2. Blend the three</h3><p>Each adjusted rating is compared with its own site's typical score, and the differences are blended: ${s.map(p=>`${p.l} ${Math.round(p.w*100)}%`).join(', ')}. If a site has no rating, the others share its weight. The starting point (${c.base}) is set per tab so the best titles land just under 5; compare scores within a tab, not across books, films and games.</p>
-  <div class="formula">Score = ${c.base} + ${s.map((p,i)=>`${p.w} × (${p.l.split(' ')[0]} − ${p.c})`).join('\n            + ')}</div></div>
+  <div><h3>2. Blend the three</h3><p>Each adjusted rating is compared with its own site's typical score, and the differences are blended: ${s.map(p=>`${p.l} ${Math.round(p.w*100)}%`).join(', ')}. If a site has no rating, the others share its weight. The starting point (${c.base}) is set per tab so the best titles land just under 5; compare scores within a tab, not across books, films and games.${st.m==='books'?' Books that hold a spot on Amazon Charts (Most Read / Most Sold) receive a small logarithmic staying-power boost of up to +0.05 (capped at 200+ weeks), rewarding enduring readership while keeping audience ratings primary.':''}</p>
+  <div class="formula">Score = ${c.base} + ${s.map((p,i)=>`${p.w} × (${p.l.split(' ')[0]} − ${p.c})`).join('\n            + ')}${st.m==='books'?'\n            + min(0.05, 0.05 × log10(1 + chartWeeks) ÷ log10(201))':''}</div></div>
   <div><h3>3. Modern, classics and current are ranked separately</h3><p>${c.cutText}. Current: ${(a=>a[0].toLowerCase()+a.slice(1))(FILES[st.m].current.about)}; these titles have had only a few months to collect ratings, so the volume adjustment holds them closer to typical scores and their places will move. A series with a new entry in that time is listed with all its entries and ranked by its best one, old or new. Older titles are rated by people looking back, often for school or out of curiosity, while new ones are rated in their first rush of fans. Ranking them apart compares like with like.</p></div>
   <div><h3>4. Series count once, by their best entry</h3><p>Titles are grouped only when they tell one continuing story with the same main characters, the kind you'd go through in order (The Lord of the Rings, The Last of Us). Franchises of standalone stories, such as Zelda, Mario, Silent Hill, Resident Evil or Dark Souls, stay as separate entries. A series sits in the list of its first entry and is ranked by its single best-scoring entry, so a weaker sequel never drags it down. Open the series to see every entry's numbers.</p></div>
   <div><h3>Awards</h3><p>${c.awards}</p></div>
@@ -431,6 +458,7 @@ function sorter(s){
   const first=CFG[st.m].src[0].k;
   if(CFG[st.m].src.some(p=>p.k===s))return (a,b)=>v5(b,s)-v5(a,s)||a.rank-b.rank;
   return s==='most'?(a,b)=>(b.s[first]?.[1]??-1)-(a.s[first]?.[1]??-1)
+    :s==='cw'?(a,b)=>(b.cw||0)-(a.cw||0)||a.rank-b.rank
     :s==='spread'?(a,b)=>b.spread-a.spread||a.rank-b.rank
     :s==='year'?(a,b)=>b.y-a.y||a.rank-b.rank
     :s==='title'?(a,b)=>a.t.localeCompare(b.t)
@@ -440,45 +468,49 @@ const matchDec=x=>!st.dec||x.years.some(y=>st.dec==='pre'?y<1900:String(Math.flo
 const hay=x=>(x.t+' '+(x.by||'')+' '+(x.g||'')+' '+(x.sum||'')+' '+(x.books?x.books.map(b=>b.t).join(' '):'')).toLowerCase();
 function render(){
   const list=DATA[st.m][st.e],qq=st.q.toLowerCase();
-  const arr=list.filter(x=>(!qq||hay(x).includes(qq))&&(!st.g||familyOf(x)===st.g)&&matchDec(x)&&(!st.saved||saved.has(sk(x)))&&(!st.series||x.books)&&(!st.aw||(x.aw&&x.aw.length)));
-  const local=new Map();
-  if(st.dec)[...arr].sort((a,b)=>a.rank-b.rank).forEach((x,i)=>local.set(x,i+1));
+  const arr=list.filter(x=>(!qq||hay(x).includes(qq))&&(!st.g||familyOf(x)===st.g)&&matchDec(x)&&(!st.yr||x.years.includes(+st.yr))&&(!st.saved||saved.has(sk(x)))&&(!st.series||x.books)&&(!st.aw||(x.aw&&x.aw.length)));
+  const local=new Map(),scope=st.yr||st.dec;
+  if(scope)[...arr].sort((a,b)=>a.rank-b.rank).forEach((x,i)=>local.set(x,i+1));
   arr.sort(sorter(st.sort));
-  document.getElementById('list').innerHTML=arr.map(x=>item(x,st.dec?local.get(x):x.rank)).join('');
+  document.getElementById('list').innerHTML=arr.map(x=>item(x,scope?local.get(x):x.rank)).join('');
   const lab={books:'books',movies:'movies',games:'games',tv:'TV series',anime:'anime'}[st.m];
-  document.getElementById('heading').textContent=st.saved?'My list':`${{A:'All',C:'Classic',N:'Current',M:'Modern'}[st.e]} ${lab}${st.dec?`, ${st.dec==='pre'?'before 1900':st.dec+'s'}`:', ranked'}`;
-  document.getElementById('count').textContent=arr.length?`${arr.length} entr${arr.length===1?'y':'ies'}${st.dec?' · numbered within this decade':''}`:'';
+  document.getElementById('heading').textContent=st.saved?'My list':`${{A:'All',C:'Classic',N:'Current',M:'Modern'}[st.e]} ${lab}${st.yr?`, ${st.yr}`:st.dec?`, ${st.dec==='pre'?'before 1900':st.dec+'s'}`:', ranked'}`;
+  document.getElementById('count').textContent=arr.length?`${arr.length} entr${arr.length===1?'y':'ies'}${st.yr?` · numbered within ${st.yr}`:st.dec?' · numbered within this decade':''}`:'';
   document.getElementById('empty').hidden=arr.length>0;
+  const ysel=document.getElementById('year');ysel.value=st.yr;ysel.classList.toggle('on',!!st.yr);
   document.querySelectorAll('#decades .pill').forEach(p=>p.setAttribute('aria-pressed',p.dataset.d===st.dec));
+  renderYears();
   document.getElementById('fSaved').setAttribute('aria-pressed',st.saved);
   document.getElementById('fSeries').setAttribute('aria-pressed',st.series);
   document.getElementById('fAw').setAttribute('aria-pressed',st.aw);
   {const n=fActive(),fc=document.getElementById('fcount');fc.hidden=!n;fc.textContent=n;}
-  const want='#'+st.m+({A:'/all',C:'/classics',N:'/current'}[st.e]||'');
+  const want='#'+st.m+({A:'/all',C:'/classics',N:'/current'}[st.e]||'')+(st.yr?'/'+st.yr:'');
   if(location.hash!==want)try{history[push?'pushState':'replaceState'](null,'',want);}catch(e){}
   push=false;
 }
-function fActive(){return [st.q,st.g,st.dec,st.saved,st.series,st.aw,st.sort!=='rank'].filter(Boolean).length;}
+function fActive(){return [st.q,st.g,st.yr||st.dec,st.saved,st.series,st.aw,st.sort!=='rank'].filter(Boolean).length;}
 function setFilters(open){const f=document.getElementById('filters'),b=document.getElementById('ftoggle');f.hidden=!open;b.setAttribute('aria-expanded',open);try{localStorage.setItem('ranked.filters',open?'1':'0');}catch(e){}}
 document.getElementById('ftoggle').addEventListener('click',()=>{const open=document.getElementById('filters').hidden;setFilters(open);if(open)document.getElementById('q').focus({preventScroll:true});});
 try{if(localStorage.getItem('ranked.filters')==='1')setFilters(true);}catch(e){}
 function full(){if(!DATA[st.m])return;setupControls();render();}
 
-function resetFilters(){Object.assign(st,{q:'',g:'',dec:'',sort:'rank',saved:false,series:false,aw:false});document.getElementById('q').value='';}
+function resetFilters(){Object.assign(st,{q:'',g:'',dec:'',yr:'',sort:'rank',saved:false,series:false,aw:false});document.getElementById('q').value='';}
 document.getElementById('tabs').addEventListener('click',e=>{const t=e.target.closest('.tab');if(!t||t.dataset.m===st.m)return;st.m=t.dataset.m;resetFilters();push=true;full();});
 document.getElementById('tabs').addEventListener('keydown',e=>{if(!/Arrow(Left|Right)/.test(e.key))return;const ts=[...document.querySelectorAll('.tab')];let i=ts.findIndex(t=>t.dataset.m===st.m);i=(i+(e.key==='ArrowRight'?1:ts.length-1))%ts.length;ts[i].click();ts[i].focus();});
-document.querySelector('.seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.dataset.e===st.e)return;st.e=b.dataset.e;st.dec='';st.g='';push=true;full();});
+document.querySelector('.seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.dataset.e===st.e)return;st.e=b.dataset.e;st.dec='';st.yr='';st.g='';push=true;full();});
 // Back/Forward and edited or pasted links; non-route anchors like #method are left alone
-function onNav(){const m=st.m,e=st.e;if(!fromHash()||(st.m===m&&st.e===e))return;if(st.m!==m)resetFilters();else{st.dec='';st.g='';}full();}
+function onNav(){const m=st.m,e=st.e,yr=st.yr;if(!fromHash()||(st.m===m&&st.e===e&&st.yr===yr))return;if(st.m!==m){const y=st.yr,er=st.e;resetFilters();st.yr=y;st.e=er;}else{st.dec='';st.g='';}full();}
 addEventListener('hashchange',onNav);addEventListener('popstate',onNav);
 document.getElementById('q').addEventListener('input',e=>{st.q=e.target.value.trim();render();});
+document.getElementById('year').addEventListener('change',e=>{st.yr=e.target.value;st.dec=st.yr?(+st.yr<1900?'pre':String(Math.floor(+st.yr/10)*10)):'';push=true;render();});
 document.getElementById('genre').addEventListener('change',e=>{st.g=e.target.value;render();});
 document.getElementById('sort').addEventListener('change',e=>{st.sort=e.target.value;render();});
-document.getElementById('decades').addEventListener('click',e=>{const p=e.target.closest('.pill');if(!p)return;st.dec=p.dataset.d;render();});
+document.getElementById('decades').addEventListener('click',e=>{const p=e.target.closest('.pill');if(!p)return;st.dec=p.dataset.d;st.yr='';render();});
+document.getElementById('years').addEventListener('click',e=>{const p=e.target.closest('.pill');if(!p)return;st.yr=p.dataset.y;push=true;render();});
 document.getElementById('fSaved').addEventListener('click',()=>{st.saved=!st.saved;render();});
 document.getElementById('fSeries').addEventListener('click',()=>{st.series=!st.series;render();});
 document.getElementById('fAw').addEventListener('click',()=>{st.aw=!st.aw;render();});
-document.getElementById('clear').addEventListener('click',()=>{Object.assign(st,{q:'',g:'',dec:'',saved:false,series:false,aw:false});document.getElementById('q').value='';document.getElementById('genre').value='';render();});
+document.getElementById('clear').addEventListener('click',()=>{Object.assign(st,{q:'',g:'',dec:'',yr:'',saved:false,series:false,aw:false});document.getElementById('q').value='';document.getElementById('genre').value='';render();});
 document.querySelector('main').addEventListener('click',e=>{
   const s=e.target.closest('.save');if(!s)return;
   const k=st.m+'|'+s.dataset.t;saved.has(k)?saved.delete(k):saved.add(k);persist();

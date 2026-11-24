@@ -25,6 +25,7 @@ for (const tab of TABS) {
   for (const [id, w] of Object.entries(d.works)) {
     if (!listed.has(id)) notes.push(`${tab}: ${id} isn't in any list`);
     if (typeof w.t !== 'string' || !Number.isInteger(w.y)) err(`${id} needs a title (t) and a year (y)`);
+    if (w.cw != null && (!Number.isInteger(w.cw) || w.cw < 1)) err(`${id} cw should be a positive integer, got ${w.cw}`);
     if (!w.ids || !w.s) { err(`${id} needs ids:{} and s:{}`); continue; }
     if (w.img) used.add(w.img);
     for (const k in w.ids) if (!PAGE[k]) err(`${id} has an id for unknown site "${k}"`);

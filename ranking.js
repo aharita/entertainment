@@ -62,6 +62,8 @@ function pageUrl(k,ids){
 }
 
 /* ---------- Scoring ---------- */
+// Staying-power boost for books that keep appearing on Amazon Charts (up to +0.05 on a log curve, capped at 200+ weeks)
+function chartBonus(m,cw){return m==='books'&&cw>0?0.05*Math.min(1,Math.log10(1+cw)/Math.log10(201)):0;}
 function scoreOf(s,src,base){
   let sum=0,wt=0;
   for(const p of src){const v=s[p.k];if(!v)continue;const r=p.to5(v[0]);const adj=(v[1]/(v[1]+p.m))*r+(p.m/(v[1]+p.m))*p.c;sum+=p.w*(adj-p.c);wt+=p.w;}
@@ -81,11 +83,12 @@ function rankList(m,list){
   const src=CFG[m].src;
   list.forEach(x=>{
     if(x.books){
-      x.books.forEach(b=>b.score=scoreOf(b.s,src,CFG[m].base));
+      x.books.forEach(b=>b.score=Math.min(5,scoreOf(b.s,src,CFG[m].base)+chartBonus(m,b.cw)));
       x.best=x.books.reduce((a,b)=>b.score>a.score?b:a);x.score=x.best.score;x.s=x.best.s;
       x.years=x.books.map(b=>b.y);x.y=Math.max(...x.years);x.y0=Math.min(...x.years);
       x.aw=x.books.flatMap(b=>(b.aw||[]).map(a=>a));
-    }else{x.score=scoreOf(x.s,src,CFG[m].base);x.years=[x.y];}
+      const cw=Math.max(0,...x.books.map(b=>b.cw||0));if(cw)x.cw=cw;
+    }else{x.score=Math.min(5,scoreOf(x.s,src,CFG[m].base)+chartBonus(m,x.cw));x.years=[x.y];}
     const v=src.filter(p=>x.s[p.k]).map(p=>p.to5(x.s[p.k][0]));x.spread=v.length>1?Math.max(...v)-Math.min(...v):0;
     x.win=(x.aw||[]).some(a=>!/nominee|nomination/i.test(a)||/^Won/.test(a));
   });
@@ -98,4 +101,4 @@ function checkedRange(d){
   for(const w of Object.values(d.works))for(const v of Object.values(w.s))if(v[2]){if(v[2]<lo)lo=v[2];if(v[2]>hi)hi=v[2];}
   return [lo,hi];
 }
-if(typeof module!=='undefined')module.exports={CFG,PAGE,pageUrl,scoreOf,expand,rankList,checkedRange};
+if(typeof module!=='undefined')module.exports={CFG,PAGE,pageUrl,chartBonus,scoreOf,expand,rankList,checkedRange};

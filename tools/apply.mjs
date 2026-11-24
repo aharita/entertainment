@@ -22,7 +22,7 @@ if (!file) { console.error('usage: node tools/apply.mjs patch.json [--date YYYY-
 const date = args.includes('--date') ? args[args.indexOf('--date') + 1] : today();
 const dry = args.includes('--dry');
 const patch = JSON.parse(fs.readFileSync(file, 'utf8'));
-const FIELDS = ['t', 'y', 'by', 'g', 'sum', 'img', 'aw', 'note', 'audQ'];
+const FIELDS = ['t', 'y', 'by', 'g', 'sum', 'img', 'aw', 'note', 'audQ', 'cw'];
 let problems = 0;
 const bad = m => { problems++; console.log('skipped: ' + m); };
 

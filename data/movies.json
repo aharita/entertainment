@@ -3646,6 +3646,2986 @@
     "lbx": [3.86, 153355, "2026-11-11"],
     "rt": [94, 1000, "2026-11-11"]
    }
+  },
+  "sinners-2025": {
+   "t": "Sinners",
+   "y": 2025,
+   "by": "Ryan Coogler",
+   "g": "Horror / Drama",
+   "sum": "Twin brothers return to their 1930s Mississippi hometown to open a juke joint, only to confront an ancient evil waiting behind closed doors.",
+   "img": "m151",
+   "aw": ["Won 4 Oscars of 16 nominations"],
+   "ids": {
+    "imdb": "tt31193180",
+    "lbx": "sinners-2025",
+    "rt": "m/sinners_2025"
+   },
+   "s": {
+    "imdb": [7.5, 541693, "2026-11-11"],
+    "lbx": [4.1, 5123688, "2026-11-24"],
+    "rt": [96, 25000, "2026-11-24"]
+   }
+  },
+  "one-battle-after-another-2025": {
+   "t": "One Battle After Another",
+   "y": 2025,
+   "by": "Paul Thomas Anderson",
+   "g": "Action / Thriller",
+   "sum": "Years after their radical days, an old enemy resurfaces, forcing a band of former revolutionaries to reunite and protect one of their daughters.",
+   "img": "m152",
+   "aw": ["Won 6 Oscars of 13 nominations"],
+   "ids": {
+    "imdb": "tt30144839",
+    "lbx": "one-battle-after-another",
+    "rt": "m/one_battle_after_another"
+   },
+   "s": {
+    "imdb": [7.6, 457145, "2026-11-11"],
+    "lbx": [4.11, 2944999, "2026-11-24"],
+    "rt": [85, 5000, "2026-11-24"]
+   }
+  },
+  "hamnet-2025": {
+   "t": "Hamnet",
+   "y": 2025,
+   "by": "Chloé Zhao",
+   "g": "Biography / Drama",
+   "sum": "In sixteenth-century England, Agnes and William Shakespeare navigate love, grief and art after the devastating loss of their young son.",
+   "img": "m153",
+   "aw": ["Won 1 Oscar of 8 nominations"],
+   "ids": {
+    "imdb": "tt14905854",
+    "lbx": "hamnet",
+    "rt": "m/hamnet"
+   },
+   "s": {
+    "imdb": [7.8, 141932, "2026-11-11"],
+    "lbx": [4.2, 1810653, "2026-11-24"],
+    "rt": [93, 2500, "2026-11-24"]
+   }
+  },
+  "f1-the-movie-2025": {
+   "t": "F1: The Movie",
+   "y": 2025,
+   "by": "Joseph Kosinski",
+   "g": "Drama / Sport",
+   "sum": "A retired Formula 1 driver returns to the grid decades after a near-fatal crash to mentor a rising rookie and rescue a struggling team.",
+   "img": "m154",
+   "ids": {
+    "imdb": "tt16311594",
+    "lbx": "f1",
+    "rt": "m/f1_the_movie"
+   },
+   "s": {
+    "imdb": [7.6, 401401, "2026-11-11"],
+    "lbx": [3.65, 2185413, "2026-11-24"],
+    "rt": [97, 10000, "2026-11-24"]
+   }
+  },
+  "marty-supreme-2025": {
+   "t": "Marty Supreme",
+   "y": 2025,
+   "by": "Josh Safdie",
+   "g": "Comedy / Drama",
+   "sum": "An ambitious young New York hustler bets everything on turning underground table tennis into stardom across 1950s clubs and tournaments.",
+   "img": "m155",
+   "aw": ["9 Oscar nominations"],
+   "ids": {
+    "imdb": "tt32916440",
+    "lbx": "marty-supreme",
+    "rt": "m/marty_supreme"
+   },
+   "s": {
+    "imdb": [7.5, 229559, "2026-11-11"],
+    "lbx": [4.01, 3258443, "2026-11-24"],
+    "rt": [82, 5000, "2026-11-24"]
+   }
+  },
+  "sentimental-value-2025": {
+   "t": "Sentimental Value",
+   "y": 2025,
+   "by": "Joachim Trier",
+   "g": "Drama",
+   "sum": "Two estranged Oslo sisters reconnect with their filmmaker father when he offers the older daughter the lead role in a deeply personal comeback project.",
+   "img": "m156",
+   "aw": ["Won 1 Oscar of 9 nominations"],
+   "ids": {
+    "imdb": "tt27714581",
+    "lbx": "sentimental-value-2025",
+    "rt": "m/sentimental_value"
+   },
+   "s": {
+    "imdb": [7.7, 93332, "2026-11-11"],
+    "lbx": [4.15, 1074917, "2026-11-24"],
+    "rt": [94, 500, "2026-11-24"]
+   }
+  },
+  "frankenstein-2025": {
+   "t": "Frankenstein",
+   "y": 2025,
+   "by": "Guillermo del Toro",
+   "g": "Sci-Fi / Horror",
+   "sum": "A brilliant but arrogant scientist breathes life into a stitched-together creature in Guillermo del Toro's gothic retelling of Mary Shelley's novel.",
+   "img": "m157",
+   "aw": ["Won 3 Oscars of 9 nominations"],
+   "ids": {
+    "imdb": "tt1312221",
+    "lbx": "frankenstein-2025",
+    "rt": "m/frankenstein_2025"
+   },
+   "s": {
+    "imdb": [7.4, 346949, "2026-11-11"],
+    "lbx": [3.83, 2855002, "2026-11-24"],
+    "rt": [94, 1000, "2026-11-24"]
+   }
+  },
+  "bugonia-2025": {
+   "t": "Bugonia",
+   "y": 2025,
+   "by": "Yorgos Lanthimos",
+   "g": "Sci-Fi / Comedy",
+   "sum": "Two conspiracy-obsessed men kidnap the powerful CEO of a major corporation, convinced she is secretly an alien bent on destroying Earth.",
+   "img": "m158",
+   "aw": ["4 Oscar nominations"],
+   "ids": {
+    "imdb": "tt12300742",
+    "lbx": "bugonia",
+    "rt": "m/bugonia"
+   },
+   "s": {
+    "imdb": [7.4, 234008, "2026-11-11"],
+    "lbx": [3.83, 2190632, "2026-11-24"],
+    "rt": [84, 1000, "2026-11-24"]
+   }
+  },
+  "train-dreams-2025": {
+   "t": "Train Dreams",
+   "y": 2025,
+   "by": "Clint Bentley",
+   "g": "Drama",
+   "sum": "An orphan grows up to become a logger and railroad worker in the early twentieth-century Pacific Northwest, experiencing love and quiet endurance.",
+   "img": "m159",
+   "aw": ["4 Oscar nominations"],
+   "ids": {
+    "imdb": "tt29768334",
+    "lbx": "train-dreams",
+    "rt": "m/train_dreams"
+   },
+   "s": {
+    "imdb": [7.5, 119043, "2026-11-11"],
+    "lbx": [4.08, 775121, "2026-11-24"],
+    "rt": [91, 100, "2026-11-24"]
+   }
+  },
+  "weapons-2025": {
+   "t": "Weapons",
+   "y": 2025,
+   "by": "Zach Cregger",
+   "g": "Horror / Mystery",
+   "sum": "After almost every student in a single elementary classroom vanishes at 2:17 a.m., a small community unravels as dark secrets emerge.",
+   "img": "m160",
+   "ids": {
+    "imdb": "tt26581740",
+    "lbx": "weapons-2025",
+    "rt": "m/weapons"
+   },
+   "s": {
+    "imdb": [7.4, 424483, "2026-11-11"],
+    "lbx": [3.57, 3506924, "2026-11-24"],
+    "rt": [85, 10000, "2026-11-24"]
+   }
+  },
+  "the-wild-robot-2024": {
+   "t": "The Wild Robot",
+   "y": 2024,
+   "by": "Chris Sanders",
+   "g": "Animation / Sci-Fi",
+   "sum": "Shipwrecked on an uninhabited island, an intelligent service robot learns to survive in the wild and adopts an orphaned gosling.",
+   "img": "m161",
+   "aw": ["3 Oscar nominations"],
+   "ids": {
+    "imdb": "tt29623480",
+    "lbx": "the-wild-robot",
+    "rt": "m/the_wild_robot"
+   },
+   "s": {
+    "imdb": [8.1, 242368, "2026-11-11"],
+    "lbx": [4.21, 1489683, "2026-11-24"],
+    "rt": [98, 5000, "2026-11-24"]
+   }
+  },
+  "i-m-still-here-2024": {
+   "t": "I'm Still Here",
+   "y": 2024,
+   "by": "Walter Salles",
+   "g": "Biography / Drama",
+   "sum": "During Brazil's military dictatorship in 1971, Eunice Paiva fights for truth and justice after her husband is taken away for questioning.",
+   "img": "m162",
+   "aw": ["Won 1 Oscar of 3 nominations"],
+   "ids": {
+    "imdb": "tt14961016",
+    "lbx": "im-still-here-2024",
+    "rt": "m/im_still_here_2024"
+   },
+   "s": {
+    "imdb": [8.1, 173067, "2026-11-11"],
+    "lbx": [4.34, 830814, "2026-11-24"],
+    "rt": [97, 500, "2026-11-24"]
+   }
+  },
+  "flow-2024": {
+   "t": "Flow",
+   "y": 2024,
+   "by": "Gints Zilbalodis",
+   "g": "Animation / Adventure",
+   "sum": "When a massive flood submerges a world without humans, a solitary black cat learns to survive alongside a capybara, a lemur, a bird and a dog.",
+   "img": "m163",
+   "aw": ["Won 1 Oscar of 2 nominations"],
+   "ids": {
+    "imdb": "tt4772188",
+    "lbx": "flow-2024",
+    "rt": "m/flow_2024"
+   },
+   "s": {
+    "imdb": [7.8, 155579, "2026-11-11"],
+    "lbx": [4.1, 1140225, "2026-11-24"],
+    "rt": [98, 500, "2026-11-24"]
+   }
+  },
+  "anora-2024": {
+   "t": "Anora",
+   "y": 2024,
+   "by": "Sean Baker",
+   "g": "Comedy / Drama",
+   "sum": "A Brooklyn stripper impulsively marries the reckless son of a Russian oligarch, sparking a frantic chase across the city when his family flies in to annul it.",
+   "img": "m164",
+   "aw": ["Won 5 Oscars of 6 nominations"],
+   "ids": {
+    "imdb": "tt28607951",
+    "lbx": "anora",
+    "rt": "m/anora"
+   },
+   "s": {
+    "imdb": [7.4, 314275, "2026-11-11"],
+    "lbx": [3.76, 2694267, "2026-11-24"],
+    "rt": [84, 1000, "2026-11-24"]
+   }
+  },
+  "conclave-2024": {
+   "t": "Conclave",
+   "y": 2024,
+   "by": "Edward Berger",
+   "g": "Drama / Thriller",
+   "sum": "Charged with running the secretive papal election after the pope's sudden death, Cardinal Lawrence uncovers a trail of buried secrets among the contenders.",
+   "img": "m165",
+   "aw": ["Won 1 Oscar of 8 nominations"],
+   "ids": {
+    "imdb": "tt20215234",
+    "lbx": "conclave",
+    "rt": "m/conclave"
+   },
+   "s": {
+    "imdb": [7.4, 290957, "2026-11-11"],
+    "lbx": [3.92, 2053191, "2026-11-24"],
+    "rt": [86, 2500, "2026-11-24"]
+   }
+  },
+  "the-substance-2024": {
+   "t": "The Substance",
+   "y": 2024,
+   "by": "Coralie Fargeat",
+   "g": "Sci-Fi / Horror",
+   "sum": "Fired on her fiftieth birthday, a fading television star turns to an experimental black-market serum that creates a younger, idealized version of herself.",
+   "img": "m166",
+   "aw": ["Won 1 Oscar of 5 nominations"],
+   "ids": {
+    "imdb": "tt17526714",
+    "lbx": "the-substance",
+    "rt": "m/the_substance"
+   },
+   "s": {
+    "imdb": [7.2, 475473, "2026-11-11"],
+    "lbx": [3.72, 4020212, "2026-11-24"],
+    "rt": [76, 1000, "2026-11-24"]
+   }
+  },
+  "wicked-2024": {
+   "t": "Wicked",
+   "y": 2024,
+   "by": "Jon M. Chu",
+   "g": "Fantasy / Musical",
+   "sum": "Misunderstood for her green skin, a gifted young woman named Elphaba forms an unlikely friendship with bubbly Glinda at Shiz University.",
+   "img": "m167",
+   "aw": ["Won 2 Oscars of 10 nominations"],
+   "ids": {
+    "imdb": "tt1262426",
+    "lbx": "wicked-2024",
+    "rt": "m/wicked_2024"
+   },
+   "s": {
+    "imdb": [7.3, 259987, "2026-11-11"],
+    "lbx": [3.73, 2959325, "2026-11-24"],
+    "rt": [95, 25000, "2026-11-24"]
+   }
+  },
+  "the-holdovers-2023": {
+   "t": "The Holdovers",
+   "y": 2023,
+   "by": "Alexander Payne",
+   "g": "Comedy / Drama",
+   "sum": "A curmudgeonly classics teacher stays at a New England boarding school over Christmas break with a grieving cook and one stranded student.",
+   "img": "m168",
+   "aw": ["Won 1 Oscar of 5 nominations"],
+   "ids": {
+    "imdb": "tt14849194",
+    "lbx": "the-holdovers",
+    "rt": "m/the_holdovers"
+   },
+   "s": {
+    "imdb": [7.9, 276258, "2026-11-11"],
+    "lbx": [4.27, 1674150, "2026-11-24"],
+    "rt": [92, 1000, "2026-11-24"]
+   }
+  },
+  "past-lives-2023": {
+   "t": "Past Lives",
+   "y": 2023,
+   "by": "Celine Song",
+   "g": "Drama / Romance",
+   "sum": "Two childhood sweethearts separated when one family emigrates from South Korea reconnect twenty-four years later over one week in New York.",
+   "img": "m169",
+   "aw": ["2 Oscar nominations"],
+   "ids": {
+    "imdb": "tt13238346",
+    "lbx": "past-lives",
+    "rt": "m/past_lives"
+   },
+   "s": {
+    "imdb": [7.8, 180067, "2026-11-11"],
+    "lbx": [4.16, 1918980, "2026-11-24"],
+    "rt": [93, 500, "2026-11-24"]
+   }
+  },
+  "poor-things-2023": {
+   "t": "Poor Things",
+   "y": 2023,
+   "by": "Yorgos Lanthimos",
+   "g": "Sci-Fi / Comedy",
+   "sum": "Brought back to life by an unorthodox surgeon, Bella Baxter flees her sheltered home on a dizzying voyage of self-discovery across Europe.",
+   "img": "m170",
+   "aw": ["Won 4 Oscars of 11 nominations"],
+   "ids": {
+    "imdb": "tt14230458",
+    "lbx": "poor-things-2023",
+    "rt": "m/poor_things"
+   },
+   "s": {
+    "imdb": [7.7, 427709, "2026-11-11"],
+    "lbx": [3.91, 2716529, "2026-11-24"],
+    "rt": [80, 1000, "2026-11-24"]
+   }
+  },
+  "godzilla-minus-one-2023": {
+   "t": "Godzilla Minus One",
+   "y": 2023,
+   "by": "Takashi Yamazaki",
+   "g": "Sci-Fi / Action",
+   "sum": "Already devastated at the end of World War II, Japan faces a towering atomic monster while a traumatized ex-pilot seeks a second chance at courage.",
+   "img": "m171",
+   "aw": ["Won 1 Oscar"],
+   "ids": {
+    "imdb": "tt23289160",
+    "lbx": "godzilla-minus-one",
+    "rt": "m/godzilla_minus_one"
+   },
+   "s": {
+    "imdb": [7.7, 237968, "2026-11-11"],
+    "lbx": [4.08, 1108978, "2026-11-24"],
+    "rt": [98, 5000, "2026-11-24"]
+   }
+  },
+  "anatomy-of-a-fall-2023": {
+   "t": "Anatomy of a Fall",
+   "y": 2023,
+   "by": "Justine Triet",
+   "g": "Crime / Drama",
+   "sum": "When a man plunges to his death at a remote Alpine chalet, his wife stands trial with only their visually impaired son as witness to the marriage.",
+   "img": "m172",
+   "aw": ["Won 1 Oscar of 5 nominations"],
+   "ids": {
+    "imdb": "tt17009710",
+    "lbx": "anatomy-of-a-fall",
+    "rt": "m/anatomy_of_a_fall"
+   },
+   "s": {
+    "imdb": [7.6, 240164, "2026-11-11"],
+    "lbx": [4.12, 1598482, "2026-11-24"],
+    "rt": [91, 100, "2026-11-24"]
+   }
+  },
+  "perfect-days-2023": {
+   "t": "Perfect Days",
+   "y": 2023,
+   "by": "Wim Wenders",
+   "g": "Drama",
+   "sum": "A quiet Tokyo toilet cleaner finds deep contentment in his daily routine, cassette tapes, paperbacks and brief human encounters.",
+   "img": "m173",
+   "aw": ["1 Oscar nomination"],
+   "ids": {
+    "imdb": "tt27503384",
+    "lbx": "perfect-days-2023",
+    "rt": "m/perfect_days_2023"
+   },
+   "s": {
+    "imdb": [7.9, 114921, "2026-11-11"],
+    "lbx": [4.32, 950075, "2026-11-24"],
+    "rt": [93, 100, "2026-11-24"]
+   }
+  },
+  "the-batman-2022": {
+   "t": "The Batman",
+   "y": 2022,
+   "by": "Matt Reeves",
+   "g": "Action / Crime",
+   "sum": "In his second year stalking Gotham's streets, Bruce Wayne trails a serial killer targeting the city's elite with cryptic riddles.",
+   "img": "m174",
+   "aw": ["3 Oscar nominations"],
+   "ids": {
+    "imdb": "tt1877830",
+    "lbx": "the-batman",
+    "rt": "m/the_batman"
+   },
+   "s": {
+    "imdb": [7.8, 957492, "2026-11-11"],
+    "lbx": [4.06, 4458601, "2026-11-24"],
+    "rt": [87, 10000, "2026-11-24"]
+   }
+  },
+  "puss-in-boots-the-last-wish-2022": {
+   "t": "Puss in Boots: The Last Wish",
+   "y": 2022,
+   "by": "Joel Crawford",
+   "g": "Animation / Adventure",
+   "sum": "With eight of his nine lives burned through, the swashbuckling feline Puss sets out to find the mythical Wishing Star before a relentless bounty hunter catches him.",
+   "img": "m175",
+   "aw": ["1 Oscar nomination"],
+   "ids": {
+    "imdb": "tt3915174",
+    "lbx": "puss-in-boots-the-last-wish",
+    "rt": "m/puss_in_boots_the_last_wish"
+   },
+   "s": {
+    "imdb": [7.9, 234183, "2026-11-11"],
+    "lbx": [4.13, 2035835, "2026-11-24"],
+    "rt": [94, 5000, "2026-11-24"]
+   }
+  },
+  "all-quiet-on-the-western-front-2022": {
+   "t": "All Quiet on the Western Front",
+   "y": 2022,
+   "by": "Edward Berger",
+   "g": "Drama / War",
+   "sum": "Idealistic teenager Paul Bäumer enlists with his friends in the German army during World War I, only to face relentless slaughter in the trenches.",
+   "img": "m176",
+   "aw": ["Won 4 Oscars of 9 nominations"],
+   "ids": {
+    "imdb": "tt1016150",
+    "lbx": "all-quiet-on-the-western-front-2022",
+    "rt": "m/all_quiet_on_the_western_front_2022"
+   },
+   "s": {
+    "imdb": [7.8, 350126, "2026-11-11"],
+    "lbx": [4.11, 1314965, "2026-11-24"],
+    "rt": [90, 2500, "2026-11-24"]
+   }
+  },
+  "the-banshees-of-inisherin-2022": {
+   "t": "The Banshees of Inisherin",
+   "y": 2022,
+   "by": "Martin McDonagh",
+   "g": "Comedy / Drama",
+   "sum": "On a remote Irish island in 1923, a lifelong friendship fractures overnight when one man calmly announces he never wants to speak to the other again.",
+   "img": "m177",
+   "aw": ["9 Oscar nominations"],
+   "ids": {
+    "imdb": "tt11813216",
+    "lbx": "the-banshees-of-inisherin",
+    "rt": "m/the_banshees_of_inisherin"
+   },
+   "s": {
+    "imdb": [7.6, 302789, "2026-11-11"],
+    "lbx": [4.12, 1263131, "2026-11-24"],
+    "rt": [75, 500, "2026-11-24"]
+   }
+  },
+  "aftersun-2022": {
+   "t": "Aftersun",
+   "y": 2022,
+   "by": "Charlotte Wells",
+   "g": "Drama",
+   "sum": "Decades after a sunlit package holiday in late-1990s Turkey, a woman replays old camcorder tapes to understand the young father she barely knew.",
+   "img": "m178",
+   "aw": ["1 Oscar nomination"],
+   "ids": {
+    "imdb": "tt19770238",
+    "lbx": "aftersun",
+    "rt": "m/aftersun"
+   },
+   "s": {
+    "imdb": [7.6, 135151, "2026-11-11"],
+    "lbx": [4.21, 1756107, "2026-11-24"],
+    "rt": [81, 1000, "2026-11-24"]
+   }
+  },
+  "rrr-2022": {
+   "t": "RRR",
+   "y": 2022,
+   "by": "S. S. Rajamouli",
+   "g": "Action / Drama",
+   "sum": "Set in 1920s British-ruled India, two real-life revolutionaries unknowingly forge a fierce brotherhood before their opposing missions collide.",
+   "img": "m179",
+   "aw": ["Won 1 Oscar"],
+   "ids": {
+    "imdb": "tt8178634",
+    "lbx": "rrr",
+    "rt": "m/rrr"
+   },
+   "s": {
+    "imdb": [7.8, 228774, "2026-11-11"],
+    "lbx": [4.21, 378474, "2026-11-24"],
+    "rt": [94, 500, "2026-11-24"]
+   }
+  },
+  "coda-2021": {
+   "t": "CODA",
+   "y": 2021,
+   "by": "Sian Heder",
+   "g": "Comedy / Drama",
+   "sum": "The only hearing member of a deaf fishing family, high schooler Ruby must choose between her gift for singing and keeping the family boat afloat.",
+   "img": "m180",
+   "aw": ["Won 3 Oscars of 3 nominations"],
+   "ids": {
+    "imdb": "tt10366460",
+    "lbx": "coda-2021",
+    "rt": "m/coda_2021"
+   },
+   "s": {
+    "imdb": [8, 234709, "2026-11-11"],
+    "lbx": [3.88, 465258, "2026-11-24"],
+    "rt": [91, 2500, "2026-11-24"]
+   }
+  },
+  "the-worst-person-in-the-world-2021": {
+   "t": "The Worst Person in the World",
+   "y": 2021,
+   "by": "Joachim Trier",
+   "g": "Comedy / Drama",
+   "sum": "Across twelve chapters in modern Oslo, restless twenty-something Julie ricochets between careers and lovers as she tries to decide who she wants to become.",
+   "img": "m181",
+   "aw": ["2 Oscar nominations"],
+   "ids": {
+    "imdb": "tt10370710",
+    "lbx": "the-worst-person-in-the-world",
+    "rt": "m/the_worst_person_in_the_world"
+   },
+   "s": {
+    "imdb": [7.7, 134252, "2026-11-11"],
+    "lbx": [4.07, 1110717, "2026-11-24"],
+    "rt": [88, 100, "2026-11-24"]
+   }
+  },
+  "the-mitchells-vs-the-machines-2021": {
+   "t": "The Mitchells vs. the Machines",
+   "y": 2021,
+   "by": "Mike Rianda",
+   "g": "Animation / Sci-Fi",
+   "sum": "A quirky family's cross-country college road trip turns into humanity's last hope when smart devices stage a global robot uprising.",
+   "img": "m182",
+   "aw": ["1 Oscar nomination"],
+   "ids": {
+    "imdb": "tt7979580",
+    "lbx": "the-mitchells-vs-the-machines",
+    "rt": "m/the_mitchells_vs_the_machines"
+   },
+   "s": {
+    "imdb": [7.6, 145971, "2026-11-11"],
+    "lbx": [3.81, 698854, "2026-11-24"],
+    "rt": [90, 2500, "2026-11-24"]
+   }
+  },
+  "tick-tick-boom-2021": {
+   "t": "tick, tick... BOOM!",
+   "y": 2021,
+   "by": "Lin-Manuel Miranda",
+   "g": "Biography / Musical",
+   "sum": "Approaching thirty while waiting tables in New York, composer Jon Larson races to finish a workshop musical before his youth slips away.",
+   "img": "m183",
+   "aw": ["2 Oscar nominations"],
+   "ids": {
+    "imdb": "tt8721424",
+    "lbx": "tick-tick-boom-2021",
+    "rt": "m/tick_tick_boom"
+   },
+   "s": {
+    "imdb": [7.5, 130964, "2026-11-11"],
+    "lbx": [3.86, 930781, "2026-11-24"],
+    "rt": [96, 50, "2026-11-24"]
+   }
+  },
+  "the-last-duel-2021": {
+   "t": "The Last Duel",
+   "y": 2021,
+   "by": "Ridley Scott",
+   "g": "Drama / History",
+   "sum": "Fourteenth-century France's final legally sanctioned trial by combat unfolds from the conflicting perspectives of a knight, his squire and his wife.",
+   "img": "m184",
+   "ids": {
+    "imdb": "tt4244994",
+    "lbx": "the-last-duel-2021",
+    "rt": "m/the_last_duel_2021"
+   },
+   "s": {
+    "imdb": [7.3, 212186, "2026-11-11"],
+    "lbx": [3.75, 369619, "2026-11-24"],
+    "rt": [81, 1000, "2026-11-24"]
+   }
+  },
+  "judas-and-the-black-messiah-2021": {
+   "t": "Judas and the Black Messiah",
+   "y": 2021,
+   "by": "Shaka King",
+   "g": "Biography / Drama",
+   "sum": "Coerced by the FBI, petty thief William O'Neal infiltrates the Illinois Black Panther Party led by charismatic organizer Fred Hampton.",
+   "img": "m185",
+   "aw": ["Won 2 Oscars of 6 nominations"],
+   "ids": {
+    "imdb": "tt9784798",
+    "lbx": "judas-and-the-black-messiah",
+    "rt": "m/judas_and_the_black_messiah"
+   },
+   "s": {
+    "imdb": [7.4, 116628, "2026-11-11"],
+    "lbx": [4.04, 349325, "2026-11-24"],
+    "rt": [95, 500, "2026-11-24"]
+   }
+  },
+  "soul-2020": {
+   "t": "Soul",
+   "y": 2020,
+   "by": "Pete Docter",
+   "g": "Animation / Fantasy",
+   "sum": "Just as middle-school band teacher Joe Gardner lands his big jazz break, a misstep sends his soul tumbling into the whimsical realm before life.",
+   "img": "m186",
+   "aw": ["Won 2 Oscars of 3 nominations"],
+   "ids": {
+    "imdb": "tt2948372",
+    "lbx": "soul-2020",
+    "rt": "m/soul"
+   },
+   "s": {
+    "imdb": [8, 461216, "2026-11-11"],
+    "lbx": [3.95, 2730304, "2026-11-24"],
+    "rt": [88, 5000, "2026-11-24"]
+   }
+  },
+  "the-father-2020": {
+   "t": "The Father",
+   "y": 2020,
+   "by": "Florian Zeller",
+   "g": "Drama",
+   "sum": "An aging Londoner losing his grip on memory refuses every caretaker his daughter brings, leaving reality itself shifting from scene to scene.",
+   "img": "m187",
+   "aw": ["Won 2 Oscars of 6 nominations"],
+   "ids": {
+    "imdb": "tt10272386",
+    "lbx": "the-father-2020",
+    "rt": "m/the_father_2021"
+   },
+   "s": {
+    "imdb": [8.2, 251995, "2026-11-11"],
+    "lbx": [4.3, 462765, "2026-11-24"],
+    "rt": [88, 250, "2026-11-24"]
+   }
+  },
+  "another-round-2020": {
+   "t": "Another Round",
+   "y": 2020,
+   "by": "Thomas Vinterberg",
+   "g": "Comedy / Drama",
+   "sum": "Four jaded high-school teachers test a fringe theory that keeping a slight, steady blood-alcohol level all day will restore their creative spark.",
+   "img": "m188",
+   "aw": ["Won 1 Oscar of 2 nominations"],
+   "ids": {
+    "imdb": "tt10288566",
+    "lbx": "another-round",
+    "rt": "m/another_round"
+   },
+   "s": {
+    "imdb": [7.7, 232761, "2026-11-11"],
+    "lbx": [4.11, 743286, "2026-11-24"],
+    "rt": [90, 1000, "2026-11-24"]
+   }
+  },
+  "wolfwalkers-2020": {
+   "t": "Wolfwalkers",
+   "y": 2020,
+   "by": "Tomm Moore, Ross Stewart",
+   "g": "Animation / Fantasy",
+   "sum": "A young English apprentice hunter sent to Ireland befriends a free-spirited girl from a forest tribe rumored to transform into wolves by night.",
+   "img": "m189",
+   "aw": ["1 Oscar nomination"],
+   "ids": {
+    "imdb": "tt5198068",
+    "lbx": "wolfwalkers",
+    "rt": "m/wolfwalkers"
+   },
+   "s": {
+    "imdb": [8, 46724, "2026-11-11"],
+    "lbx": [4.25, 198216, "2026-11-24"],
+    "rt": [98, 50, "2026-11-24"]
+   }
+  },
+  "palm-springs-2020": {
+   "t": "Palm Springs",
+   "y": 2020,
+   "by": "Max Barbakow",
+   "g": "Sci-Fi / Comedy",
+   "sum": "Stuck reliving the same desert destination wedding on an endless time loop, Nyles crosses paths with a reluctant maid of honor trapped right alongside him.",
+   "img": "m190",
+   "ids": {
+    "imdb": "tt9484998",
+    "lbx": "palm-springs-2020",
+    "rt": "m/palm_springs_2020"
+   },
+   "s": {
+    "imdb": [7.4, 221040, "2026-11-11"],
+    "lbx": [3.76, 940780, "2026-11-24"],
+    "rt": [89, 2500, "2026-11-24"]
+   }
+  },
+  "minari-2020": {
+   "t": "Minari",
+   "y": 2020,
+   "by": "Lee Isaac Chung",
+   "g": "Drama",
+   "sum": "In the 1980s, a Korean American family moves to rural Arkansas in pursuit of their father's stubborn dream of building a produce farm.",
+   "img": "m191",
+   "aw": ["Won 1 Oscar of 6 nominations"],
+   "ids": {
+    "imdb": "tt10633456",
+    "lbx": "minari",
+    "rt": "m/minari"
+   },
+   "s": {
+    "imdb": [7.4, 128072, "2026-11-11"],
+    "lbx": [4.09, 547369, "2026-11-24"],
+    "rt": [92, 250, "2026-11-24"]
+   }
+  },
+  "knives-out-2019": {
+   "t": "Knives Out",
+   "y": 2019,
+   "by": "Rian Johnson",
+   "g": "Comedy / Mystery",
+   "sum": "Suave detective Benoit Blanc investigates a wealthy crime novelist's sudden death inside a manor packed with greedy, scheming relatives.",
+   "img": "m192",
+   "aw": ["1 Oscar nomination"],
+   "ids": {
+    "imdb": "tt8946378",
+    "lbx": "knives-out-2019",
+    "rt": "m/knives_out"
+   },
+   "s": {
+    "imdb": [7.9, 896743, "2026-11-11"],
+    "lbx": [3.96, 4427636, "2026-11-24"],
+    "rt": [92, 25000, "2026-11-24"]
+   }
+  },
+  "jojo-rabbit-2019": {
+   "t": "Jojo Rabbit",
+   "y": 2019,
+   "by": "Taika Waititi",
+   "g": "Comedy / Drama",
+   "sum": "A lonely ten-year-old boy in late-WWII Germany sees his blind fanaticism shaken when he discovers his mother hiding a Jewish teenager in the attic.",
+   "img": "m193",
+   "aw": ["Won 1 Oscar of 6 nominations"],
+   "ids": {
+    "imdb": "tt2584384",
+    "lbx": "jojo-rabbit",
+    "rt": "m/jojo_rabbit"
+   },
+   "s": {
+    "imdb": [7.9, 497401, "2026-11-11"],
+    "lbx": [4.04, 2420205, "2026-11-24"],
+    "rt": [94, 5000, "2026-11-24"]
+   }
+  },
+  "green-book-2018": {
+   "t": "Green Book",
+   "y": 2018,
+   "by": "Peter Farrelly",
+   "g": "Comedy / Drama",
+   "sum": "A tough Italian-American bouncer drives refined Black pianist Don Shirley through the 1962 segregated American South on a concert tour.",
+   "img": "m194",
+   "aw": ["Won 3 Oscars of 5 nominations"],
+   "ids": {
+    "imdb": "tt6966692",
+    "lbx": "green-book",
+    "rt": "m/green_book"
+   },
+   "s": {
+    "imdb": [8.2, 711364, "2026-11-11"],
+    "lbx": [3.91, 1368569, "2026-11-24"],
+    "rt": [92, 10000, "2026-11-24"]
+   }
+  },
+  "shoplifters-2018": {
+   "t": "Shoplifters",
+   "y": 2018,
+   "by": "Hirokazu Kore-eda",
+   "g": "Crime / Drama",
+   "sum": "A tight-knit Tokyo household living on odd jobs and shoplifting takes in a bruised neighborhood girl, bringing hidden pasts to light.",
+   "img": "m195",
+   "aw": ["1 Oscar nomination"],
+   "ids": {
+    "imdb": "tt8075192",
+    "lbx": "shoplifters",
+    "rt": "m/shoplifters"
+   },
+   "s": {
+    "imdb": [7.9, 97290, "2026-11-11"],
+    "lbx": [4.31, 324001, "2026-11-24"],
+    "rt": [91, 2500, "2026-11-24"]
+   }
+  },
+  "capernaum-2018": {
+   "t": "Capernaum",
+   "y": 2018,
+   "by": "Nadine Labaki",
+   "g": "Drama",
+   "sum": "Surviving on the streets of Beirut, a fiercely resourceful twelve-year-old sues his negligent parents for bringing him into the world.",
+   "img": "m196",
+   "aw": ["1 Oscar nomination"],
+   "ids": {
+    "imdb": "tt8267604",
+    "lbx": "capernaum",
+    "rt": "m/capernaum"
+   },
+   "s": {
+    "imdb": [8.4, 128058, "2026-11-11"],
+    "lbx": [4.24, 155680, "2026-11-24"],
+    "rt": [93, 1000, "2026-11-24"]
+   }
+  },
+  "isle-of-dogs-2018": {
+   "t": "Isle of Dogs",
+   "y": 2018,
+   "by": "Wes Anderson",
+   "g": "Animation / Sci-Fi",
+   "sum": "After all dogs in a Japanese metropolis are banished to a sprawling Trash Island, a twelve-year-old boy flies there to rescue his loyal companion.",
+   "img": "m197",
+   "aw": ["2 Oscar nominations"],
+   "ids": {
+    "imdb": "tt5104604",
+    "lbx": "isle-of-dogs-2018",
+    "rt": "m/isle_of_dogs_2018"
+   },
+   "s": {
+    "imdb": [7.8, 216084, "2026-11-11"],
+    "lbx": [4.09, 1352422, "2026-11-24"],
+    "rt": [87, 5000, "2026-11-24"]
+   }
+  },
+  "logan-2017": {
+   "t": "Logan",
+   "y": 2017,
+   "by": "James Mangold",
+   "g": "Action / Sci-Fi",
+   "sum": "In a bleak near future, an aging and battered Wolverine caring for an ailing Charles Xavier reluctantly escorts a hunted young mutant to safety.",
+   "img": "m198",
+   "aw": ["1 Oscar nomination"],
+   "ids": {
+    "imdb": "tt3315342",
+    "lbx": "logan-2017",
+    "rt": "m/logan_2017"
+   },
+   "s": {
+    "imdb": [8.1, 946828, "2026-11-11"],
+    "lbx": [4.13, 1617699, "2026-11-24"],
+    "rt": [91, 50000, "2026-11-24"]
+   }
+  },
+  "three-billboards-outside-ebbing-missouri-2017": {
+   "t": "Three Billboards Outside Ebbing, Missouri",
+   "y": 2017,
+   "by": "Martin McDonagh",
+   "g": "Comedy / Drama",
+   "sum": "Frustrated by police inaction seven months after her daughter's murder, a grieving mother rents three roadside billboards to publicly shame the town sheriff.",
+   "img": "m199",
+   "aw": ["Won 2 Oscars of 7 nominations"],
+   "ids": {
+    "imdb": "tt5027774",
+    "lbx": "three-billboards-outside-ebbing-missouri",
+    "rt": "m/three_billboards_outside_ebbing_missouri"
+   },
+   "s": {
+    "imdb": [8.1, 619972, "2026-11-11"],
+    "lbx": [4.07, 910429, "2026-11-24"],
+    "rt": [87, 10000, "2026-11-24"]
+   }
+  },
+  "get-out-2017": {
+   "t": "Get Out",
+   "y": 2017,
+   "by": "Jordan Peele",
+   "g": "Horror / Mystery",
+   "sum": "Chris travels upstate for a weekend to meet his girlfriend's wealthy white parents, where unsettling politeness soon turns sinister.",
+   "img": "m200",
+   "aw": ["Won 1 Oscar of 4 nominations"],
+   "ids": {
+    "imdb": "tt5052448",
+    "lbx": "get-out-2017",
+    "rt": "m/get_out"
+   },
+   "s": {
+    "imdb": [7.8, 846010, "2026-11-11"],
+    "lbx": [4.13, 4956876, "2026-11-24"],
+    "rt": [86, 50000, "2026-11-24"]
+   }
+  },
+  "paddington-2-2017": {
+   "t": "Paddington 2",
+   "y": 2017,
+   "by": "Paul King",
+   "g": "Comedy / Family",
+   "sum": "Happily settled in London, Paddington Bear is framed for stealing a rare pop-up book and must win over cynical fellow inmates from prison.",
+   "img": "m201",
+   "ids": {
+    "imdb": "tt4468740",
+    "lbx": "paddington-2",
+    "rt": "m/paddington_2"
+   },
+   "s": {
+    "imdb": [7.8, 117382, "2026-11-11"],
+    "lbx": [4.1, 769011, "2026-11-24"],
+    "rt": [89, 10000, "2026-11-24"]
+   }
+  },
+  "la-la-land-2016": {
+   "t": "La La Land",
+   "y": 2016,
+   "by": "Damien Chazelle",
+   "g": "Comedy / Musical",
+   "sum": "A struggling actress and a fiercely traditional jazz pianist chase their artistic dreams in Los Angeles while trying to hold onto each other.",
+   "img": "m202",
+   "aw": ["Won 6 Oscars of 14 nominations"],
+   "ids": {
+    "imdb": "tt3783958",
+    "lbx": "la-la-land",
+    "rt": "m/la_la_land"
+   },
+   "s": {
+    "imdb": [8, 784417, "2026-11-11"],
+    "lbx": [4.13, 5445023, "2026-11-24"],
+    "rt": [82, 50000, "2026-11-24"]
+   }
+  },
+  "the-handmaiden-2016": {
+   "t": "The Handmaiden",
+   "y": 2016,
+   "by": "Park Chan-wook",
+   "g": "Drama / Thriller",
+   "sum": "Hired to assist a con man in 1930s Japanese-occupied Korea, a pickpocket posing as a maid hatches a twisty double-cross involving a wealthy heiress.",
+   "img": "m203",
+   "ids": {
+    "imdb": "tt4016934",
+    "lbx": "the-handmaiden",
+    "rt": "m/the_handmaiden"
+   },
+   "s": {
+    "imdb": [8.1, 210175, "2026-11-11"],
+    "lbx": [4.39, 895853, "2026-11-24"],
+    "rt": [91, 10000, "2026-11-24"]
+   }
+  },
+  "zootopia-2016": {
+   "t": "Zootopia",
+   "y": 2016,
+   "by": "Byron Howard, Rich Moore",
+   "g": "Animation / Comedy",
+   "sum": "In a bustling metropolis built by mammals, an optimistic rookie rabbit officer teams up with a cynical fox con artist to crack a missing-predators case.",
+   "img": "m204",
+   "aw": ["Won 1 Oscar"],
+   "ids": {
+    "imdb": "tt2948356",
+    "lbx": "zootopia",
+    "rt": "m/zootopia"
+   },
+   "s": {
+    "imdb": [8, 653472, "2026-11-11"],
+    "lbx": [3.78, 2316389, "2026-11-24"],
+    "rt": [92, 100000, "2026-11-24"]
+   }
+  },
+  "manchester-by-the-sea-2016": {
+   "t": "Manchester by the Sea",
+   "y": 2016,
+   "by": "Kenneth Lonergan",
+   "g": "Drama",
+   "sum": "A taciturn Boston handyman returns to his coastal hometown after his brother's death, forced to raise his teenage nephew while facing old grief.",
+   "img": "m205",
+   "aw": ["Won 2 Oscars of 6 nominations"],
+   "ids": {
+    "imdb": "tt4034228",
+    "lbx": "manchester-by-the-sea",
+    "rt": "m/manchester_by_the_sea"
+   },
+   "s": {
+    "imdb": [7.8, 366158, "2026-11-11"],
+    "lbx": [4.14, 1229254, "2026-11-24"],
+    "rt": [78, 50000, "2026-11-24"]
+   }
+  },
+  "the-martian-2015": {
+   "t": "The Martian",
+   "y": 2015,
+   "by": "Ridley Scott",
+   "g": "Sci-Fi / Adventure",
+   "sum": "Presumed dead and left behind on Mars after a violent dust storm, astronaut Mark Watney improvises botany and engineering to survive years alone.",
+   "img": "m206",
+   "aw": ["7 Oscar nominations"],
+   "ids": {
+    "imdb": "tt3659388",
+    "lbx": "the-martian",
+    "rt": "m/the_martian"
+   },
+   "s": {
+    "imdb": [8, 1036270, "2026-11-11"],
+    "lbx": [3.83, 2019884, "2026-11-24"],
+    "rt": [91, 100000, "2026-11-24"]
+   }
+  },
+  "room-2015": {
+   "t": "Room",
+   "y": 2015,
+   "by": "Lenny Abrahamson",
+   "g": "Drama / Thriller",
+   "sum": "Five-year-old Jack has only ever known a locked garden shed shared with his devoted mother, until they attempt a daring escape into the outside world.",
+   "img": "m207",
+   "aw": ["Won 1 Oscar of 4 nominations"],
+   "ids": {
+    "imdb": "tt3170832",
+    "lbx": "room-2015",
+    "rt": "m/room_2015"
+   },
+   "s": {
+    "imdb": [8.1, 486815, "2026-11-11"],
+    "lbx": [3.97, 841119, "2026-11-24"],
+    "rt": [93, 50000, "2026-11-24"]
+   }
+  },
+  "the-big-short-2015": {
+   "t": "The Big Short",
+   "y": 2015,
+   "by": "Adam McKay",
+   "g": "Comedy / Biography",
+   "sum": "In the mid-2000s, a handful of sharp outsiders spot the rot inside America's housing market and bet against the entire global banking system.",
+   "img": "m208",
+   "aw": ["Won 1 Oscar of 5 nominations"],
+   "ids": {
+    "imdb": "tt1596363",
+    "lbx": "the-big-short",
+    "rt": "m/the_big_short"
+   },
+   "s": {
+    "imdb": [7.8, 551289, "2026-11-11"],
+    "lbx": [3.86, 1213543, "2026-11-24"],
+    "rt": [88, 50000, "2026-11-24"]
+   }
+  },
+  "edge-of-tomorrow-2014": {
+   "t": "Edge of Tomorrow",
+   "y": 2014,
+   "by": "Doug Liman",
+   "g": "Sci-Fi / Action",
+   "sum": "An inexperienced military PR officer killed within minutes of an alien beach landing wakes up forced to relive the same combat day until he masters it.",
+   "img": "m209",
+   "ids": {
+    "imdb": "tt1631867",
+    "lbx": "edge-of-tomorrow",
+    "rt": "m/live_die_repeat_edge_of_tomorrow"
+   },
+   "s": {
+    "imdb": [7.9, 821017, "2026-11-11"],
+    "lbx": [3.78, 912499, "2026-11-24"],
+    "rt": [90, 100000, "2026-11-24"]
+   }
+  },
+  "ex-machina-2014": {
+   "t": "Ex Machina",
+   "y": 2014,
+   "by": "Alex Garland",
+   "g": "Sci-Fi / Thriller",
+   "sum": "Invited to his reclusive CEO's mountain compound, a young programmer administers a Turing test to a strikingly persuasive humanoid AI.",
+   "img": "m210",
+   "aw": ["Won 1 Oscar of 2 nominations"],
+   "ids": {
+    "imdb": "tt0470752",
+    "lbx": "ex-machina-2015",
+    "rt": "m/ex_machina"
+   },
+   "s": {
+    "imdb": [7.7, 648806, "2026-11-11"],
+    "lbx": [3.95, 1399615, "2026-11-24"],
+    "rt": [86, 50000, "2026-11-24"]
+   }
+  },
+  "12-years-a-slave-2013": {
+   "t": "12 Years a Slave",
+   "y": 2013,
+   "by": "Steve McQueen",
+   "g": "Biography / Drama",
+   "sum": "Kidnapped in 1841 Washington, D.C., free violinist Solomon Northup endures twelve years of brutal bondage in Louisiana before fighting his way home.",
+   "img": "m211",
+   "aw": ["Won 3 Oscars of 9 nominations"],
+   "ids": {
+    "imdb": "tt2024544",
+    "lbx": "12-years-a-slave",
+    "rt": "m/12_years_a_slave"
+   },
+   "s": {
+    "imdb": [8.1, 798048, "2026-11-11"],
+    "lbx": [4.18, 784488, "2026-11-24"],
+    "rt": [90, 100000, "2026-11-24"]
+   }
+  },
+  "her-2013": {
+   "t": "Her",
+   "y": 2013,
+   "by": "Spike Jonze",
+   "g": "Sci-Fi / Drama",
+   "sum": "A lonely writer mending a broken heart in near-future Los Angeles unexpectedly falls deeply in love with his adaptive AI operating system.",
+   "img": "m212",
+   "aw": ["Won 1 Oscar of 5 nominations"],
+   "ids": {
+    "imdb": "tt1798709",
+    "lbx": "her",
+    "rt": "m/her"
+   },
+   "s": {
+    "imdb": [7.9, 737445, "2026-11-11"],
+    "lbx": [3.95, 2371725, "2026-11-24"],
+    "rt": [82, 100000, "2026-11-24"]
+   }
+  },
+  "rush-2013": {
+   "t": "Rush",
+   "y": 2013,
+   "by": "Ron Howard",
+   "g": "Biography / Drama",
+   "sum": "Disciplined Austrian perfectionist Niki Lauda and charismatic British playboy James Hunt wager their lives in the fierce 1976 Formula 1 title fight.",
+   "img": "m213",
+   "ids": {
+    "imdb": "tt1979320",
+    "lbx": "rush-2013",
+    "rt": "m/rush_2013"
+   },
+   "s": {
+    "imdb": [8.1, 569811, "2026-11-11"],
+    "lbx": [3.89, 473403, "2026-11-24"],
+    "rt": [88, 50000, "2026-11-24"]
+   }
+  },
+  "about-time-2013": {
+   "t": "About Time",
+   "y": 2013,
+   "by": "Richard Curtis",
+   "g": "Sci-Fi / Comedy",
+   "sum": "On his twenty-first birthday, Tim learns all men in his family can travel back through their own pasts and tries using the gift to improve love and family life.",
+   "img": "m214",
+   "ids": {
+    "imdb": "tt2194499",
+    "lbx": "about-time",
+    "rt": "m/about_time"
+   },
+   "s": {
+    "imdb": [7.8, 446091, "2026-11-11"],
+    "lbx": [4.09, 1731344, "2026-11-24"],
+    "rt": [82, 50000, "2026-11-24"]
+   }
+  },
+  "the-hunt-2012": {
+   "t": "The Hunt",
+   "y": 2012,
+   "by": "Thomas Vinterberg",
+   "g": "Drama",
+   "sum": "A kindly Danish kindergarten teacher becomes an overnight pariah across his tight-knit town when a young child voices a fabricated accusation.",
+   "img": "m215",
+   "ids": {
+    "imdb": "tt2106476",
+    "lbx": "the-hunt-2012",
+    "rt": "m/the_hunt_2013"
+   },
+   "s": {
+    "imdb": [8.3, 422501, "2026-11-11"],
+    "lbx": [4.29, 741681, "2026-11-24"],
+    "rt": [93, 10000, "2026-11-24"]
+   }
+  },
+  "life-of-pi-2012": {
+   "t": "Life of Pi",
+   "y": 2012,
+   "by": "Ang Lee",
+   "g": "Adventure / Fantasy",
+   "sum": "After a shipwreck leaves only him and a fierce Bengal tiger on a single lifeboat, a young man must cross the Pacific by wit and faith.",
+   "img": "m216",
+   "aw": ["Won 4 Oscars of 11 nominations"],
+   "ids": {
+    "imdb": "tt0454876",
+    "lbx": "life-of-pi",
+    "rt": "m/life-of-pi"
+   },
+   "s": {
+    "imdb": [7.9, 708206, "2026-11-11"],
+    "lbx": [3.77, 1093926, "2026-11-24"],
+    "rt": [84, 100000, "2026-11-24"]
+   }
+  },
+  "silver-linings-playbook-2012": {
+   "t": "Silver Linings Playbook",
+   "y": 2012,
+   "by": "David O. Russell",
+   "g": "Comedy / Drama",
+   "sum": "Fresh out of a psychiatric hospital and trying to rebuild his marriage, a volatile man meets an equally unfiltered widow hoping for a dance partner.",
+   "img": "m217",
+   "aw": ["Won 1 Oscar of 8 nominations"],
+   "ids": {
+    "imdb": "tt1045658",
+    "lbx": "silver-linings-playbook",
+    "rt": "m/silver_linings_playbook"
+   },
+   "s": {
+    "imdb": [7.7, 780511, "2026-11-11"],
+    "lbx": [3.75, 1088342, "2026-11-24"],
+    "rt": [86, 250000, "2026-11-24"]
+   }
+  },
+  "a-separation-2011": {
+   "t": "A Separation",
+   "y": 2011,
+   "by": "Asghar Farhadi",
+   "g": "Drama",
+   "sum": "A married couple in Tehran seeking to emigrate triggers a spiraling moral crisis over money, pride and truth when they hire an impoverished caretaker.",
+   "img": "m218",
+   "aw": ["Won 1 Oscar of 2 nominations"],
+   "ids": {
+    "imdb": "tt1832382",
+    "lbx": "a-separation",
+    "rt": "m/a_separation_2011"
+   },
+   "s": {
+    "imdb": [8.3, 281667, "2026-11-11"],
+    "lbx": [4.4, 222762, "2026-11-24"],
+    "rt": [92, 10000, "2026-11-24"]
+   }
+  },
+  "drive-2011": {
+   "t": "Drive",
+   "y": 2011,
+   "by": "Nicolas Winding Refn",
+   "g": "Action / Crime",
+   "sum": "A quiet Hollywood stuntman who moonlights as a precision getaway driver puts everything on the line to protect his neighbor and her young son.",
+   "img": "m219",
+   "aw": ["1 Oscar nomination"],
+   "ids": {
+    "imdb": "tt0780504",
+    "lbx": "drive-2011",
+    "rt": "m/drive_2011"
+   },
+   "s": {
+    "imdb": [7.8, 778465, "2026-11-11"],
+    "lbx": [3.91, 2176428, "2026-11-24"],
+    "rt": [79, 100000, "2026-11-24"]
+   }
+  },
+  "warrior-2011": {
+   "t": "Warrior",
+   "y": 2011,
+   "by": "Gavin O'Connor",
+   "g": "Drama / Sport",
+   "sum": "Two estranged brothers—one a struggling physics teacher, the other a haunted Marine—enter a high-stakes mixed martial arts tournament on opposite brackets.",
+   "img": "m220",
+   "aw": ["1 Oscar nomination"],
+   "ids": {
+    "imdb": "tt1291584",
+    "lbx": "warrior",
+    "rt": "m/1212910-warrior"
+   },
+   "s": {
+    "imdb": [8.1, 535681, "2026-11-11"],
+    "lbx": [4.06, 328603, "2026-11-24"],
+    "rt": [92, 50000, "2026-11-24"]
+   }
+  },
+  "moneyball-2011": {
+   "t": "Moneyball",
+   "y": 2011,
+   "by": "Bennett Miller",
+   "g": "Biography / Drama",
+   "sum": "Outspent by baseball's richest franchises, Oakland A's GM Billy Beane teams up with a young analyst to build a contender out of overlooked statistics.",
+   "img": "m221",
+   "aw": ["6 Oscar nominations"],
+   "ids": {
+    "imdb": "tt1210166",
+    "lbx": "moneyball",
+    "rt": "m/moneyball"
+   },
+   "s": {
+    "imdb": [7.6, 520083, "2026-11-11"],
+    "lbx": [3.93, 932528, "2026-11-24"],
+    "rt": [86, 50000, "2026-11-24"]
+   }
+  },
+  "the-help-2011": {
+   "t": "The Help",
+   "y": 2011,
+   "by": "Tate Taylor",
+   "g": "Drama",
+   "sum": "In 1963 Mississippi, an aspiring writer teams up with Black domestic workers to chronicle the quiet indignities and courage inside white Southern homes.",
+   "img": "m222",
+   "aw": ["Won 1 Oscar of 4 nominations"],
+   "ids": {
+    "imdb": "tt1454029",
+    "lbx": "the-help",
+    "rt": "m/the_help"
+   },
+   "s": {
+    "imdb": [8.1, 534996, "2026-11-11"],
+    "lbx": [3.98, 821873, "2026-11-24"],
+    "rt": [89, 100000, "2026-11-24"]
+   }
+  },
+  "black-swan-2010": {
+   "t": "Black Swan",
+   "y": 2010,
+   "by": "Darren Aronofsky",
+   "g": "Drama / Thriller",
+   "sum": "Obsessed with landing the dual lead of Swan Lake, a sheltered New York ballerina feels her mind fracture under a ruthless director and a charismatic rival.",
+   "img": "m223",
+   "aw": ["Won 1 Oscar of 5 nominations"],
+   "ids": {
+    "imdb": "tt0947798",
+    "lbx": "black-swan",
+    "rt": "m/black_swan_2010"
+   },
+   "s": {
+    "imdb": [8, 901578, "2026-11-11"],
+    "lbx": [4.17, 3526875, "2026-11-24"],
+    "rt": [84, 100000, "2026-11-24"]
+   }
+  },
+  "district-9-2009": {
+   "t": "District 9",
+   "y": 2009,
+   "by": "Neill Blomkamp",
+   "g": "Sci-Fi / Action",
+   "sum": "Nearly thirty years after sickly alien refugees settled in a fenced Johannesburg slum, a corporate bureaucrat contracts a mutating infection during an eviction drive.",
+   "img": "m224",
+   "aw": ["4 Oscar nominations"],
+   "ids": {
+    "imdb": "tt1136608",
+    "lbx": "district-9",
+    "rt": "m/district_9"
+   },
+   "s": {
+    "imdb": [7.9, 760148, "2026-11-11"],
+    "lbx": [3.82, 593825, "2026-11-24"],
+    "rt": [83, 250000, "2026-11-24"]
+   }
+  },
+  "fantastic-mr-fox-2009": {
+   "t": "Fantastic Mr. Fox",
+   "y": 2009,
+   "by": "Wes Anderson",
+   "g": "Animation / Comedy",
+   "sum": "Refusing to stay retired in a cozy burrow, dapper Mr. Fox plots one last nighttime raid against three ruthless neighboring farmers.",
+   "img": "m225",
+   "aw": ["2 Oscar nominations"],
+   "ids": {
+    "imdb": "tt0432283",
+    "lbx": "fantastic-mr-fox",
+    "rt": "m/1197696-fantastic_mr_fox"
+   },
+   "s": {
+    "imdb": [7.9, 313385, "2026-11-11"],
+    "lbx": [4.3, 3132266, "2026-11-24"],
+    "rt": [85, 100000, "2026-11-24"]
+   }
+  },
+  "the-secret-in-their-eyes-2009": {
+   "t": "The Secret in Their Eyes",
+   "y": 2009,
+   "by": "Juan José Campanella",
+   "g": "Crime / Drama",
+   "sum": "Decades after retiring from Buenos Aires criminal courts, an investigator revisits an unsolved 1974 murder and his own unspoken love.",
+   "img": "m226",
+   "aw": ["Won 1 Oscar"],
+   "ids": {
+    "imdb": "tt1305806",
+    "lbx": "the-secret-in-their-eyes",
+    "rt": "m/secret_in_their_eyes"
+   },
+   "s": {
+    "imdb": [8.2, 246868, "2026-11-11"],
+    "lbx": [4.25, 231323, "2026-11-24"],
+    "rt": [93, 25000, "2026-11-24"]
+   }
+  },
+  "moon-2009": {
+   "t": "Moon",
+   "y": 2009,
+   "by": "Duncan Jones",
+   "g": "Sci-Fi / Drama",
+   "sum": "Near the end of a lonely three-year solo shift mining helium-3 on the lunar far side, astronaut Sam Bell makes an eerie discovery after a rover crash.",
+   "img": "m227",
+   "ids": {
+    "imdb": "tt1182345",
+    "lbx": "moon",
+    "rt": "m/moon"
+   },
+   "s": {
+    "imdb": [7.8, 399854, "2026-11-11"],
+    "lbx": [3.82, 350379, "2026-11-24"],
+    "rt": [89, 100000, "2026-11-24"]
+   }
+  },
+  "in-bruges-2008": {
+   "t": "In Bruges",
+   "y": 2008,
+   "by": "Martin McDonagh",
+   "g": "Comedy / Drama",
+   "sum": "Hiding out after a botched London job, two hitmen await orders in fairy-tale medieval Bruges—one enchanted by canals, the other ready to scream.",
+   "img": "m228",
+   "aw": ["1 Oscar nomination"],
+   "ids": {
+    "imdb": "tt0780536",
+    "lbx": "in-bruges",
+    "rt": "m/in_bruges"
+   },
+   "s": {
+    "imdb": [7.9, 500551, "2026-11-11"],
+    "lbx": [4.13, 696766, "2026-11-24"],
+    "rt": [87, 100000, "2026-11-24"]
+   }
+  },
+  "slumdog-millionaire-2008": {
+   "t": "Slumdog Millionaire",
+   "y": 2008,
+   "by": "Danny Boyle",
+   "g": "Drama / Romance",
+   "sum": "Interrogated on suspicion of cheating on Who Wants to Be a Millionaire, a Mumbai teen recounts how every harsh turn of his life gave him an answer.",
+   "img": "m229",
+   "aw": ["Won 8 Oscars of 10 nominations"],
+   "ids": {
+    "imdb": "tt1010048",
+    "lbx": "slumdog-millionaire",
+    "rt": "m/slumdog_millionaire"
+   },
+   "s": {
+    "imdb": [8, 918107, "2026-11-11"],
+    "lbx": [3.98, 763616, "2026-11-24"],
+    "rt": [90, 250000, "2026-11-24"]
+   }
+  },
+  "gran-torino-2008": {
+   "t": "Gran Torino",
+   "y": 2008,
+   "by": "Clint Eastwood",
+   "g": "Drama",
+   "sum": "Embittered widower Walt Kowalski forms an unlikely bond with his shy Hmong teenage neighbor after stopping local gang members from stealing his prized Ford.",
+   "img": "m230",
+   "ids": {
+    "imdb": "tt1205489",
+    "lbx": "gran-torino",
+    "rt": "m/gran_torino"
+   },
+   "s": {
+    "imdb": [8.1, 873786, "2026-11-11"],
+    "lbx": [3.85, 552918, "2026-11-24"],
+    "rt": [90, 250000, "2026-11-24"]
+   }
+  },
+  "the-wrestler-2008": {
+   "t": "The Wrestler",
+   "y": 2008,
+   "by": "Darren Aronofsky",
+   "g": "Drama / Sport",
+   "sum": "Twenty years past his pro-wrestling prime, battered veteran Randy \"The Ram\" Robinson struggles to mend ties with his daughter and avoid one final ring appearance.",
+   "img": "m231",
+   "aw": ["2 Oscar nominations"],
+   "ids": {
+    "imdb": "tt1125849",
+    "lbx": "the-wrestler",
+    "rt": "m/the_wrestler"
+   },
+   "s": {
+    "imdb": [7.9, 333530, "2026-11-11"],
+    "lbx": [4.09, 244761, "2026-11-24"],
+    "rt": [88, 100000, "2026-11-24"]
+   }
+  },
+  "zodiac-2007": {
+   "t": "Zodiac",
+   "y": 2007,
+   "by": "David Fincher",
+   "g": "Crime / Mystery",
+   "sum": "Across decades, a cartoonist and a homicide detective grow consumed by tracking the taunting Zodiac killer terrorizing Northern California.",
+   "img": "m232",
+   "ids": {
+    "imdb": "tt0443706",
+    "lbx": "zodiac",
+    "rt": "m/zodiac"
+   },
+   "s": {
+    "imdb": [7.7, 697302, "2026-11-11"],
+    "lbx": [4.03, 2286779, "2026-11-24"],
+    "rt": [78, 250000, "2026-11-24"]
+   }
+  },
+  "hot-fuzz-2007": {
+   "t": "Hot Fuzz",
+   "y": 2007,
+   "by": "Edgar Wright",
+   "g": "Comedy / Mystery",
+   "sum": "An overachieving London cop transferred to an impossibly idyllic English village suspects a series of grisly local accidents are anything but.",
+   "img": "m233",
+   "ids": {
+    "imdb": "tt0425112",
+    "lbx": "hot-fuzz",
+    "rt": "m/hot_fuzz"
+   },
+   "s": {
+    "imdb": [7.8, 575395, "2026-11-11"],
+    "lbx": [4.08, 1066616, "2026-11-24"],
+    "rt": [89, 250000, "2026-11-24"]
+   }
+  },
+  "into-the-wild-2007": {
+   "t": "Into the Wild",
+   "y": 2007,
+   "by": "Sean Penn",
+   "g": "Biography / Drama",
+   "sum": "After graduating from college with top honors, Christopher McCandless gives away his savings and hitchhikes alone into the Alaskan wilderness.",
+   "img": "m234",
+   "aw": ["2 Oscar nominations"],
+   "ids": {
+    "imdb": "tt0758758",
+    "lbx": "into-the-wild",
+    "rt": "m/into_the_wild"
+   },
+   "s": {
+    "imdb": [8, 701545, "2026-11-11"],
+    "lbx": [3.85, 692667, "2026-11-24"],
+    "rt": [89, 100000, "2026-11-24"]
+   }
+  },
+  "children-of-men-2006": {
+   "t": "Children of Men",
+   "y": 2006,
+   "by": "Alfonso Cuarón",
+   "g": "Sci-Fi / Thriller",
+   "sum": "In a grim 2027 Britain torn by infertility and chaos, a disillusioned bureaucrat is tasked with smuggling a miraculously pregnant refugee to the coast.",
+   "img": "m235",
+   "aw": ["3 Oscar nominations"],
+   "ids": {
+    "imdb": "tt0206634",
+    "lbx": "children-of-men",
+    "rt": "m/children_of_men"
+   },
+   "s": {
+    "imdb": [7.9, 574935, "2026-11-11"],
+    "lbx": [4.3, 907913, "2026-11-24"],
+    "rt": [85, 250000, "2026-11-24"]
+   }
+  },
+  "the-lives-of-others-2006": {
+   "t": "The Lives of Others",
+   "y": 2006,
+   "by": "Florian Henckel von Donnersmarck",
+   "g": "Drama / Thriller",
+   "sum": "Assigned in 1984 East Berlin to wiretap a prominent playwright and his partner, a cold Stasi captain gradually becomes absorbed into their lives.",
+   "img": "m236",
+   "aw": ["Won 1 Oscar"],
+   "ids": {
+    "imdb": "tt0405094",
+    "lbx": "the-lives-of-others",
+    "rt": "m/the_lives_of_others"
+   },
+   "s": {
+    "imdb": [8.4, 448950, "2026-11-11"],
+    "lbx": [4.29, 227826, "2026-11-24"],
+    "rt": [96, 100000, "2026-11-24"]
+   }
+  },
+  "little-miss-sunshine-2006": {
+   "t": "Little Miss Sunshine",
+   "y": 2006,
+   "by": "Valerie Faris, Jonathan Dayton",
+   "g": "Comedy / Drama",
+   "sum": "A hilariously dysfunctional family heaps into an aging yellow VW bus and drives across the Southwest so seven-year-old Olive can compete in a pageant.",
+   "img": "m237",
+   "aw": ["Won 2 Oscars of 4 nominations"],
+   "ids": {
+    "imdb": "tt0449059",
+    "lbx": "little-miss-sunshine",
+    "rt": "m/little_miss_sunshine"
+   },
+   "s": {
+    "imdb": [7.8, 568782, "2026-11-11"],
+    "lbx": [4.22, 2606251, "2026-11-24"],
+    "rt": [91, 250000, "2026-11-24"]
+   }
+  },
+  "v-for-vendetta-2005": {
+   "t": "V for Vendetta",
+   "y": 2005,
+   "by": "James McTeigue",
+   "g": "Sci-Fi / Action",
+   "sum": "In a totalitarian near-future London, a masked revolutionary known only as V rescues an ordinary young woman and ignites a reckoning against the regime.",
+   "img": "m238",
+   "ids": {
+    "imdb": "tt0434409",
+    "lbx": "v-for-vendetta",
+    "rt": "m/v_for_vendetta"
+   },
+   "s": {
+    "imdb": [8.1, 1261534, "2026-11-11"],
+    "lbx": [3.91, 1069960, "2026-11-24"],
+    "rt": [90, 250000, "2026-11-24"]
+   }
+  },
+  "brokeback-mountain-2005": {
+   "t": "Brokeback Mountain",
+   "y": 2005,
+   "by": "Ang Lee",
+   "g": "Drama / Romance",
+   "sum": "After spending the summer of 1963 herding sheep together on Wyoming's Brokeback Mountain, two cowboys carry a secret twenty-year bond through separate lives.",
+   "img": "m239",
+   "aw": ["Won 3 Oscars of 8 nominations"],
+   "ids": {
+    "imdb": "tt0388795",
+    "lbx": "brokeback-mountain",
+    "rt": "m/brokeback_mountain"
+   },
+   "s": {
+    "imdb": [7.7, 423887, "2026-11-11"],
+    "lbx": [4.16, 1753693, "2026-11-24"],
+    "rt": [82, 250000, "2026-11-24"]
+   }
+  },
+  "pride-and-prejudice-2005": {
+   "t": "Pride & Prejudice",
+   "y": 2005,
+   "by": "Joe Wright",
+   "g": "Drama / Romance",
+   "sum": "Spirited Elizabeth Bennet and aloof Mr. Darcy clash over pride, class and family scandal across Georgian England in Joe Wright's lush Austen adaptation.",
+   "img": "m240",
+   "aw": ["4 Oscar nominations"],
+   "ids": {
+    "imdb": "tt0414387",
+    "lbx": "pride-prejudice",
+    "rt": "m/pride_and_prejudice"
+   },
+   "s": {
+    "imdb": [7.8, 385766, "2026-11-11"],
+    "lbx": [4.15, 2411971, "2026-11-24"],
+    "rt": [90, 250000, "2026-11-24"]
+   }
+  },
+  "sin-city-2005": {
+   "t": "Sin City",
+   "y": 2005,
+   "by": "Robert Rodriguez, Frank Miller",
+   "g": "Crime / Thriller",
+   "sum": "A hulking street tough, a weary retiring cop and a fugitive intertwine across three violent neo-noir tales inside corrupt Basin City.",
+   "img": "m241",
+   "ids": {
+    "imdb": "tt0401792",
+    "lbx": "sin-city",
+    "rt": "m/sin_city"
+   },
+   "s": {
+    "imdb": [8, 825662, "2026-11-11"],
+    "lbx": [3.71, 422592, "2026-11-24"],
+    "rt": [78, 250000, "2026-11-24"]
+   }
+  },
+  "the-incredibles-2004": {
+   "t": "The Incredibles",
+   "y": 2004,
+   "by": "Brad Bird",
+   "g": "Animation / Action",
+   "sum": "Forced into quiet suburban retirement, former superhero Bob Parr leaps at a secret island mission—forcing his whole super-powered family back into action.",
+   "img": "m242",
+   "aw": ["Won 2 Oscars of 4 nominations"],
+   "ids": {
+    "imdb": "tt0317705",
+    "lbx": "the-incredibles",
+    "rt": "m/the_incredibles"
+   },
+   "s": {
+    "imdb": [8, 922846, "2026-11-11"],
+    "lbx": [4.05, 2637370, "2026-11-24"],
+    "rt": [75, 250000, "2026-11-24"]
+   }
+  },
+  "shaun-of-the-dead-2004": {
+   "t": "Shaun of the Dead",
+   "y": 2004,
+   "by": "Edgar Wright",
+   "g": "Comedy / Horror",
+   "sum": "Aimless London salesman Shaun finally resolves to win back his girlfriend on the very morning a sluggish zombie apocalypse reaches his pub.",
+   "img": "m243",
+   "ids": {
+    "imdb": "tt0365748",
+    "lbx": "shaun-of-the-dead",
+    "rt": "m/shaun_of_the_dead"
+   },
+   "s": {
+    "imdb": [7.8, 648184, "2026-11-11"],
+    "lbx": [3.93, 1339567, "2026-11-24"],
+    "rt": [93, 250000, "2026-11-24"]
+   }
+  },
+  "million-dollar-baby-2004": {
+   "t": "Million Dollar Baby",
+   "y": 2004,
+   "by": "Clint Eastwood",
+   "g": "Drama / Sport",
+   "sum": "An aging, guarded boxing trainer reluctantly agrees to coach gritty thirty-one-year-old waitress Maggie Fitzgerald toward a championship shot.",
+   "img": "m244",
+   "aw": ["Won 4 Oscars of 7 nominations"],
+   "ids": {
+    "imdb": "tt0405159",
+    "lbx": "million-dollar-baby",
+    "rt": "m/million_dollar_baby"
+   },
+   "s": {
+    "imdb": [8.1, 776891, "2026-11-11"],
+    "lbx": [4.05, 528161, "2026-11-24"],
+    "rt": [90, 250000, "2026-11-24"]
+   }
+  },
+  "downfall-2004": {
+   "t": "Downfall",
+   "y": 2004,
+   "by": "Oliver Hirschbiegel",
+   "g": "Biography / Drama",
+   "sum": "Chronicled through the eyes of his private secretary, Adolf Hitler and his inner circle retreat into their crumbling Berlin bunker during the final days of April 1945.",
+   "img": "m245",
+   "aw": ["1 Oscar nomination"],
+   "ids": {
+    "imdb": "tt0363163",
+    "lbx": "downfall",
+    "rt": "m/downfall"
+   },
+   "s": {
+    "imdb": [8.2, 405663, "2026-11-11"],
+    "lbx": [4.13, 188218, "2026-11-24"],
+    "rt": [94, 50000, "2026-11-24"]
+   }
+  },
+  "memories-of-murder-2003": {
+   "t": "Memories of Murder",
+   "y": 2003,
+   "by": "Bong Joon Ho",
+   "g": "Crime / Drama",
+   "sum": "Two rough-edged provincial Korean detectives and a methodical Seoul officer chase a serial killer through rain-soaked 1980s countryside with no forensic tools.",
+   "img": "m246",
+   "ids": {
+    "imdb": "tt0353969",
+    "lbx": "memories-of-murder",
+    "rt": "m/memories_of_murder_2003"
+   },
+   "s": {
+    "imdb": [8.1, 278642, "2026-11-11"],
+    "lbx": [4.42, 1162275, "2026-11-24"],
+    "rt": [92, 10000, "2026-11-24"]
+   }
+  },
+  "lost-in-translation-2003": {
+   "t": "Lost in Translation",
+   "y": 2003,
+   "by": "Sofia Coppola",
+   "g": "Comedy / Drama",
+   "sum": "Jet-lagged and adrift inside a gleaming Tokyo hotel, a fading movie star and a lonely newlywed wander neon nights together for one fleeting week.",
+   "img": "m247",
+   "aw": ["Won 1 Oscar of 4 nominations"],
+   "ids": {
+    "imdb": "tt0335266",
+    "lbx": "lost-in-translation",
+    "rt": "m/lost_in_translation"
+   },
+   "s": {
+    "imdb": [7.7, 536914, "2026-11-11"],
+    "lbx": [3.74, 1655318, "2026-11-24"],
+    "rt": [85, 250000, "2026-11-24"]
+   }
+  },
+  "big-fish-2003": {
+   "t": "Big Fish",
+   "y": 2003,
+   "by": "Tim Burton",
+   "g": "Fantasy / Drama",
+   "sum": "On his estranged father's deathbed, a skeptical journalist pieces together whether the tall tales of giants, witches and circuses hold hidden truth.",
+   "img": "m248",
+   "aw": ["1 Oscar nomination"],
+   "ids": {
+    "imdb": "tt0319061",
+    "lbx": "big-fish",
+    "rt": "m/1127787-big_fish"
+   },
+   "s": {
+    "imdb": [7.9, 481494, "2026-11-11"],
+    "lbx": [3.96, 630618, "2026-11-24"],
+    "rt": [89, 250000, "2026-11-24"]
+   }
+  },
+  "minority-report-2002": {
+   "t": "Minority Report",
+   "y": 2002,
+   "by": "Steven Spielberg",
+   "g": "Sci-Fi / Mystery",
+   "sum": "In 2054 Washington, D.C., the chief of a unit that arrests killers before they strike becomes his own system's next flagged murderer.",
+   "img": "m249",
+   "aw": ["1 Oscar nomination"],
+   "ids": {
+    "imdb": "tt0181689",
+    "lbx": "minority-report",
+    "rt": "m/minority_report"
+   },
+   "s": {
+    "imdb": [7.6, 630017, "2026-11-11"],
+    "lbx": [3.79, 604225, "2026-11-24"],
+    "rt": [80, 250000, "2026-11-24"]
+   }
+  },
+  "infernal-affairs-2002": {
+   "t": "Infernal Affairs",
+   "y": 2002,
+   "by": "Alan Mak Siu-Fai, Andrew Lau Wai-Keung",
+   "g": "Crime / Thriller",
+   "sum": "An undercover Hong Kong officer inside a Triad syndicate and a gang mole inside the police race against time to expose each other first.",
+   "img": "m250",
+   "ids": {
+    "imdb": "tt0338564",
+    "lbx": "infernal-affairs",
+    "rt": "m/infernal_affairs"
+   },
+   "s": {
+    "imdb": [8, 139891, "2026-11-11"],
+    "lbx": [4.06, 125829, "2026-11-24"],
+    "rt": [95, 50000, "2026-11-24"]
+   }
+  },
+  "donnie-darko-2001": {
+   "t": "Donnie Darko",
+   "y": 2001,
+   "by": "Richard Kelly",
+   "g": "Sci-Fi / Mystery",
+   "sum": "Barely surviving a freak jet-engine crash in suburban 1988, a troubled teenager sees a towering sinister rabbit counting down twenty-eight days to the world's end.",
+   "img": "m251",
+   "ids": {
+    "imdb": "tt0246578",
+    "lbx": "donnie-darko",
+    "rt": "m/donnie_darko"
+   },
+   "s": {
+    "imdb": [8, 925219, "2026-11-11"],
+    "lbx": [3.97, 2665865, "2026-11-24"],
+    "rt": [80, 250000, "2026-11-24"]
+   }
+  },
+  "mulholland-drive-2001": {
+   "t": "Mulholland Drive",
+   "y": 2001,
+   "by": "David Lynch",
+   "g": "Mystery / Thriller",
+   "sum": "After a car crash on Mulholland Drive erases a woman's memory, an optimistic young actress helps her trace a handbag full of cash through surreal Hollywood.",
+   "img": "m252",
+   "aw": ["1 Oscar nomination"],
+   "ids": {
+    "imdb": "tt0166924",
+    "lbx": "mulholland-drive",
+    "rt": "m/mulholland_dr"
+   },
+   "s": {
+    "imdb": [7.9, 437191, "2026-11-11"],
+    "lbx": [4.26, 1454896, "2026-11-24"],
+    "rt": [87, 100000, "2026-11-24"]
+   }
+  },
+  "in-the-mood-for-love-2000": {
+   "t": "In the Mood for Love",
+   "y": 2000,
+   "by": "Wong Kar-Wai",
+   "g": "Drama / Romance",
+   "sum": "Neighbors in 1962 Hong Kong discover their spouses are having an affair, slowly forging a restrained, bittersweet bond of unspoken longing.",
+   "img": "m253",
+   "ids": {
+    "imdb": "tt0118694",
+    "lbx": "in-the-mood-for-love",
+    "rt": "m/in_the_mood_for_love_2001"
+   },
+   "s": {
+    "imdb": [8, 192874, "2026-11-11"],
+    "lbx": [4.37, 1132467, "2026-11-24"],
+    "rt": [94, 50000, "2026-11-24"]
+   }
+  },
+  "snatch-2000": {
+   "t": "Snatch",
+   "y": 2000,
+   "by": "Guy Ritchie",
+   "g": "Comedy / Crime",
+   "sum": "Boxing promoters, bare-knuckle fighters, ruthless bookies and a stolen eighty-six-carat diamond collide in Guy Ritchie's kinetic London caper.",
+   "img": "m254",
+   "ids": {
+    "imdb": "tt0208092",
+    "lbx": "snatch",
+    "rt": "m/snatch"
+   },
+   "s": {
+    "imdb": [8.2, 990322, "2026-11-11"],
+    "lbx": [4.06, 907146, "2026-11-24"],
+    "rt": [93, 250000, "2026-11-24"]
+   }
+  },
+  "almost-famous-2000": {
+   "t": "Almost Famous",
+   "y": 2000,
+   "by": "Cameron Crowe",
+   "g": "Comedy / Drama",
+   "sum": "In 1973, a bright fifteen-year-old music nerd lands a Rolling Stone assignment to tour the country alongside rising rock band Stillwater.",
+   "img": "m255",
+   "aw": ["Won 1 Oscar of 4 nominations"],
+   "ids": {
+    "imdb": "tt0181875",
+    "lbx": "almost-famous",
+    "rt": "m/almost_famous"
+   },
+   "s": {
+    "imdb": [7.9, 319152, "2026-11-11"],
+    "lbx": [4.09, 866718, "2026-11-24"],
+    "rt": [92, 250000, "2026-11-24"]
+   }
+  },
+  "the-iron-giant-1999": {
+   "t": "The Iron Giant",
+   "y": 1999,
+   "by": "Brad Bird",
+   "g": "Animation / Sci-Fi",
+   "sum": "During the 1957 Cold War, a nine-year-old boy in Maine befriends a towering alien robot that has forgotten it was built to be a weapon.",
+   "img": "m256",
+   "ids": {
+    "imdb": "tt0129167",
+    "lbx": "the-iron-giant",
+    "rt": "m/iron_giant"
+   },
+   "s": {
+    "imdb": [8.1, 267610, "2026-11-11"],
+    "lbx": [4.29, 751578, "2026-11-24"],
+    "rt": [90, 100000, "2026-11-24"]
+   }
+  },
+  "office-space-1999": {
+   "t": "Office Space",
+   "y": 1999,
+   "by": "Mike Judge",
+   "g": "Comedy",
+   "sum": "Burnt out by cubicles, printers and passive-aggressive bosses, three software engineers decide to skim fractions of a penny off their company's mainframe.",
+   "img": "m257",
+   "ids": {
+    "imdb": "tt0151804",
+    "lbx": "office-space",
+    "rt": "m/office_space"
+   },
+   "s": {
+    "imdb": [7.6, 313281, "2026-11-11"],
+    "lbx": [3.71, 413147, "2026-11-24"],
+    "rt": [93, 250000, "2026-11-24"]
+   }
+  },
+  "the-big-lebowski-1998": {
+   "t": "The Big Lebowski",
+   "y": 1998,
+   "by": "Joel Coen",
+   "g": "Comedy",
+   "sum": "Slacker bowler Jeff \"The Dude\" Lebowski just wants compensation for a ruined rug, tumbling instead into a bizarre Los Angeles kidnapping scheme.",
+   "img": "m258",
+   "ids": {
+    "imdb": "tt0118715",
+    "lbx": "the-big-lebowski",
+    "rt": "m/the_big_lebowski"
+   },
+   "s": {
+    "imdb": [8.1, 927942, "2026-11-11"],
+    "lbx": [4.11, 1414628, "2026-11-24"],
+    "rt": [93, 250000, "2026-11-24"]
+   }
+  },
+  "l-a-confidential-1997": {
+   "t": "L.A. Confidential",
+   "y": 1997,
+   "by": "Curtis Hanson",
+   "g": "Crime / Drama",
+   "sum": "Three mismatched 1950s LAPD detectives unravel a web of celebrity scandal, tabloid blackmail and police corruption after a brutal diner massacre.",
+   "img": "m259",
+   "aw": ["Won 2 Oscars of 9 nominations"],
+   "ids": {
+    "imdb": "tt0119488",
+    "lbx": "la-confidential",
+    "rt": "m/la_confidential"
+   },
+   "s": {
+    "imdb": [8.2, 666649, "2026-11-11"],
+    "lbx": [4.1, 457935, "2026-11-24"],
+    "rt": [94, 100000, "2026-11-24"]
+   }
+  },
+  "gattaca-1997": {
+   "t": "Gattaca",
+   "y": 1997,
+   "by": "Andrew Niccol",
+   "g": "Sci-Fi / Drama",
+   "sum": "Born without genetic engineering in a society ruled by DNA pedigree, Vincent Freeman assumes a paralyzed athlete's identity to reach the stars.",
+   "img": "m260",
+   "ids": {
+    "imdb": "tt0119177",
+    "lbx": "gattaca",
+    "rt": "m/gattaca"
+   },
+   "s": {
+    "imdb": [7.7, 352747, "2026-11-11"],
+    "lbx": [3.82, 431554, "2026-11-24"],
+    "rt": [87, 100000, "2026-11-24"]
+   }
+  },
+  "fargo-1996": {
+   "t": "Fargo",
+   "y": 1996,
+   "by": "Joel Coen",
+   "g": "Crime / Drama",
+   "sum": "A desperate Minnesota car salesman hires two hapless thugs to kidnap his wife, setting off a bloody trail examined by a cheerfully relentless police chief.",
+   "img": "m261",
+   "aw": ["Won 2 Oscars of 7 nominations"],
+   "ids": {
+    "imdb": "tt0116282",
+    "lbx": "fargo",
+    "rt": "m/fargo"
+   },
+   "s": {
+    "imdb": [8.1, 802380, "2026-11-11"],
+    "lbx": [4.13, 1541620, "2026-11-24"],
+    "rt": [92, 100000, "2026-11-24"]
+   }
+  },
+  "trainspotting-1996": {
+   "t": "Trainspotting",
+   "y": 1996,
+   "by": "Danny Boyle",
+   "g": "Drama",
+   "sum": "Young Edinburgh heroin addict Mark Renton bounces between half-hearted recovery, reckless schemes and his volatile crew in Danny Boyle's kinetic rush.",
+   "img": "m262",
+   "aw": ["1 Oscar nomination"],
+   "ids": {
+    "imdb": "tt0117951",
+    "lbx": "trainspotting",
+    "rt": "m/trainspotting"
+   },
+   "s": {
+    "imdb": [8.1, 777881, "2026-11-11"],
+    "lbx": [4.23, 1400261, "2026-11-24"],
+    "rt": [93, 250000, "2026-11-24"]
+   }
+  },
+  "scream-1996": {
+   "t": "Scream",
+   "y": 1996,
+   "by": "Wes Craven",
+   "g": "Horror / Mystery",
+   "sum": "A year after her mother's murder, high schooler Sidney Prescott and her horror-literate friends are stalked by a masked killer who knows every slasher trope.",
+   "img": "m263",
+   "ids": {
+    "imdb": "tt0117571",
+    "lbx": "scream",
+    "rt": "m/1074316-scream"
+   },
+   "s": {
+    "imdb": [7.5, 459687, "2026-11-11"],
+    "lbx": [4.02, 2523338, "2026-11-24"],
+    "rt": [80, 250000, "2026-11-24"]
+   }
+  },
+  "secrets-and-lies-1996": {
+   "t": "Secrets & Lies",
+   "y": 1996,
+   "by": "Mike Leigh",
+   "g": "Drama",
+   "sum": "After her adoptive mother dies, a successful London optometrist tracks down her birth mother—a troubled white factory worker who never expected that knock.",
+   "img": "m264",
+   "aw": ["5 Oscar nominations"],
+   "ids": {
+    "imdb": "tt0117589",
+    "lbx": "secrets-lies",
+    "rt": "m/secrets_and_lies"
+   },
+   "s": {
+    "imdb": [8, 51183, "2026-11-11"],
+    "lbx": [4.29, 72188, "2026-11-24"],
+    "rt": [91, 10000, "2026-11-24"]
+   }
+  },
+  "12-monkeys-1995": {
+   "t": "12 Monkeys",
+   "y": 1995,
+   "by": "Terry Gilliam",
+   "g": "Sci-Fi / Mystery",
+   "sum": "Convict James Cole is sent back in time from a subterranean, plague-ravaged future to gather clues on an army suspected of releasing a lethal virus.",
+   "img": "m265",
+   "aw": ["2 Oscar nominations"],
+   "ids": {
+    "imdb": "tt0114746",
+    "lbx": "twelve-monkeys",
+    "rt": "m/12_monkeys"
+   },
+   "s": {
+    "imdb": [8, 686946, "2026-11-11"],
+    "lbx": [3.89, 516811, "2026-11-24"],
+    "rt": [88, 250000, "2026-11-24"]
+   }
+  },
+  "chungking-express-1994": {
+   "t": "Chungking Express",
+   "y": 1994,
+   "by": "Wong Kar-Wai",
+   "g": "Comedy / Drama",
+   "sum": "Two lovesick Hong Kong police officers cross paths at a bustling Midnight Express snack counter as one falls for a mysterious figure and the other for a dreamy worker.",
+   "img": "m266",
+   "ids": {
+    "imdb": "tt0109424",
+    "lbx": "chungking-express",
+    "rt": "m/chungking_express"
+   },
+   "s": {
+    "imdb": [7.9, 115065, "2026-11-11"],
+    "lbx": [4.27, 871661, "2026-11-24"],
+    "rt": [93, 25000, "2026-11-24"]
+   }
+  },
+  "in-the-name-of-the-father-1993": {
+   "t": "In the Name of the Father",
+   "y": 1993,
+   "by": "Jim Sheridan",
+   "g": "Biography / Drama",
+   "sum": "Coerced into falsely confessing to the 1974 Guildford pub bombings, Gerry Conlon spends fifteen years alongside his father fighting to overturn British injustice.",
+   "img": "m267",
+   "aw": ["7 Oscar nominations"],
+   "ids": {
+    "imdb": "tt0107207",
+    "lbx": "in-the-name-of-the-father-1993",
+    "rt": "m/in_the_name_of_the_father"
+   },
+   "s": {
+    "imdb": [8.1, 205684, "2026-11-11"],
+    "lbx": [4.22, 136214, "2026-11-24"],
+    "rt": [95, 25000, "2026-11-24"]
+   }
+  },
+  "unforgiven-1992": {
+   "t": "Unforgiven",
+   "y": 1992,
+   "by": "Clint Eastwood",
+   "g": "Drama / Western",
+   "sum": "Retired gunfighter William Munny reluctantly saddles up in 1880s Wyoming for one last bounty, confronting myth, age and frontier brutality.",
+   "img": "m268",
+   "aw": ["Won 4 Oscars of 9 nominations"],
+   "ids": {
+    "imdb": "tt0105695",
+    "lbx": "unforgiven",
+    "rt": "m/1041911-unforgiven"
+   },
+   "s": {
+    "imdb": [8.2, 474915, "2026-11-11"],
+    "lbx": [4.21, 351931, "2026-11-24"],
+    "rt": [93, 100000, "2026-11-24"]
+   }
+  },
+  "aladdin-1992": {
+   "t": "Aladdin",
+   "y": 1992,
+   "by": "John Musker, Ron Clements",
+   "g": "Animation / Fantasy",
+   "sum": "Clever Agrabah street urchin Aladdin unlocks a magic lamp's fast-talking Genie and tries to win a princess while stopping the scheming vizier Jafar.",
+   "img": "m269",
+   "aw": ["Won 2 Oscars of 5 nominations"],
+   "ids": {
+    "imdb": "tt0103639",
+    "lbx": "aladdin",
+    "rt": "m/aladdin_1992"
+   },
+   "s": {
+    "imdb": [8, 507825, "2026-11-11"],
+    "lbx": [3.91, 1218066, "2026-11-24"],
+    "rt": [92, 250000, "2026-11-24"]
+   }
+  },
+  "my-cousin-vinny-1992": {
+   "t": "My Cousin Vinny",
+   "y": 1992,
+   "by": "Jonathan Lynn",
+   "g": "Comedy",
+   "sum": "Falsely accused of murder on an Alabama road trip, two Brooklyn college kids turn to their cousin Vinny—a loud, leather-clad lawyer who just passed the bar on his sixth try.",
+   "img": "m270",
+   "aw": ["Won 1 Oscar"],
+   "ids": {
+    "imdb": "tt0104952",
+    "lbx": "my-cousin-vinny",
+    "rt": "m/my_cousin_vinny"
+   },
+   "s": {
+    "imdb": [7.6, 163126, "2026-11-11"],
+    "lbx": [3.92, 378127, "2026-11-24"],
+    "rt": [87, 100000, "2026-11-24"]
+   }
+  },
+  "beauty-and-the-beast-1991": {
+   "t": "Beauty and the Beast",
+   "y": 1991,
+   "by": "Gary Trousdale, Kirk Wise",
+   "g": "Animation / Fantasy",
+   "sum": "Taking her father's place inside an enchanted castle, bookish Belle discovers warmth beneath the fearsome Beast before a ticking rose sheds its last petal.",
+   "img": "m271",
+   "aw": ["Won 2 Oscars of 6 nominations"],
+   "ids": {
+    "imdb": "tt0101414",
+    "lbx": "beauty-and-the-beast-1991",
+    "rt": "m/beauty_and_the_beast_1991"
+   },
+   "s": {
+    "imdb": [8, 511402, "2026-11-11"],
+    "lbx": [3.93, 1071220, "2026-11-24"],
+    "rt": [94, 250000, "2026-11-24"]
+   }
+  },
+  "boyz-n-the-hood-1991": {
+   "t": "Boyz n the Hood",
+   "y": 1991,
+   "by": "John Singleton",
+   "g": "Crime / Drama",
+   "sum": "Coming of age in early-1990s South Central Los Angeles, three childhood friends navigate promise, athletics and ever-present neighborhood violence.",
+   "img": "m272",
+   "aw": ["2 Oscar nominations"],
+   "ids": {
+    "imdb": "tt0101507",
+    "lbx": "boyz-n-the-hood",
+    "rt": "m/boyz_n_the_hood"
+   },
+   "s": {
+    "imdb": [7.7, 171403, "2026-11-11"],
+    "lbx": [4.05, 352127, "2026-11-24"],
+    "rt": [93, 100000, "2026-11-24"]
+   }
+  },
+  "edward-scissorhands-1990": {
+   "t": "Edward Scissorhands",
+   "y": 1990,
+   "by": "Tim Burton",
+   "g": "Fantasy / Comedy",
+   "sum": "An unassuming suburban Avon lady brings home a gentle young man left unfinished with razor-sharp scissors for hands from an inventor's hilltop mansion.",
+   "img": "m273",
+   "aw": ["1 Oscar nomination"],
+   "ids": {
+    "imdb": "tt0099487",
+    "lbx": "edward-scissorhands",
+    "rt": "m/edward_scissorhands"
+   },
+   "s": {
+    "imdb": [7.8, 574006, "2026-11-11"],
+    "lbx": [3.91, 1929887, "2026-11-24"],
+    "rt": [91, 250000, "2026-11-24"]
+   }
+  },
+  "home-alone-1990": {
+   "t": "Home Alone",
+   "y": 1990,
+   "by": "Chris Columbus",
+   "g": "Comedy / Family",
+   "sum": "Accidentally left behind while his huge family flies to Paris for Christmas, eight-year-old Kevin defends his Chicago home from bumbling burglars.",
+   "img": "m274",
+   "aw": ["2 Oscar nominations"],
+   "ids": {
+    "imdb": "tt0099785",
+    "lbx": "home-alone",
+    "rt": "m/home_alone"
+   },
+   "s": {
+    "imdb": [7.8, 759130, "2026-11-11"],
+    "lbx": [3.87, 3163458, "2026-11-24"],
+    "rt": [81, 250000, "2026-11-24"]
+   }
+  },
+  "misery-1990": {
+   "t": "Misery",
+   "y": 1990,
+   "by": "Rob Reiner",
+   "g": "Drama / Thriller",
+   "sum": "Rescued from a snowy Colorado wreck by his supposedly \"number one fan,\" bestselling novelist Paul Sheldon discovers her devotion comes with chains and a sledgehammer.",
+   "img": "m275",
+   "aw": ["Won 1 Oscar"],
+   "ids": {
+    "imdb": "tt0100157",
+    "lbx": "misery",
+    "rt": "m/misery"
+   },
+   "s": {
+    "imdb": [7.8, 271878, "2026-11-11"],
+    "lbx": [4, 715490, "2026-11-24"],
+    "rt": [90, 100000, "2026-11-24"]
+   }
+  },
+  "dead-poets-society-1989": {
+   "t": "Dead Poets Society",
+   "y": 1989,
+   "by": "Peter Weir",
+   "g": "Drama",
+   "sum": "At a rigid 1959 Vermont prep school, unorthodox English teacher John Keating urges a circle of boys to seize the day through poetry.",
+   "img": "m276",
+   "aw": ["Won 1 Oscar of 4 nominations"],
+   "ids": {
+    "imdb": "tt0097165",
+    "lbx": "dead-poets-society",
+    "rt": "m/dead_poets_society"
+   },
+   "s": {
+    "imdb": [8.1, 675855, "2026-11-11"],
+    "lbx": [4.36, 4235242, "2026-11-24"],
+    "rt": [92, 250000, "2026-11-24"]
+   }
+  },
+  "do-the-right-thing-1989": {
+   "t": "Do the Right Thing",
+   "y": 1989,
+   "by": "Spike Lee",
+   "g": "Comedy / Drama",
+   "sum": "Across the hottest summer day on one Brooklyn block, simmering neighborhood tensions boil over inside Sal's Famous Pizzeria.",
+   "img": "m277",
+   "aw": ["2 Oscar nominations"],
+   "ids": {
+    "imdb": "tt0097216",
+    "lbx": "do-the-right-thing",
+    "rt": "m/do_the_right_thing"
+   },
+   "s": {
+    "imdb": [7.9, 127017, "2026-11-11"],
+    "lbx": [4.39, 589874, "2026-11-24"],
+    "rt": [89, 50000, "2026-11-24"]
+   }
+  },
+  "when-harry-met-sally-1989": {
+   "t": "When Harry Met Sally...",
+   "y": 1989,
+   "by": "Rob Reiner",
+   "g": "Comedy / Romance",
+   "sum": "From a prickly post-college car ride to New York, Harry and Sally spend twelve years testing whether a man and woman can ever truly just be friends.",
+   "img": "m278",
+   "aw": ["1 Oscar nomination"],
+   "ids": {
+    "imdb": "tt0098635",
+    "lbx": "when-harry-met-sally",
+    "rt": "m/when_harry_met_sally"
+   },
+   "s": {
+    "imdb": [7.7, 277983, "2026-11-11"],
+    "lbx": [4.06, 1389998, "2026-11-24"],
+    "rt": [89, 250000, "2026-11-24"]
+   }
+  },
+  "glory-1989": {
+   "t": "Glory",
+   "y": 1989,
+   "by": "Edward Zwick",
+   "g": "Drama / History",
+   "sum": "Colonel Robert Gould Shaw leads the 54th Massachusetts, the Union Army's first all-Black volunteer regiment, through prejudice toward the assault on Fort Wagner.",
+   "img": "m279",
+   "aw": ["Won 3 Oscars of 5 nominations"],
+   "ids": {
+    "imdb": "tt0097441",
+    "lbx": "glory",
+    "rt": "m/1008415-glory"
+   },
+   "s": {
+    "imdb": [7.8, 154881, "2026-11-11"],
+    "lbx": [3.79, 103400, "2026-11-24"],
+    "rt": [93, 50000, "2026-11-24"]
+   }
+  },
+  "rain-man-1988": {
+   "t": "Rain Man",
+   "y": 1988,
+   "by": "Barry Levinson",
+   "g": "Drama",
+   "sum": "Selfish car hustler Charlie Babbitt learns his late father left his fortune to an institutionalized older brother, Raymond, a brilliant autistic savant.",
+   "img": "m280",
+   "aw": ["Won 4 Oscars of 8 nominations"],
+   "ids": {
+    "imdb": "tt0095953",
+    "lbx": "rain-man",
+    "rt": "m/rain_man"
+   },
+   "s": {
+    "imdb": [8, 593089, "2026-11-11"],
+    "lbx": [3.9, 623889, "2026-11-24"],
+    "rt": [90, 250000, "2026-11-24"]
+   }
+  },
+  "who-framed-roger-rabbit-1988": {
+   "t": "Who Framed Roger Rabbit",
+   "y": 1988,
+   "by": "Robert Zemeckis",
+   "g": "Animation / Comedy",
+   "sum": "In a 1947 Los Angeles shared with cartoon stars, a cynical private eye becomes the reluctant savior of goofy Toontown icon Roger Rabbit after a studio murder.",
+   "img": "m281",
+   "aw": ["Won 4 Oscars of 7 nominations"],
+   "ids": {
+    "imdb": "tt0096438",
+    "lbx": "who-framed-roger-rabbit",
+    "rt": "m/who_framed_roger_rabbit"
+   },
+   "s": {
+    "imdb": [7.7, 236643, "2026-11-11"],
+    "lbx": [3.98, 510365, "2026-11-24"],
+    "rt": [85, 250000, "2026-11-24"]
+   }
+  },
+  "full-metal-jacket-1987": {
+   "t": "Full Metal Jacket",
+   "y": 1987,
+   "by": "Stanley Kubrick",
+   "g": "Drama / War",
+   "sum": "Kubrick's two-part Vietnam dissection follows Marine recruits from Parris Island's relentless drill sergeants straight into the ruins of Hue.",
+   "img": "m282",
+   "aw": ["1 Oscar nomination"],
+   "ids": {
+    "imdb": "tt0093058",
+    "lbx": "full-metal-jacket",
+    "rt": "m/full_metal_jacket"
+   },
+   "s": {
+    "imdb": [8.2, 864188, "2026-11-11"],
+    "lbx": [4.19, 1230695, "2026-11-24"],
+    "rt": [94, 250000, "2026-11-24"]
+   }
+  },
+  "the-princess-bride-1987": {
+   "t": "The Princess Bride",
+   "y": 1987,
+   "by": "Rob Reiner",
+   "g": "Fantasy / Comedy",
+   "sum": "A grandfather reads his sick grandson an adventure of giants, swordfighters, rodents of unusual size and true love between Buttercup and Westley.",
+   "img": "m283",
+   "aw": ["1 Oscar nomination"],
+   "ids": {
+    "imdb": "tt0093779",
+    "lbx": "the-princess-bride",
+    "rt": "m/princess_bride"
+   },
+   "s": {
+    "imdb": [8, 493360, "2026-11-11"],
+    "lbx": [4.1, 1261213, "2026-11-24"],
+    "rt": [94, 250000, "2026-11-24"]
+   }
+  },
+  "predator-1987": {
+   "t": "Predator",
+   "y": 1987,
+   "by": "John McTiernan",
+   "g": "Sci-Fi / Action",
+   "sum": "An elite rescue team parachutes into a Central American jungle only to realize they are being systematically hunted by a camouflaged alien warrior.",
+   "img": "m284",
+   "aw": ["1 Oscar nomination"],
+   "ids": {
+    "imdb": "tt0093773",
+    "lbx": "predator",
+    "rt": "m/predator"
+   },
+   "s": {
+    "imdb": [7.8, 509004, "2026-11-11"],
+    "lbx": [3.78, 655456, "2026-11-24"],
+    "rt": [87, 250000, "2026-11-24"]
+   }
+  },
+  "the-untouchables-1987": {
+   "t": "The Untouchables",
+   "y": 1987,
+   "by": "Brian De Palma",
+   "g": "Crime / Drama",
+   "sum": "During Prohibition, incorruptible Treasury agent Eliot Ness assembles a fearless four-man squad to bring down Chicago kingpin Al Capone.",
+   "img": "m285",
+   "aw": ["Won 1 Oscar of 4 nominations"],
+   "ids": {
+    "imdb": "tt0094226",
+    "lbx": "the-untouchables",
+    "rt": "m/untouchables"
+   },
+   "s": {
+    "imdb": [7.8, 358600, "2026-11-11"],
+    "lbx": [3.86, 358721, "2026-11-24"],
+    "rt": [89, 100000, "2026-11-24"]
+   }
+  },
+  "platoon-1986": {
+   "t": "Platoon",
+   "y": 1986,
+   "by": "Oliver Stone",
+   "g": "Drama / War",
+   "sum": "Idealist young volunteer Chris Taylor arrives in Vietnam in 1967 and finds his platoon torn between two battle-scarred sergeants with rival moral codes.",
+   "img": "m286",
+   "aw": ["Won 4 Oscars of 8 nominations"],
+   "ids": {
+    "imdb": "tt0091763",
+    "lbx": "platoon",
+    "rt": "m/platoon"
+   },
+   "s": {
+    "imdb": [8, 479446, "2026-11-11"],
+    "lbx": [3.99, 405792, "2026-11-24"],
+    "rt": [93, 100000, "2026-11-24"]
+   }
+  },
+  "ferris-bueller-s-day-off-1986": {
+   "t": "Ferris Bueller's Day Off",
+   "y": 1986,
+   "by": "John Hughes",
+   "g": "Comedy",
+   "sum": "Armed with charm, a borrowed Ferrari and a whole bag of tricks, charismatic senior Ferris Bueller steals a legendary spring day off in Chicago.",
+   "img": "m287",
+   "ids": {
+    "imdb": "tt0091042",
+    "lbx": "ferris-buellers-day-off",
+    "rt": "m/ferris_buellers_day_off"
+   },
+   "s": {
+    "imdb": [7.8, 422360, "2026-11-11"],
+    "lbx": [3.95, 1509560, "2026-11-24"],
+    "rt": [92, 250000, "2026-11-24"]
+   }
+  },
+  "the-fly-1986": {
+   "t": "The Fly",
+   "y": 1986,
+   "by": "David Cronenberg",
+   "g": "Sci-Fi / Horror",
+   "sum": "When eccentric scientist Seth Brundle tests his own matter teleportation pods, a stray housefly merges with his DNA in gruesome slow motion.",
+   "img": "m288",
+   "aw": ["Won 1 Oscar"],
+   "ids": {
+    "imdb": "tt0091064",
+    "lbx": "the-fly-1986",
+    "rt": "m/1007602-fly"
+   },
+   "s": {
+    "imdb": [7.6, 229637, "2026-11-11"],
+    "lbx": [4, 615749, "2026-11-24"],
+    "rt": [83, 50000, "2026-11-24"]
+   }
+  },
+  "come-and-see-1985": {
+   "t": "Come and See",
+   "y": 1985,
+   "by": "Elem Klimov",
+   "g": "Drama / War",
+   "sum": "A starry-eyed Belarusian boy joins resistance fighters in 1943, descending into an unforgettable nightmare as Nazi atrocities sweep his village.",
+   "img": "m289",
+   "ids": {
+    "imdb": "tt0091251",
+    "lbx": "come-and-see",
+    "rt": "m/come_and_see"
+   },
+   "s": {
+    "imdb": [8.3, 128067, "2026-11-11"],
+    "lbx": [4.61, 525678, "2026-11-24"],
+    "rt": [95, 5000, "2026-11-24"]
+   }
+  },
+  "ran-1985": {
+   "t": "Ran",
+   "y": 1985,
+   "by": "Akira Kurosawa",
+   "g": "Action / Drama",
+   "sum": "In feudal Japan, aging warlord Hidetora hands his domain to his three sons—triggering civil war and betrayal in Kurosawa's take on King Lear.",
+   "img": "m290",
+   "aw": ["Won 1 Oscar of 4 nominations"],
+   "ids": {
+    "imdb": "tt0089881",
+    "lbx": "ran",
+    "rt": "m/ran"
+   },
+   "s": {
+    "imdb": [8.2, 155946, "2026-11-11"],
+    "lbx": [4.51, 304950, "2026-11-24"],
+    "rt": [94, 25000, "2026-11-24"]
+   }
+  },
+  "the-breakfast-club-1985": {
+   "t": "The Breakfast Club",
+   "y": 1985,
+   "by": "John Hughes",
+   "g": "Comedy / Drama",
+   "sum": "Five sharply contrasting high-schoolers stuck in Saturday detention discover how much hides behind their cliques before the clock strikes four.",
+   "img": "m291",
+   "ids": {
+    "imdb": "tt0088847",
+    "lbx": "the-breakfast-club",
+    "rt": "m/breakfast_club"
+   },
+   "s": {
+    "imdb": [7.8, 479272, "2026-11-11"],
+    "lbx": [3.77, 2154353, "2026-11-24"],
+    "rt": [92, 250000, "2026-11-24"]
+   }
+  },
+  "brazil-1985": {
+   "t": "Brazil",
+   "y": 1985,
+   "by": "Terry Gilliam",
+   "g": "Sci-Fi / Drama",
+   "sum": "In a bizarrely retro-futuristic state choked by paperwork and paranoia, mild clerk Sam Lowry falls in love with a woman flagged by a typo.",
+   "img": "m292",
+   "aw": ["2 Oscar nominations"],
+   "ids": {
+    "imdb": "tt0088846",
+    "lbx": "brazil",
+    "rt": "m/1003033-brazil"
+   },
+   "s": {
+    "imdb": [7.8, 224130, "2026-11-11"],
+    "lbx": [4.1, 305735, "2026-11-24"],
+    "rt": [90, 100000, "2026-11-24"]
+   }
+  },
+  "once-upon-a-time-in-america-1984": {
+   "t": "Once Upon a Time in America",
+   "y": 1984,
+   "by": "Sergio Leone",
+   "g": "Crime / Drama",
+   "sum": "Decades after Prohibition-era betrayal, elderly gangster \"Noodles\" returns to New York to confront the friendship, ambition and ghosts of his youth.",
+   "img": "m293",
+   "ids": {
+    "imdb": "tt0087843",
+    "lbx": "once-upon-a-time-in-america",
+    "rt": "m/once_upon_a_time_in_america"
+   },
+   "s": {
+    "imdb": [8.3, 414158, "2026-11-11"],
+    "lbx": [4.22, 344999, "2026-11-24"],
+    "rt": [93, 50000, "2026-11-24"]
+   }
+  },
+  "paris-texas-1984": {
+   "t": "Paris, Texas",
+   "y": 1984,
+   "by": "Wim Wenders",
+   "g": "Drama",
+   "sum": "After wandering out of the Texas desert speechless after four lost years, Travis reconnects with his young son and sets off to find his estranged wife.",
+   "img": "m294",
+   "ids": {
+    "imdb": "tt0087884",
+    "lbx": "paris-texas",
+    "rt": "m/paris_texas"
+   },
+   "s": {
+    "imdb": [8.1, 146419, "2026-11-11"],
+    "lbx": [4.36, 834977, "2026-11-24"],
+    "rt": [93, 10000, "2026-11-24"]
+   }
+  },
+  "ghostbusters-1984": {
+   "t": "Ghostbusters",
+   "y": 1984,
+   "by": "Ivan Reitman",
+   "g": "Fantasy / Comedy",
+   "sum": "Kicked out of Columbia's parapsychology department, three scrappy scientists open a New York pest-control service for unruly specters right as a portal opens.",
+   "img": "m295",
+   "ids": {
+    "imdb": "tt0087332",
+    "lbx": "ghostbusters",
+    "rt": "m/ghostbusters"
+   },
+   "s": {
+    "imdb": [7.8, 494335, "2026-11-11"],
+    "lbx": [3.74, 1051507, "2026-11-24"],
+    "rt": [88, 250000, "2026-11-24"]
+   }
+  },
+  "this-is-spinal-tap-1984": {
+   "t": "This Is Spinal Tap",
+   "y": 1984,
+   "by": "Rob Reiner",
+   "g": "Comedy / Music",
+   "sum": "A deadpan documentary crew follows aging British heavy metal group Spinal Tap as their American comeback tour turns to eleven shades of chaos.",
+   "img": "m296",
+   "ids": {
+    "imdb": "tt0088258",
+    "lbx": "this-is-spinal-tap",
+    "rt": "m/this_is_spinal_tap"
+   },
+   "s": {
+    "imdb": [7.9, 162199, "2026-11-11"],
+    "lbx": [3.89, 255273, "2026-11-24"],
+    "rt": [92, 100000, "2026-11-24"]
+   }
+  },
+  "scarface-1983": {
+   "t": "Scarface",
+   "y": 1983,
+   "by": "Brian De Palma",
+   "g": "Crime / Drama",
+   "sum": "Arriving from Cuba with nothing in 1980 Miami, ruthless refugee Tony Montana claws his way to the pinnacle of South Florida's cocaine empire.",
+   "img": "m297",
+   "ids": {
+    "imdb": "tt0086250",
+    "lbx": "scarface-1983",
+    "rt": "m/scarface"
+   },
+   "s": {
+    "imdb": [8.3, 1042115, "2026-11-11"],
+    "lbx": [4.16, 1919470, "2026-11-24"],
+    "rt": [93, 250000, "2026-11-24"]
+   }
+  },
+  "the-right-stuff-1983": {
+   "t": "The Right Stuff",
+   "y": 1983,
+   "by": "Philip Kaufman",
+   "g": "Adventure / Biography",
+   "sum": "From Chuck Yeager smashing the sound barrier to the Mercury Seven riding atop rockets, test pilots chase the frontier of human spaceflight.",
+   "img": "m298",
+   "aw": ["Won 4 Oscars of 8 nominations"],
+   "ids": {
+    "imdb": "tt0086197",
+    "lbx": "the-right-stuff",
+    "rt": "m/the_right_stuff"
+   },
+   "s": {
+    "imdb": [7.8, 68773, "2026-11-11"],
+    "lbx": [4.02, 43089, "2026-11-24"],
+    "rt": [90, 10000, "2026-11-24"]
+   }
+  },
+  "trading-places-1983": {
+   "t": "Trading Places",
+   "y": 1983,
+   "by": "John Landis",
+   "g": "Comedy",
+   "sum": "Two bored billionaire brothers swap the lives of their smug Wall Street protégé and a streetwise Philadelphia hustler over a single one-dollar bet.",
+   "img": "m299",
+   "aw": ["1 Oscar nomination"],
+   "ids": {
+    "imdb": "tt0086465",
+    "lbx": "trading-places",
+    "rt": "m/trading_places"
+   },
+   "s": {
+    "imdb": [7.5, 185474, "2026-11-11"],
+    "lbx": [3.63, 166897, "2026-11-24"],
+    "rt": [85, 50000, "2026-11-24"]
+   }
+  },
+  "a-christmas-story-1983": {
+   "t": "A Christmas Story",
+   "y": 1983,
+   "by": "Bob Clark",
+   "g": "Comedy / Family",
+   "sum": "In 1940s Indiana, nine-year-old Ralphie Parker launches a relentless holiday campaign to convince every adult alive to get him a Red Ryder BB gun.",
+   "img": "m300",
+   "ids": {
+    "imdb": "tt0085334",
+    "lbx": "a-christmas-story-1983",
+    "rt": "m/1004151-christmas_story"
+   },
+   "s": {
+    "imdb": [7.9, 180706, "2026-11-11"],
+    "lbx": [3.54, 254005, "2026-11-24"],
+    "rt": [89, 250000, "2026-11-24"]
+   }
+  },
+  "e-t-the-extra-terrestrial-1982": {
+   "t": "E.T. the Extra-Terrestrial",
+   "y": 1982,
+   "by": "Steven Spielberg",
+   "g": "Sci-Fi / Family",
+   "sum": "A gentle alien botanist stranded in suburban California forges a telepathic bond with ten-year-old Elliott while dodging government agents.",
+   "img": "m301",
+   "aw": ["Won 4 Oscars of 9 nominations"],
+   "ids": {
+    "imdb": "tt0083866",
+    "lbx": "et-the-extra-terrestrial",
+    "rt": "m/et_the_extraterrestrial"
+   },
+   "s": {
+    "imdb": [7.9, 479308, "2026-11-11"],
+    "lbx": [3.85, 1429205, "2026-11-24"],
+    "rt": [72, 250000, "2026-11-24"]
+   }
+  },
+  "the-king-of-comedy-1982": {
+   "t": "The King of Comedy",
+   "y": 1982,
+   "by": "Martin Scorsese",
+   "g": "Comedy / Drama",
+   "sum": "Delusional stand-up wannabe Rupert Pupkin stops at nothing to claim a five-minute spot on his idol Jerry Langford's late-night show.",
+   "img": "m302",
+   "ids": {
+    "imdb": "tt0085794",
+    "lbx": "the-king-of-comedy",
+    "rt": "m/1011623-king_of_comedy"
+   },
+   "s": {
+    "imdb": [7.8, 136559, "2026-11-11"],
+    "lbx": [4.24, 469107, "2026-11-24"],
+    "rt": [90, 10000, "2026-11-24"]
+   }
+  },
+  "das-boot-1981": {
+   "t": "Das Boot",
+   "y": 1981,
+   "by": "Wolfgang Petersen",
+   "g": "Drama / War",
+   "sum": "Inside a claustrophobic German U-boat prowling the Atlantic in 1941, young sailors face boredom, depth charges and dwindling survival odds.",
+   "img": "m303",
+   "aw": ["6 Oscar nominations"],
+   "ids": {
+    "imdb": "tt0082096",
+    "lbx": "das-boot",
+    "rt": "m/das_boot"
+   },
+   "s": {
+    "imdb": [8.3, 291660, "2026-11-11"],
+    "lbx": [4.33, 127657, "2026-11-24"],
+    "rt": [96, 25000, "2026-11-24"]
+   }
+  },
+  "blow-out-1981": {
+   "t": "Blow Out",
+   "y": 1981,
+   "by": "Brian De Palma",
+   "g": "Crime / Mystery",
+   "sum": "While recording late-night sound effects for low-budget horror films, a Philadelphia audio technician captures evidence that a governor's fatal crash was murder.",
+   "img": "m304",
+   "ids": {
+    "imdb": "tt0082085",
+    "lbx": "blow-out",
+    "rt": "m/blow_out"
+   },
+   "s": {
+    "imdb": [7.4, 79806, "2026-11-11"],
+    "lbx": [4.09, 336421, "2026-11-24"],
+    "rt": [81, 10000, "2026-11-24"]
+   }
+  },
+  "an-american-werewolf-in-london-1981": {
+   "t": "An American Werewolf in London",
+   "y": 1981,
+   "by": "John Landis",
+   "g": "Comedy / Horror",
+   "sum": "Bitten on the Yorkshire moors while backpacking, a young American wakes in a London hospital haunted by his dead friend and the approaching full moon.",
+   "img": "m305",
+   "aw": ["Won 1 Oscar"],
+   "ids": {
+    "imdb": "tt0082010",
+    "lbx": "an-american-werewolf-in-london",
+    "rt": "m/american_werewolf_in_london"
+   },
+   "s": {
+    "imdb": [7.5, 138052, "2026-11-11"],
+    "lbx": [3.83, 343341, "2026-11-24"],
+    "rt": [85, 100000, "2026-11-24"]
+   }
+  },
+  "raging-bull-1980": {
+   "t": "Raging Bull",
+   "y": 1980,
+   "by": "Martin Scorsese",
+   "g": "Biography / Drama",
+   "sum": "Middleweight contender Jake LaMotta brings the same explosive fury from boxing rings into every corner of his private life, destroying all he loves.",
+   "img": "m306",
+   "aw": ["Won 2 Oscars of 8 nominations"],
+   "ids": {
+    "imdb": "tt0081398",
+    "lbx": "raging-bull",
+    "rt": "m/raging_bull"
+   },
+   "s": {
+    "imdb": [8.1, 416344, "2026-11-11"],
+    "lbx": [4.2, 664675, "2026-11-24"],
+    "rt": [93, 100000, "2026-11-24"]
+   }
+  },
+  "the-elephant-man-1980": {
+   "t": "The Elephant Man",
+   "y": 1980,
+   "by": "David Lynch",
+   "g": "Biography / Drama",
+   "sum": "Rescued from a brutal Victorian freak show by a compassionate surgeon, severely disfigured Joseph Merrick reveals quiet dignity and wit in London society.",
+   "img": "m307",
+   "aw": ["8 Oscar nominations"],
+   "ids": {
+    "imdb": "tt0080678",
+    "lbx": "the-elephant-man",
+    "rt": "m/1006527-elephant_man"
+   },
+   "s": {
+    "imdb": [8.2, 286206, "2026-11-11"],
+    "lbx": [4.32, 513278, "2026-11-24"],
+    "rt": [93, 50000, "2026-11-24"]
+   }
+  },
+  "airplane-1980": {
+   "t": "Airplane!",
+   "y": 1980,
+   "by": "Jerry Zucker, David Zucker, Jim Abrahams",
+   "g": "Comedy",
+   "sum": "With the flight crew incapacitated by bad fish, a traumatized former fighter pilot must land a passenger jet guided by an unhinged spoof-packed cabin.",
+   "img": "m308",
+   "ids": {
+    "imdb": "tt0080339",
+    "lbx": "airplane",
+    "rt": "m/airplane"
+   },
+   "s": {
+    "imdb": [7.7, 294273, "2026-11-11"],
+    "lbx": [3.82, 653180, "2026-11-24"],
+    "rt": [89, 250000, "2026-11-24"]
+   }
+  },
+  "the-blues-brothers-1980": {
+   "t": "The Blues Brothers",
+   "y": 1980,
+   "by": "John Landis",
+   "g": "Comedy / Musical",
+   "sum": "Newly paroled Jake Blues and his brother Elwood reunite their old rhythm-and-blues band on a chaotic \"mission from God\" to save their childhood orphanage.",
+   "img": "m309",
+   "ids": {
+    "imdb": "tt0080455",
+    "lbx": "the-blues-brothers",
+    "rt": "m/blues_brothers"
+   },
+   "s": {
+    "imdb": [7.9, 232927, "2026-11-11"],
+    "lbx": [4.02, 329968, "2026-11-24"],
+    "rt": [92, 250000, "2026-11-24"]
+   }
   }
  },
  "series": {
@@ -3879,7 +6859,7 @@
   }
  },
  "lists": {
-  "M": ["the-shawshank-redemption-1994", "schindler-s-list-1993", "pulp-fiction-1994", "forrest-gump-1994", "fight-club-1999", "inception-2010", "the-matrix-1999", "goodfellas-1990", "interstellar-2014", "se7en-1995", "the-silence-of-the-lambs-1991", "saving-private-ryan-1998", "the-green-mile-1999", "parasite-2019", "leon-the-professional-1994", "the-usual-suspects-1995", "the-lion-king-1994", "the-prestige-2006", "gladiator-2000", "the-departed-2006", "whiplash-2014", "back-to-the-future-1985", "terminator-2-judgment-day-1991", "the-pianist-2002", "american-history-x-1998", "django-unchained-2012", "wall-e-2008", "coco-2017", "oppenheimer-2023", "joker-2019", "raiders-of-the-lost-ark-1981", "the-shining-1980", "amadeus-1984", "good-will-hunting-1997", "toy-story", "up-2009", "inglourious-basterds-2009", "memento-2000", "eternal-sunshine-of-the-spotless-mind-2004", "requiem-for-a-dream-2000", "reservoir-dogs-1992", "braveheart-1995", "heat-1995", "cinema-paradiso-1988", "life-is-beautiful-1997", "city-of-god-2002", "oldboy-2003", "the-intouchables-2011", "amelie-2001", "pan-s-labyrinth-2006", "no-country-for-old-men-2007", "there-will-be-blood-2007", "mad-max-fury-road-2015", "everything-everywhere-all-at-once-2022", "top-gun-maverick-2022", "the-truman-show-1998", "jurassic-park-1993", "die-hard-1988", "titanic-1997", "the-social-network-2010", "gone-girl-2014", "prisoners-2013", "shutter-island-2010", "the-wolf-of-wall-street-2013", "the-grand-budapest-hotel-2014", "inside-out-2015", "ratatouille-2007", "finding-nemo-2003", "monsters-inc-2001", "how-to-train-your-dragon-2010", "hacksaw-ridge-2016", "1917-2019", "ford-v-ferrari-2019", "the-sixth-sense-1999", "catch-me-if-you-can-2002", "a-beautiful-mind-2001", "spotlight-2015", "arrival-2016", "groundhog-day-1993", "the-thing-1982", "stand-by-me-1986", "the-lord-of-the-rings", "the-dark-knight-trilogy", "spider-verse", "the-avengers", "dune", "blade-runner", "project-hail-mary-2026"],
+  "M": ["the-shawshank-redemption-1994", "schindler-s-list-1993", "pulp-fiction-1994", "forrest-gump-1994", "fight-club-1999", "inception-2010", "the-matrix-1999", "goodfellas-1990", "interstellar-2014", "se7en-1995", "the-silence-of-the-lambs-1991", "saving-private-ryan-1998", "the-green-mile-1999", "parasite-2019", "leon-the-professional-1994", "the-usual-suspects-1995", "the-lion-king-1994", "the-prestige-2006", "gladiator-2000", "the-departed-2006", "whiplash-2014", "back-to-the-future-1985", "terminator-2-judgment-day-1991", "the-pianist-2002", "american-history-x-1998", "django-unchained-2012", "wall-e-2008", "coco-2017", "oppenheimer-2023", "joker-2019", "raiders-of-the-lost-ark-1981", "the-shining-1980", "amadeus-1984", "good-will-hunting-1997", "toy-story", "up-2009", "inglourious-basterds-2009", "memento-2000", "eternal-sunshine-of-the-spotless-mind-2004", "requiem-for-a-dream-2000", "reservoir-dogs-1992", "braveheart-1995", "heat-1995", "cinema-paradiso-1988", "life-is-beautiful-1997", "city-of-god-2002", "oldboy-2003", "the-intouchables-2011", "amelie-2001", "pan-s-labyrinth-2006", "no-country-for-old-men-2007", "there-will-be-blood-2007", "mad-max-fury-road-2015", "everything-everywhere-all-at-once-2022", "top-gun-maverick-2022", "the-truman-show-1998", "jurassic-park-1993", "die-hard-1988", "titanic-1997", "the-social-network-2010", "gone-girl-2014", "prisoners-2013", "shutter-island-2010", "the-wolf-of-wall-street-2013", "the-grand-budapest-hotel-2014", "inside-out-2015", "ratatouille-2007", "finding-nemo-2003", "monsters-inc-2001", "how-to-train-your-dragon-2010", "hacksaw-ridge-2016", "1917-2019", "ford-v-ferrari-2019", "the-sixth-sense-1999", "catch-me-if-you-can-2002", "a-beautiful-mind-2001", "spotlight-2015", "arrival-2016", "groundhog-day-1993", "the-thing-1982", "stand-by-me-1986", "the-lord-of-the-rings", "the-dark-knight-trilogy", "spider-verse", "the-avengers", "dune", "blade-runner", "project-hail-mary-2026", "sinners-2025", "one-battle-after-another-2025", "hamnet-2025", "f1-the-movie-2025", "marty-supreme-2025", "sentimental-value-2025", "frankenstein-2025", "bugonia-2025", "train-dreams-2025", "weapons-2025", "the-wild-robot-2024", "i-m-still-here-2024", "flow-2024", "anora-2024", "conclave-2024", "the-substance-2024", "wicked-2024", "the-holdovers-2023", "past-lives-2023", "poor-things-2023", "godzilla-minus-one-2023", "anatomy-of-a-fall-2023", "perfect-days-2023", "the-batman-2022", "puss-in-boots-the-last-wish-2022", "all-quiet-on-the-western-front-2022", "the-banshees-of-inisherin-2022", "aftersun-2022", "rrr-2022", "coda-2021", "the-worst-person-in-the-world-2021", "the-mitchells-vs-the-machines-2021", "tick-tick-boom-2021", "the-last-duel-2021", "judas-and-the-black-messiah-2021", "soul-2020", "the-father-2020", "another-round-2020", "wolfwalkers-2020", "palm-springs-2020", "minari-2020", "knives-out-2019", "jojo-rabbit-2019", "green-book-2018", "shoplifters-2018", "capernaum-2018", "isle-of-dogs-2018", "logan-2017", "three-billboards-outside-ebbing-missouri-2017", "get-out-2017", "paddington-2-2017", "la-la-land-2016", "the-handmaiden-2016", "zootopia-2016", "manchester-by-the-sea-2016", "the-martian-2015", "room-2015", "the-big-short-2015", "edge-of-tomorrow-2014", "ex-machina-2014", "12-years-a-slave-2013", "her-2013", "rush-2013", "about-time-2013", "the-hunt-2012", "life-of-pi-2012", "silver-linings-playbook-2012", "a-separation-2011", "drive-2011", "warrior-2011", "moneyball-2011", "the-help-2011", "black-swan-2010", "district-9-2009", "fantastic-mr-fox-2009", "the-secret-in-their-eyes-2009", "moon-2009", "in-bruges-2008", "slumdog-millionaire-2008", "gran-torino-2008", "the-wrestler-2008", "zodiac-2007", "hot-fuzz-2007", "into-the-wild-2007", "children-of-men-2006", "the-lives-of-others-2006", "little-miss-sunshine-2006", "v-for-vendetta-2005", "brokeback-mountain-2005", "pride-and-prejudice-2005", "sin-city-2005", "the-incredibles-2004", "shaun-of-the-dead-2004", "million-dollar-baby-2004", "downfall-2004", "memories-of-murder-2003", "lost-in-translation-2003", "big-fish-2003", "minority-report-2002", "infernal-affairs-2002", "donnie-darko-2001", "mulholland-drive-2001", "in-the-mood-for-love-2000", "snatch-2000", "almost-famous-2000", "the-iron-giant-1999", "office-space-1999", "the-big-lebowski-1998", "l-a-confidential-1997", "gattaca-1997", "fargo-1996", "trainspotting-1996", "scream-1996", "secrets-and-lies-1996", "12-monkeys-1995", "chungking-express-1994", "in-the-name-of-the-father-1993", "unforgiven-1992", "aladdin-1992", "my-cousin-vinny-1992", "beauty-and-the-beast-1991", "boyz-n-the-hood-1991", "edward-scissorhands-1990", "home-alone-1990", "misery-1990", "dead-poets-society-1989", "do-the-right-thing-1989", "when-harry-met-sally-1989", "glory-1989", "rain-man-1988", "who-framed-roger-rabbit-1988", "full-metal-jacket-1987", "the-princess-bride-1987", "predator-1987", "the-untouchables-1987", "platoon-1986", "ferris-bueller-s-day-off-1986", "the-fly-1986", "come-and-see-1985", "ran-1985", "the-breakfast-club-1985", "brazil-1985", "once-upon-a-time-in-america-1984", "paris-texas-1984", "ghostbusters-1984", "this-is-spinal-tap-1984", "scarface-1983", "the-right-stuff-1983", "trading-places-1983", "a-christmas-story-1983", "e-t-the-extra-terrestrial-1982", "the-king-of-comedy-1982", "das-boot-1981", "blow-out-1981", "an-american-werewolf-in-london-1981", "raging-bull-1980", "the-elephant-man-1980", "airplane-1980", "the-blues-brothers-1980"],
   "C": ["12-angry-men-1957", "the-good-the-bad-and-the-ugly-1966", "seven-samurai-1954", "one-flew-over-the-cuckoo-s-nest-1975", "it-s-a-wonderful-life-1946", "psycho-1960", "casablanca-1942", "rear-window-1954", "vertigo-1958", "city-lights-1931", "modern-times-1936", "the-great-dictator-1940", "sunset-boulevard-1950", "dr-strangelove-1964", "2001-a-space-odyssey-1968", "apocalypse-now-1979", "taxi-driver-1976", "lawrence-of-arabia-1962", "singin-in-the-rain-1952", "some-like-it-hot-1959", "north-by-northwest-1959", "once-upon-a-time-in-the-west-1968", "paths-of-glory-1957", "the-apartment-1960", "witness-for-the-prosecution-1957", "double-indemnity-1944", "citizen-kane-1941", "the-wizard-of-oz-1939", "gone-with-the-wind-1939", "to-kill-a-mockingbird-1962", "the-sound-of-music-1965", "jaws-1975", "rocky-1976", "a-clockwork-orange-1971", "the-sting-1973", "chinatown-1974", "network-1976", "annie-hall-1977", "rashomon-1950", "ikiru-1952", "bicycle-thieves-1948", "tokyo-story-1953", "the-bridge-on-the-river-kwai-1957", "ben-hur-1959", "the-deer-hunter-1978", "the-third-man-1949", "metropolis-1927", "the-godfather-trilogy", "star-wars-the-original-trilogy", "alien"],
   "N": ["the-odyssey-2026", "spider-man-tom-holland-films", "punjab-95-2026", "coyote-vs-acme-2026", "resident-evil-2026", "tony-2026", "main-vaapas-aaunga-2026", "batman-knightfall-part-1-2026", "hanuman-ansh-2026", "toy-story", "you-can-see-everything-2026", "la-bola-negra-2026", "hadestown-the-musical-2026", "wildwood-2026", "don-t-look-back-in-anger-2026", "naza-2026", "sense-and-sensibility-2026", "bethlehem-kudumba-unit-2026", "digger-2026", "clayface-2026", "baththa-2026", "balan-the-boy-2026", "the-beloved-2026", "marty-life-is-short-2026", "ramayana-2026", "godzilla-minus-zero-2026", "wild-horse-nine-2026", "scene-2026", "dear-you-2026", "forgotten-island-2026"]
  }
