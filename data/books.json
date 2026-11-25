@@ -107,6 +107,7 @@
    "t": "A Parade of Horribles",
    "y": 2026,
    "img": "b15221497",
+   "aw": ["Goodreads Choice: Science Fiction 2026 (nominee)", "Goodreads Choice: Audiobook 2026 (nominee)"],
    "cw": 27,
    "ids": {
     "gr": "228928465"
@@ -206,6 +207,7 @@
    "t": "Harry Potter and the Deathly Hallows",
    "y": 2007,
    "img": "b15158660",
+   "aw": ["Goodreads Choice: Audiobook 2026 (nominee)"],
    "cw": 469,
    "ids": {
     "gr": "58613224"
@@ -623,6 +625,7 @@
    "g": "Fiction",
    "sum": "A mysterious elderly stranger arrives in a Southern town and starts buying the portraits on a café wall to hand them back to their subjects.",
    "img": "b15205233",
+   "aw": ["Goodreads Choice: Audiobook 2026 (nominee)"],
    "cw": 50,
    "ids": {
     "gr": "242376245"
@@ -1713,6 +1716,7 @@
    "g": "Historical Fiction",
    "sum": "In Depression-era Oxford, Mississippi, a band of women on society's edges team up to fight for what they're owed.",
    "img": "b15236189",
+   "aw": ["Goodreads Choice: Historical Fiction 2026 (nominee)", "Goodreads Choice: Audiobook 2026 (nominee)"],
    "cw": 28,
    "ids": {
     "gr": "228820257"
@@ -1730,6 +1734,7 @@
    "g": "Mystery / Thriller",
    "sum": "An 81-year-old in suburban Melbourne becomes the talk of the street when a neighbour dies and her own past resurfaces.",
    "img": "b15149022",
+   "aw": ["Goodreads Choice: Mystery & Thriller 2026 (nominee)", "Goodreads Choice: Audiobook 2026 (nominee)"],
    "cw": 17,
    "ids": {
     "gr": "231127044"
@@ -1747,6 +1752,7 @@
    "g": "Fiction",
    "sum": "A wealthy 'tradwife' influencer wakes up to find the old-fashioned life she performed online has become terrifyingly real.",
    "img": "b15234864",
+   "aw": ["Goodreads Choice: Fiction 2026 (nominee)", "Goodreads Choice: Debut Novel 2026 (nominee)", "Goodreads Choice: Audiobook 2026 (nominee)"],
    "cw": 26,
    "ids": {
     "gr": "238226942"
@@ -1764,6 +1770,7 @@
    "g": "Fiction",
    "sum": "A young woman whose mother died on 9/11 grows up braced for disaster, and the novel tests how far she'll go to protect those she loves.",
    "img": "fx0",
+   "aw": ["Goodreads Choice: Fiction 2026 (nominee)"],
    "cw": 4,
    "ids": {
     "gr": "245670591"
@@ -1910,7 +1917,7 @@
    "t": "The Road",
    "y": 2006,
    "by": "Cormac McCarthy",
-   "g": "Fiction",
+   "g": "Post-Apocalyptic / Dystopian",
    "sum": "A father and son walk through a burned, post-apocalyptic America, carrying everything they own.",
    "img": "nb7",
    "aw": ["Pulitzer Prize for Fiction 2007"],
@@ -2030,6 +2037,7 @@
    "g": "Fantasy Romance",
    "sum": "A companion story set in the world of the Empyrean, Rebecca Yarros's dragon-rider series.",
    "img": "fx2",
+   "aw": ["Goodreads Choice: Romantasy 2026 (nominee)"],
    "cw": 16,
    "ids": {
     "gr": "251172932"
@@ -2491,7 +2499,7 @@
    "t": "Animal Farm",
    "y": 1945,
    "by": "George Orwell",
-   "g": "Classic Fiction",
+   "g": "Classic Dystopian / Satire",
    "sum": "Farm animals overthrow their human owner, only for the pigs in charge to become the new tyrants.",
    "img": "nb29",
    "ids": {
@@ -2765,6 +2773,7 @@
    "g": "Fiction",
    "sum": "A moving, luminous novel about family and the sweetness that can be found late in life.",
    "img": "cb4",
+   "aw": ["Goodreads Choice: Fiction 2026 (nominee)"],
    "cw": 19,
    "ids": {
     "gr": "242693052"
@@ -2782,6 +2791,7 @@
    "g": "Romance",
    "sum": "A woman who can solve any problem agrees to a fake relationship, and starts to wonder if it could become real.",
    "img": "cb5",
+   "aw": ["Goodreads Choice: Romance 2026 (nominee)"],
    "ids": {
     "gr": "240687665"
    },
@@ -2798,6 +2808,7 @@
    "g": "Fantasy / Mystery",
    "sum": "Eccentric detective Ana Dolabra must prove a man’s innocence to stop a civil war, in the third Ana and Din mystery.",
    "img": "cb6",
+   "aw": ["Goodreads Choice: Fantasy 2026 (nominee)"],
    "ids": {
     "gr": "102615935"
    },
@@ -2830,6 +2841,7 @@
    "g": "Historical Fiction",
    "sum": "The author of Hamnet returns with a sweeping historical novel about the land and the people bound to it.",
    "img": "cb9",
+   "aw": ["Goodreads Choice: Historical Fiction 2026 (nominee)"],
    "ids": {
     "gr": "241126782"
    },
@@ -2846,6 +2858,7 @@
    "g": "Fantasy Romance",
    "sum": "A runaway grim reaper tries to save one soul too many in a whimsical, haunting romance.",
    "img": "cb10",
+   "aw": ["Goodreads Choice: Romantasy 2026 (nominee)"],
    "ids": {
     "gr": "243395030"
    },
@@ -2902,6 +2915,7 @@
   "the-ballad-of-falling-dragons-2026": {
    "t": "The Ballad of Falling Dragons",
    "y": 2026,
+   "aw": ["Goodreads Choice: Romantasy 2026 (nominee)"],
    "ids": {
     "gr": "216815055"
    },
@@ -2926,6 +2940,7 @@
   "the-knave-and-the-moon-2026": {
    "t": "The Knave and the Moon",
    "y": 2026,
+   "aw": ["Goodreads Choice: Romantasy 2026 (nominee)"],
    "ids": {
     "gr": "241564688"
    },
@@ -2998,6 +3013,7 @@
    "g": "Historical Fiction",
    "sum": "The Irish chieftain's daughter Grace O'Malley defies her family's plans for her and takes to the sea to defend her people.",
    "img": "cb28",
+   "aw": ["Goodreads Choice: Historical Fiction 2026 (nominee)"],
    "ids": {
     "gr": "223641004"
    },
@@ -3014,6 +3030,7 @@
    "g": "Fantasy",
    "sum": "With demons loose in New Haven, Alex Stern must dig into Yale's secret societies and her own past before the gates of hell open for good.",
    "img": "cb27",
+   "aw": ["Goodreads Choice: Fantasy 2026 (nominee)"],
    "ids": {
     "gr": "247785403"
    },
@@ -3030,6 +3047,7 @@
    "g": "Romance",
    "sum": "A small-town Nebraska girl whose family inherits a fortune moves to New York and falls for a classmate with a secret.",
    "img": "cb31",
+   "aw": ["Goodreads Choice: Young Adult Fiction 2026 (nominee)"],
    "ids": {
     "gr": "248283842"
    },
@@ -3110,6 +3128,7 @@
    "g": "Memoir",
    "sum": "One of the sextuplets raised on a reality TV show describes the childhood that carried on after the cameras were switched off.",
    "img": "cb25",
+   "aw": ["Goodreads Choice: Memoir 2026 (nominee)"],
    "cw": 6,
    "ids": {
     "gr": "253943224"
@@ -3127,6 +3146,7 @@
    "g": "Fantasy",
    "sum": "Shadowhunter student Drusilla Blackthorn is kidnapped into Faerie by Prince Ash Morgenstern while a disappearance shakes her world, opening the final Shadowhunters trilogy.",
    "img": "cb36",
+   "aw": ["Goodreads Choice: Young Adult Fantasy & Sci-Fi 2026 (nominee)"],
    "ids": {
     "gr": "247655090"
    },
@@ -3143,6 +3163,7 @@
    "g": "Mystery",
    "sum": "Profiler Cassie Hobbes and the FBI's team of gifted young Naturals, still shaken by their last case, are pulled into a new hunt for a killer.",
    "img": "cb37",
+   "aw": ["Goodreads Choice: Young Adult Fiction 2026 (nominee)"],
    "ids": {
     "gr": "249218771"
    },
@@ -3175,6 +3196,7 @@
    "g": "Fantasy",
    "sum": "The Villains trilogy ends as Victor Vale, Eli Ever and their allies and rivals are drawn into one last game, set up by an opponent none of them saw coming.",
    "img": "cb35",
+   "aw": ["Goodreads Choice: Science Fiction 2026 (nominee)"],
    "ids": {
     "gr": "44232064"
    },
@@ -4265,6 +4287,7 @@
   "platform-decay-2026": {
    "t": "Platform Decay",
    "y": 2026,
+   "aw": ["Goodreads Choice: Science Fiction 2026 (nominee)"],
    "ids": {
     "gr": "240019874"
    },
@@ -7008,9 +7031,6 @@
   "the-handmaid-s-tale-1985": {
    "t": "The Handmaid's Tale",
    "y": 1985,
-   "by": "Margaret Atwood",
-   "g": "Dystopian / Science Fiction",
-   "sum": "Stripped of her name, savings and daughter in the theocratic Republic of Gilead, Offred survives as a Handmaid under constant surveillance while holding onto memory.",
    "img": "b8231851",
    "cw": 83,
    "ids": {},
@@ -7536,6 +7556,7 @@
    "g": "Memoir",
    "sum": "After discovering a secret double life inside her seemingly serene thirty-year marriage, Belle Burden traces her family's quiet history and the sharp reinvention that follows betrayal.",
    "img": "b15165045",
+   "aw": ["Goodreads Choice: Memoir 2026 (nominee)"],
    "cw": 44,
    "ids": {},
    "s": {
@@ -7555,6 +7576,648 @@
    "s": {
     "amz": [4.7, 34487, "2026-11-24"],
     "aud": [4.8, 9197, "2026-11-24"]
+   }
+  },
+  "the-testaments-2019": {
+   "t": "The Testaments",
+   "y": 2019,
+   "img": "b12366815",
+   "aw": ["Booker Prize 2019"],
+   "cw": 10,
+   "ids": {},
+   "s": {
+    "amz": [4.6, 52498, "2026-11-24"],
+    "aud": [4.7, 26142, "2026-11-24"]
+   }
+  },
+  "wool-2012": {
+   "t": "Wool",
+   "y": 2012,
+   "img": "b14369537",
+   "ids": {},
+   "s": {
+    "amz": [4.6, 53876, "2026-11-24"],
+    "aud": [4.7, 6794, "2026-11-24"]
+   }
+  },
+  "shift-2013": {
+   "t": "Shift",
+   "y": 2013,
+   "img": "b11712987",
+   "ids": {},
+   "s": {
+    "amz": [4.5, 29330, "2026-11-24"],
+    "aud": [4.6, 3939, "2026-11-24"]
+   }
+  },
+  "dust-2013": {
+   "t": "Dust",
+   "y": 2013,
+   "img": "b10054840",
+   "ids": {},
+   "s": {
+    "amz": [4.6, 29955, "2026-11-24"],
+    "aud": [4.7, 3807, "2026-11-24"]
+   }
+  },
+  "parable-of-the-sower-1993": {
+   "t": "Parable of the Sower",
+   "y": 1993,
+   "img": "b10466266",
+   "cw": 1,
+   "ids": {},
+   "s": {
+    "amz": [4.5, 24093, "2026-11-24"],
+    "aud": [4.7, 15137, "2026-11-24"]
+   }
+  },
+  "parable-of-the-talents-1998": {
+   "t": "Parable of the Talents",
+   "y": 1998,
+   "img": "b12384358",
+   "aw": ["Nebula Award 1999"],
+   "ids": {},
+   "s": {
+    "amz": [4.6, 11235, "2026-11-24"],
+    "aud": [4.7, 6344, "2026-11-24"]
+   }
+  },
+  "the-maze-runner-2009": {
+   "t": "The Maze Runner",
+   "y": 2009,
+   "img": "b10464801",
+   "ids": {},
+   "s": {
+    "amz": [4.4, 46885, "2026-11-24"],
+    "aud": [4.3, 17634, "2026-11-24"]
+   }
+  },
+  "the-scorch-trials-2010": {
+   "t": "The Scorch Trials",
+   "y": 2010,
+   "img": "b6636110",
+   "ids": {},
+   "s": {
+    "amz": [4.4, 32069, "2026-11-24"],
+    "aud": [4.4, 11526, "2026-11-24"]
+   }
+  },
+  "the-death-cure-2011": {
+   "t": "The Death Cure",
+   "y": 2011,
+   "img": "b6935538",
+   "ids": {},
+   "s": {
+    "amz": [4.4, 32136, "2026-11-24"],
+    "aud": [4.3, 10223, "2026-11-24"]
+   }
+  },
+  "divergent-2011": {
+   "t": "Divergent",
+   "y": 2011,
+   "img": "b13274634",
+   "ids": {},
+   "s": {
+    "amz": [4.5, 63497, "2026-11-24"],
+    "aud": [4.4, 38474, "2026-11-24"]
+   }
+  },
+  "insurgent-2012": {
+   "t": "Insurgent",
+   "y": 2012,
+   "img": "b7083755",
+   "ids": {},
+   "s": {
+    "amz": [4.5, 60823, "2026-11-24"],
+    "aud": [4.3, 26010, "2026-11-24"]
+   }
+  },
+  "allegiant-2013": {
+   "t": "Allegiant",
+   "y": 2013,
+   "img": "b7276393",
+   "ids": {},
+   "s": {
+    "amz": [4, 68001, "2026-11-24"],
+    "aud": [4.1, 21295, "2026-11-24"]
+   }
+  },
+  "the-passage-2010": {
+   "t": "The Passage",
+   "y": 2010,
+   "img": "b8261369",
+   "ids": {},
+   "s": {
+    "amz": [4.4, 20866, "2026-11-24"],
+    "aud": [4.3, 20948, "2026-11-24"]
+   }
+  },
+  "the-twelve-2012": {
+   "t": "The Twelve",
+   "y": 2012,
+   "img": "b12884497",
+   "ids": {},
+   "s": {
+    "amz": [4.4, 16002, "2026-11-24"],
+    "aud": [4.5, 11607, "2026-11-24"]
+   }
+  },
+  "the-city-of-mirrors-2016": {
+   "t": "The City of Mirrors",
+   "y": 2016,
+   "img": "b12884475",
+   "ids": {},
+   "s": {
+    "amz": [4.6, 22294, "2026-11-24"],
+    "aud": [4.6, 10304, "2026-11-24"]
+   }
+  },
+  "unwind-2007": {
+   "t": "Unwind",
+   "y": 2007,
+   "img": "b2787713",
+   "ids": {},
+   "s": {
+    "amz": [4.5, 8270, "2026-11-24"],
+    "aud": [4.7, 1643, "2026-11-24"]
+   }
+  },
+  "unwholly-2012": {
+   "t": "Unwholly",
+   "y": 2012,
+   "img": "b7272957",
+   "ids": {},
+   "s": {
+    "amz": [4.6, 3781, "2026-11-24"],
+    "aud": [4.6, 2653, "2026-11-24"]
+   }
+  },
+  "unsouled-2013": {
+   "t": "Unsouled",
+   "y": 2013,
+   "img": "b7773110",
+   "ids": {},
+   "s": {
+    "amz": [4.6, 2719, "2026-11-24"],
+    "aud": [4.7, 2053, "2026-11-24"]
+   }
+  },
+  "undivided-2014": {
+   "t": "Undivided",
+   "y": 2014,
+   "img": "b8199918",
+   "ids": {},
+   "s": {
+    "amz": [4.8, 3346, "2026-11-24"],
+    "aud": [4.8, 2014, "2026-11-24"]
+   }
+  },
+  "legend-2011": {
+   "t": "Legend",
+   "y": 2011,
+   "img": "b7268930",
+   "ids": {},
+   "s": {
+    "amz": [4.5, 14861, "2026-11-24"],
+    "aud": [4.4, 5532, "2026-11-24"]
+   }
+  },
+  "prodigy-2013": {
+   "t": "Prodigy",
+   "y": 2013,
+   "img": "b9257778",
+   "ids": {},
+   "s": {
+    "amz": [4.6, 9509, "2026-11-24"],
+    "aud": [4.5, 3055, "2026-11-24"]
+   }
+  },
+  "champion-2013": {
+   "t": "Champion",
+   "y": 2013,
+   "img": "b8371540",
+   "ids": {},
+   "s": {
+    "amz": [4.6, 10109, "2026-11-24"],
+    "aud": [4.5, 2665, "2026-11-24"]
+   }
+  },
+  "oryx-and-crake-2003": {
+   "t": "Oryx and Crake",
+   "y": 2003,
+   "img": "b12507658",
+   "ids": {},
+   "s": {
+    "amz": [4.3, 14317, "2026-11-24"],
+    "aud": [4.3, 8891, "2026-11-24"]
+   }
+  },
+  "the-year-of-the-flood-2009": {
+   "t": "The Year of the Flood",
+   "y": 2009,
+   "img": "b12816870",
+   "ids": {},
+   "s": {
+    "amz": [4.4, 8398, "2026-11-24"],
+    "aud": [4.4, 4871, "2026-11-24"]
+   }
+  },
+  "maddaddam-2013": {
+   "t": "MaddAddam",
+   "y": 2013,
+   "img": "b9164869",
+   "ids": {},
+   "s": {
+    "amz": [4.4, 8763, "2026-11-24"],
+    "aud": [4.5, 4025, "2026-11-24"]
+   }
+  },
+  "the-knife-of-never-letting-go-2008": {
+   "t": "The Knife of Never Letting Go",
+   "y": 2008,
+   "img": "b10200429",
+   "ids": {
+    "gr": "20758104"
+   },
+   "s": {
+    "gr": [3.97, 207918, "2026-11-24"],
+    "amz": [4.4, 6544, "2026-11-24"],
+    "aud": [4.4, 13, "2026-11-24"]
+   }
+  },
+  "the-ask-and-the-answer-2009": {
+   "t": "The Ask and the Answer",
+   "y": 2009,
+   "img": "b9106799",
+   "ids": {
+    "gr": "20758103"
+   },
+   "s": {
+    "gr": [4.18, 104004, "2026-11-24"],
+    "amz": [4.5, 2427, "2026-11-24"],
+    "aud": [4.5, 4, "2026-11-24"]
+   }
+  },
+  "monsters-of-men-2010": {
+   "t": "Monsters of Men",
+   "y": 2010,
+   "img": "b7281095",
+   "aw": ["Carnegie Medal 2011"],
+   "ids": {
+    "gr": "20758105"
+   },
+   "s": {
+    "gr": [4.22, 92281, "2026-11-24"],
+    "amz": [4.5, 4034, "2026-11-24"]
+   }
+  },
+  "the-fifth-season-2015": {
+   "t": "The Fifth Season",
+   "y": 2015,
+   "img": "b8133598",
+   "aw": ["Hugo Award 2016"],
+   "ids": {},
+   "s": {
+    "amz": [4.5, 43198, "2026-11-24"],
+    "aud": [4.4, 27404, "2026-11-24"]
+   }
+  },
+  "the-obelisk-gate-2016": {
+   "t": "The Obelisk Gate",
+   "y": 2016,
+   "img": "b8138324",
+   "aw": ["Hugo Award 2017"],
+   "ids": {},
+   "s": {
+    "amz": [4.6, 27999, "2026-11-24"],
+    "aud": [4.6, 15445, "2026-11-24"]
+   }
+  },
+  "the-stone-sky-2017": {
+   "t": "The Stone Sky",
+   "y": 2017,
+   "img": "b8191910",
+   "aw": ["Hugo Award 2018", "Nebula Award 2018"],
+   "ids": {},
+   "s": {
+    "amz": [4.6, 21740, "2026-11-24"],
+    "aud": [4.6, 13778, "2026-11-24"]
+   }
+  },
+  "station-eleven-2014": {
+   "t": "Station Eleven",
+   "y": 2014,
+   "by": "Emily St. John Mandel",
+   "g": "Post-Apocalyptic / Dystopian",
+   "sum": "Twenty years after a flu pandemic collapses modern civilization, a traveling symphony performs Shakespeare across Great Lakes settlements linked to a forgotten comic book.",
+   "img": "b7369961",
+   "aw": ["Arthur C. Clarke Award 2015"],
+   "ids": {},
+   "s": {
+    "amz": [4.3, 74028, "2026-11-24"],
+    "aud": [4.3, 14702, "2026-11-24"]
+   }
+  },
+  "never-let-me-go-2005": {
+   "t": "Never Let Me Go",
+   "y": 2005,
+   "by": "Kazuo Ishiguro",
+   "g": "Dystopian / Literary Fiction",
+   "sum": "Looking back on their idyllic English boarding school, Kathy H. and her closest friends gradually confront the purpose for which they were raised.",
+   "img": "b1047334",
+   "ids": {},
+   "s": {
+    "amz": [4.1, 44474, "2026-11-24"],
+    "aud": [4, 11242, "2026-11-24"]
+   }
+  },
+  "swan-song-1987": {
+   "t": "Swan Song",
+   "y": 1987,
+   "by": "Robert R. McCammon",
+   "g": "Post-Apocalyptic / Horror",
+   "sum": "After nuclear war turns America into an ash-choked wasteland, scattered survivors gravitate toward either a young girl with a gift for renewal or a ruthless shapeshifter.",
+   "img": "b1405021",
+   "aw": ["Bram Stoker Award 1987"],
+   "ids": {},
+   "s": {
+    "amz": [4.6, 15159, "2026-11-24"],
+    "aud": [4.5, 14097, "2026-11-24"]
+   }
+  },
+  "battle-royale-1999": {
+   "t": "Battle Royale",
+   "y": 1999,
+   "by": "Koushun Takami",
+   "g": "Dystopian / Thriller",
+   "sum": "Under an authoritarian Japanese government, a junior high class is abducted to an isolated island and ordered to fight until only one student remains alive.",
+   "img": "b813816",
+   "ids": {},
+   "s": {
+    "amz": [4.8, 1238, "2026-11-24"],
+    "aud": [4.4, 1526, "2026-11-24"]
+   }
+  },
+  "the-dog-stars-2012": {
+   "t": "The Dog Stars",
+   "y": 2012,
+   "by": "Peter Heller",
+   "g": "Post-Apocalyptic / Dystopian",
+   "sum": "Nine years after a flu pandemic empties the Colorado Front Range, a pilot and his dog fly out of a fortified hangar after catching an unexplained radio transmission.",
+   "img": "b8226289",
+   "ids": {},
+   "s": {
+    "amz": [4.4, 15121, "2026-11-24"],
+    "aud": [4.3, 5640, "2026-11-24"]
+   }
+  },
+  "the-long-walk-1979": {
+   "t": "The Long Walk",
+   "y": 1979,
+   "by": "Stephen King",
+   "g": "Dystopian / Horror",
+   "sum": "In a brutal near-future America, one hundred teenage boys enter an annual televised walking contest where slowing below four miles an hour means instant execution.",
+   "img": "b14653609",
+   "ids": {},
+   "s": {
+    "amz": [4.2, 23216, "2026-11-24"],
+    "aud": [4.2, 11175, "2026-11-24"]
+   }
+  },
+  "the-running-man-1982": {
+   "t": "The Running Man",
+   "y": 1982,
+   "by": "Stephen King",
+   "g": "Dystopian / Thriller",
+   "sum": "Desperate to pay for his daughter’s medicine in a polluted police state, Ben Richards enters a lethal televised manhunt where every citizen is paid to turn him in.",
+   "img": "b14651762",
+   "ids": {},
+   "s": {
+    "amz": [4.4, 7899, "2026-11-24"],
+    "aud": [4.4, 4447, "2026-11-24"]
+   }
+  },
+  "the-girl-with-all-the-gifts-2014": {
+   "t": "The Girl with All the Gifts",
+   "y": 2014,
+   "by": "M.R. Carey",
+   "g": "Post-Apocalyptic / Dystopian",
+   "sum": "Held inside a heavily guarded military bunker after a fungal plague turns most humans into flesh-eaters, a polite young girl becomes central to a scientist’s search for a cure.",
+   "img": "b15204549",
+   "ids": {},
+   "s": {
+    "amz": [4.3, 32893, "2026-11-24"],
+    "aud": [4.4, 39825, "2026-11-24"]
+   }
+  },
+  "i-who-have-never-known-men-1995": {
+   "t": "I Who Have Never Known Men",
+   "y": 1995,
+   "by": "Jacqueline Harpman",
+   "g": "Dystopian / Fiction",
+   "sum": "Locked in an underground bunker beneath silent guards without knowing why, thirty-nine women and a younger girl emerge into an empty plain and search for answers.",
+   "img": "b7487522",
+   "ids": {},
+   "s": {
+    "amz": [4, 23406, "2026-11-24"],
+    "aud": [4.3, 2921, "2026-11-24"]
+   }
+  },
+  "one-second-after-2009": {
+   "t": "One Second After",
+   "y": 2009,
+   "by": "William R. Forstchen",
+   "g": "Post-Apocalyptic / Dystopian",
+   "sum": "When high-altitude electromagnetic pulses fry the American power grid in an instant, a former army officer fights to keep his small North Carolina mountain town alive.",
+   "img": "b6457468",
+   "ids": {},
+   "s": {
+    "amz": [4.5, 31136, "2026-11-24"],
+    "aud": [4.5, 30490, "2026-11-24"]
+   }
+  },
+  "klara-and-the-sun-2021": {
+   "t": "Klara and the Sun",
+   "y": 2021,
+   "by": "Kazuo Ishiguro",
+   "g": "Dystopian / Science Fiction",
+   "sum": "Waiting in a shop window, an observant solar-powered Artificial Friend is chosen by a frail teenager and watches closely as a family’s hopes hinge on genetic engineering.",
+   "img": "b10648686",
+   "ids": {},
+   "s": {
+    "amz": [4.2, 59775, "2026-11-24"],
+    "aud": [4.2, 11042, "2026-11-24"]
+   }
+  },
+  "the-memory-police-1994": {
+   "t": "The Memory Police",
+   "y": 1994,
+   "by": "Yoko Ogawa",
+   "g": "Dystopian / Fiction",
+   "sum": "On an unnamed island where objects, birds, and photographs vanish from collective memory one by one, a novelist hides her editor in a secret room under the floorboards.",
+   "img": "b15223719",
+   "ids": {},
+   "s": {
+    "amz": [4, 10513, "2026-11-24"],
+    "aud": [3.9, 1138, "2026-11-24"]
+   }
+  },
+  "tender-is-the-flesh-2017": {
+   "t": "Tender Is the Flesh",
+   "y": 2017,
+   "by": "Agustina Bazterrica",
+   "g": "Dystopian / Horror",
+   "sum": "After a virus renders animal meat lethal, society legalizes breeding humans for slaughter, leaving a processing-plant manager shaken when he receives a live specimen.",
+   "img": "b8169547",
+   "ids": {},
+   "s": {
+    "amz": [4.1, 28118, "2026-11-24"],
+    "aud": [4.3, 5824, "2026-11-24"]
+   }
+  },
+  "chain-gang-all-stars-2023": {
+   "t": "Chain-Gang All-Stars",
+   "y": 2023,
+   "by": "Nana Kwame Adjei-Brenyah",
+   "g": "Dystopian / Fiction",
+   "sum": "In a privatized American prison system, death-row inmates fight in televised gladiatorial matches for a slim promise of freedom while protesters gather outside the arenas.",
+   "img": "b15199344",
+   "ids": {},
+   "s": {
+    "amz": [4.2, 6828, "2026-11-24"],
+    "aud": [4.3, 1614, "2026-11-24"]
+   }
+  },
+  "the-children-of-men-1992": {
+   "t": "The Children of Men",
+   "y": 1992,
+   "by": "P.D. James",
+   "g": "Dystopian / Thriller",
+   "sum": "Quarter of a century after the entire human race has become infertile under an authoritarian English regime, an Oxford historian joins a small group sheltering a miracle.",
+   "img": "b3218320",
+   "ids": {},
+   "s": {
+    "amz": [4.1, 3876, "2026-11-24"],
+    "aud": [3.8, 573, "2026-11-24"]
+   }
+  },
+  "a-clockwork-orange-1962": {
+   "t": "A Clockwork Orange",
+   "y": 1962,
+   "by": "Anthony Burgess",
+   "g": "Classic Dystopian",
+   "sum": "In a bleak near-future Britain ruled by youth gangs and state bureaucrats, fifteen-year-old Alex is subjected to an experimental conditioning therapy meant to erase free choice.",
+   "img": "b14430663",
+   "ids": {},
+   "s": {
+    "amz": [4.4, 11249, "2026-11-24"],
+    "aud": [4.4, 3830, "2026-11-24"]
+   }
+  },
+  "we-1924": {
+   "t": "We",
+   "y": 1924,
+   "by": "Yevgeny Zamyatin",
+   "g": "Classic Dystopian",
+   "sum": "In a glass-walled totalitarian state where citizens are known by numbers and every hour is rationed, a chief rocket engineer begins keeping a secret diary.",
+   "img": "b5484189",
+   "ids": {},
+   "s": {
+    "amz": [4.1, 5244, "2026-11-24"],
+    "aud": [4, 1219, "2026-11-24"]
+   }
+  },
+  "the-man-in-the-high-castle-1962": {
+   "t": "The Man in the High Castle",
+   "y": 1962,
+   "by": "Philip K. Dick",
+   "g": "Classic Dystopian",
+   "sum": "Fifteen years after the Axis powers won World War II and partitioned the United States, ordinary residents in the occupied West trade a banned novel imagining Allied victory.",
+   "img": "b420452",
+   "aw": ["Hugo Award 1963"],
+   "ids": {},
+   "s": {
+    "amz": [3.7, 22848, "2026-11-24"],
+    "aud": [3.7, 130, "2026-11-24"]
+   }
+  },
+  "do-androids-dream-of-electric-sheep-1968": {
+   "t": "Do Androids Dream of Electric Sheep?",
+   "y": 1968,
+   "by": "Philip K. Dick",
+   "g": "Classic Dystopian / Sci-Fi",
+   "sum": "On a radioactive Earth where real animals are prized status symbols, bounty hunter Rick Deckard tracks six escaped androids across San Francisco.",
+   "img": "b207515",
+   "ids": {},
+   "s": {
+    "amz": [4.4, 25903, "2026-11-24"],
+    "aud": [4.3, 11193, "2026-11-24"]
+   }
+  },
+  "a-canticle-for-leibowitz-1959": {
+   "t": "A Canticle for Leibowitz",
+   "y": 1959,
+   "by": "Walter M. Miller Jr.",
+   "g": "Classic Post-Apocalyptic",
+   "sum": "Across centuries following a nuclear holocaust, monks in a Utah desert abbey preserve scraps of pre-war science as civilization rises and risks repeating its fall.",
+   "img": "b10221348",
+   "aw": ["Hugo Award 1961"],
+   "ids": {},
+   "s": {
+    "amz": [4.4, 5448, "2026-11-24"],
+    "aud": [4.1, 6030, "2026-11-24"]
+   }
+  },
+  "i-am-legend-1954": {
+   "t": "I Am Legend",
+   "y": 1954,
+   "by": "Richard Matheson",
+   "g": "Classic Post-Apocalyptic / Horror",
+   "sum": "Believing himself the sole human survivor of a pandemic that turned everyone else into nocturnal vampires, Robert Neville fortifies his suburban house and studies the plague.",
+   "img": "b911109",
+   "ids": {},
+   "s": {
+    "amz": [4.3, 19616, "2026-11-24"],
+    "aud": [4.2, 15557, "2026-11-24"]
+   }
+  },
+  "the-day-of-the-triffids-1951": {
+   "t": "The Day of the Triffids",
+   "y": 1951,
+   "by": "John Wyndham",
+   "g": "Classic Post-Apocalyptic",
+   "sum": "Waking in a London hospital after a meteor shower blinds most of the population, Bill Masen contends with venomous walking plants that begin hunting survivors.",
+   "img": "b535027",
+   "ids": {},
+   "s": {
+    "amz": [4.4, 6965, "2026-11-24"],
+    "aud": [4.5, 361, "2026-11-24"]
+   }
+  },
+  "earth-abides-1949": {
+   "t": "Earth Abides",
+   "y": 1949,
+   "by": "George R. Stewart",
+   "g": "Classic Post-Apocalyptic",
+   "sum": "Returning from the California mountains to find a fast-moving plague has emptied the cities, ecologist Isherwood Williams watches nature reclaim an unpeopled world.",
+   "img": "b8310472",
+   "ids": {},
+   "s": {
+    "amz": [4.3, 6253, "2026-11-24"],
+    "aud": [4.4, 604, "2026-11-24"]
+   }
+  },
+  "alas-babylon-1959": {
+   "t": "Alas, Babylon",
+   "y": 1959,
+   "by": "Pat Frank",
+   "g": "Classic Post-Apocalyptic",
+   "sum": "Warned hours before a nuclear exchange devastates the United States, Randy Bragg pulls his neighbors together in a small central Florida town to survive without power or law.",
+   "img": "b2540438",
+   "ids": {},
+   "s": {
+    "amz": [4.6, 6893, "2026-11-24"],
+    "aud": [4.5, 13766, "2026-11-24"]
    }
   }
  },
@@ -7998,7 +8661,7 @@
   "red-rising": {
    "t": "Red Rising",
    "by": "Pierce Brown",
-   "g": "Science Fiction",
+   "g": "Dystopian / Science Fiction",
    "sum": "To avenge his wife and free his enslaved caste on a terraformed Mars, a lowborn miner undergoes genetic transformation to infiltrate the ruling Golds' lethal war academy.",
    "members": [
     {
@@ -8762,11 +9425,227 @@
      "no": "#9"
     }
    ]
+  },
+  "the-handmaids-tale": {
+   "t": "The Handmaid's Tale",
+   "by": "Margaret Atwood",
+   "g": "Dystopian / Science Fiction",
+   "sum": "In the theocratic Republic of Gilead, Offred survives as a Handmaid under constant surveillance, and decades later three women share testimonies from inside the regime.",
+   "members": [
+    {
+     "w": "the-handmaid-s-tale-1985",
+     "no": "#1"
+    },
+    {
+     "w": "the-testaments-2019",
+     "no": "#2"
+    }
+   ]
+  },
+  "silo": {
+   "t": "Silo",
+   "by": "Hugh Howey",
+   "g": "Dystopian / Science Fiction",
+   "sum": "Thousands of survivors live inside a giant underground silo governed by strict rules and a deadly outside world, until one mechanic discovers what lies behind the screens.",
+   "members": [
+    {
+     "w": "wool-2012",
+     "no": "#1"
+    },
+    {
+     "w": "shift-2013",
+     "no": "#2"
+    },
+    {
+     "w": "dust-2013",
+     "no": "#3"
+    }
+   ]
+  },
+  "earthseed": {
+   "t": "Earthseed",
+   "by": "Octavia E. Butler",
+   "g": "Dystopian / Science Fiction",
+   "sum": "As climate collapse and poverty tear apart twenty-first-century America, Lauren Olamina leads survivors northward to build communities rooted in her new belief system.",
+   "members": [
+    {
+     "w": "parable-of-the-sower-1993",
+     "no": "#1"
+    },
+    {
+     "w": "parable-of-the-talents-1998",
+     "no": "#2"
+    }
+   ]
+  },
+  "the-maze-runner": {
+   "t": "The Maze Runner",
+   "by": "James Dashner",
+   "g": "Young Adult / Dystopian",
+   "sum": "Waking with erased memories inside a walled glade surrounded by a shifting mechanical labyrinth, teenagers fight to escape and uncover who engineered the trials.",
+   "members": [
+    {
+     "w": "the-maze-runner-2009",
+     "no": "#1"
+    },
+    {
+     "w": "the-scorch-trials-2010",
+     "no": "#2"
+    },
+    {
+     "w": "the-death-cure-2011",
+     "no": "#3"
+    }
+   ]
+  },
+  "divergent": {
+   "t": "Divergent",
+   "by": "Veronica Roth",
+   "g": "Young Adult / Dystopian",
+   "sum": "In a post-collapse Chicago divided into five virtue-based factions, Beatrice Prior learns she belongs to none of them and threatens a tightly controlled social order.",
+   "members": [
+    {
+     "w": "divergent-2011",
+     "no": "#1"
+    },
+    {
+     "w": "insurgent-2012",
+     "no": "#2"
+    },
+    {
+     "w": "allegiant-2013",
+     "no": "#3"
+    }
+   ]
+  },
+  "the-passage": {
+   "t": "The Passage",
+   "by": "Justin Cronin",
+   "g": "Post-Apocalyptic / Dystopian",
+   "sum": "After a government experiment unleashes a viral plague of nocturnal predators, a young girl holds the key to humanity’s survival across a century of wasteland.",
+   "members": [
+    {
+     "w": "the-passage-2010",
+     "no": "#1"
+    },
+    {
+     "w": "the-twelve-2012",
+     "no": "#2"
+    },
+    {
+     "w": "the-city-of-mirrors-2016",
+     "no": "#3"
+    }
+   ]
+  },
+  "unwind": {
+   "t": "Unwind Dystology",
+   "by": "Neal Shusterman",
+   "g": "Young Adult / Dystopian",
+   "sum": "In a future America where unwanted teenagers can be retroactively disassembled for organ transplants, three fugitives flee across the country to stay whole.",
+   "members": [
+    {
+     "w": "unwind-2007",
+     "no": "#1"
+    },
+    {
+     "w": "unwholly-2012",
+     "no": "#2"
+    },
+    {
+     "w": "unsouled-2013",
+     "no": "#3"
+    },
+    {
+     "w": "undivided-2014",
+     "no": "#4"
+    }
+   ]
+  },
+  "legend": {
+   "t": "Legend",
+   "by": "Marie Lu",
+   "g": "Young Adult / Dystopian",
+   "sum": "On opposite sides of a militarized western American republic, a prodigy soldier and the country’s most wanted teenage fugitive uncover the regime’s darkest secret.",
+   "members": [
+    {
+     "w": "legend-2011",
+     "no": "#1"
+    },
+    {
+     "w": "prodigy-2013",
+     "no": "#2"
+    },
+    {
+     "w": "champion-2013",
+     "no": "#3"
+    }
+   ]
+  },
+  "maddaddam": {
+   "t": "MaddAddam",
+   "by": "Margaret Atwood",
+   "g": "Dystopian / Science Fiction",
+   "sum": "Before and after a genetically engineered plague wipes out civilization, a lonely caretaker and a radical eco-religious sect navigate the wreckage of a corporate bio-state.",
+   "members": [
+    {
+     "w": "oryx-and-crake-2003",
+     "no": "#1"
+    },
+    {
+     "w": "the-year-of-the-flood-2009",
+     "no": "#2"
+    },
+    {
+     "w": "maddaddam-2013",
+     "no": "#3"
+    }
+   ]
+  },
+  "chaos-walking": {
+   "t": "Chaos Walking",
+   "by": "Patrick Ness",
+   "g": "Young Adult / Dystopian",
+   "sum": "On a colonized planet where every man’s thoughts are broadcast aloud in a constant stream of Noise, a boy discovers a quiet pocket that unravels a planetary war.",
+   "members": [
+    {
+     "w": "the-knife-of-never-letting-go-2008",
+     "no": "#1"
+    },
+    {
+     "w": "the-ask-and-the-answer-2009",
+     "no": "#2"
+    },
+    {
+     "w": "monsters-of-men-2010",
+     "no": "#3"
+    }
+   ]
+  },
+  "the-broken-earth": {
+   "t": "The Broken Earth",
+   "by": "N.K. Jemisin",
+   "g": "Dystopian / Fantasy",
+   "sum": "On a supercontinent racked by apocalyptic tectonic Seasons, an outcast mother with the power to quell earthquakes searches for her missing daughter.",
+   "members": [
+    {
+     "w": "the-fifth-season-2015",
+     "no": "#1"
+    },
+    {
+     "w": "the-obelisk-gate-2016",
+     "no": "#2"
+    },
+    {
+     "w": "the-stone-sky-2017",
+     "no": "#3"
+    }
+   ]
   }
  },
  "lists": {
-  "M": ["dungeon-crawler-carl", "harry-potter", "throne-of-glass", "the-empyrean", "the-hunger-games", "project-hail-mary-2021", "can-t-hurt-me-2018", "becoming-2018", "atomic-habits-2018", "born-a-crime-2016", "greenlights-2020", "the-martian-2011", "where-the-crawdads-sing-2018", "the-midnight-library-2020", "i-m-glad-my-mom-died-2022", "the-nightingale-2015", "house-of-earth-and-blood-2020", "theo-of-golden-2025", "the-correspondent-2025", "the-seven-husbands-of-evelyn-hugo-2017", "lessons-in-chemistry-2022", "a-court-of-thorns-and-roses-2015", "verity-2019", "the-invisible-life-of-addie-larue-2020", "all-the-light-we-cannot-see-2014", "the-let-them-theory-2024", "the-four-winds-2021", "the-love-hypothesis-2021", "malibu-rising-2021", "the-great-alone-2018", "the-women-2024", "remarkably-bright-creatures-2022", "daisy-jones-and-the-six-2019", "the-7-habits-of-highly-effective-people-1989", "educated-2018", "the-song-of-achilles-2011", "circe-2018", "the-book-thief-2005", "the-help-2009", "the-dutch-house-2019", "cloud-cuckoo-land-2021", "the-vanishing-half-2020", "anxious-people-2020", "the-lincoln-highway-2021", "tomorrow-and-tomorrow-and-tomorrow-2022", "demon-copperhead-2022", "carrie-soto-is-back-2022", "the-rose-code-2021", "the-alice-network-2017", "the-tattooist-of-auschwitz-2018", "a-promised-land-2020", "caste-2020", "sapiens-2011", "the-psychology-of-money-2020", "the-power-of-habit-2012", "shoe-dog-2016", "bad-blood-2018", "empire-of-pain-2021", "the-wager-2023", "killers-of-the-flower-moon-2017", "the-boys-in-the-boat-2013", "unbroken-2010", "the-immortal-life-of-henrietta-lacks-2010", "the-glass-castle-2005", "when-breath-becomes-air-2016", "outlive-2023", "why-we-sleep-2017", "the-subtle-art-of-not-giving-a-f-ck-2016", "gone-girl-2012", "the-girl-on-the-train-2015", "big-little-lies-2014", "the-silent-patient-2019", "the-maid-2022", "the-housemaid-2022", "none-of-this-is-true-2023", "the-guest-list-2020", "the-paris-apartment-2022", "the-thursday-murder-club-2020", "magpie-murders-2016", "the-lincoln-lawyer-2005", "atmosphere-2025", "the-calamity-club-2026", "mad-mabel-2026", "yesteryear-2026", "hollow-bones-2026", "the-french-illusion-2026", "a-man-called-ove-2012", "the-kite-runner-2003", "a-thousand-splendid-suns-2007", "pachinko-2017", "the-covenant-of-water-2023", "lonesome-dove-1985", "hamnet-2020", "the-road-2006", "life-of-pi-2001", "just-mercy-2014", "the-body-keeps-the-score-2014", "thinking-fast-and-slow-2011", "into-thin-air-1997", "the-pillars-of-the-earth-1989", "threshing-day-2026", "the-warmth-of-other-suns-2010", "the-new-jim-crow-2010", "say-nothing-2018", "evicted-2016", "team-of-rivals-2005", "never-split-the-difference-2016", "never-finished-2022", "daring-greatly-2012", "the-four-agreements-1997", "extreme-ownership-2015", "the-gifts-of-imperfection-2010", "the-stand-1978", "11-22-63-2011", "being-mortal-2014", "braiding-sweetgrass-2013", "adult-children-of-emotionally-immature-parents-2015", "cosmos-1980", "the-anxious-generation-2024", "how-not-to-die-2015", "an-immense-world-2022", "the-emperor-of-all-maladies-2010", "reminders-of-him-2022", "play-along-2024", "the-right-move-2023", "just-for-the-summer-2024", "yours-truly-2023", "part-of-your-world-2022", "the-notebook-1996", "love-and-other-words-2018", "the-stormlight-archive", "mistborn", "the-kingkiller-chronicle", "a-song-of-ice-and-fire", "six-of-crows", "percy-jackson-and-the-olympians", "hierarchy", "red-rising", "the-expanse", "the-murderbot-diaries", "arc-of-a-scythe", "bobiverse", "remembrance-of-earths-past", "boys-of-tommen-johnny-and-shannon", "it-ends-with-us", "me-before-you", "he-who-fights-with-monsters", "warformed-stormweaver", "the-primal-hunter", "defiance-of-the-fall", "all-the-skills", "completionist-chronicles", "awaken-online", "the-wandering-inn", "the-ripple-system", "system-universe", "james-2024", "the-god-of-the-woods-2024", "all-the-colors-of-the-dark-2024", "martyr-2024", "intermezzo-2024", "careless-people-2025", "my-friends-2025", "great-big-beautiful-life-2025", "katabasis-2025", "everything-is-tuberculosis-2025", "the-goldfinch-2013", "the-ocean-at-the-end-of-the-lane-2013", "and-the-mountains-echoed-2013", "wolf-hall-2009", "cutting-for-stone-2009", "the-sweetness-at-the-bottom-of-the-pie-2009", "the-guernsey-literary-and-potato-peel-pie-society-2008", "the-art-of-racing-in-the-rain-2008", "outliers-2008", "the-brief-wondrous-life-of-oscar-wao-2007", "water-for-elephants-2006", "world-war-z-2006", "the-looming-tower-2006", "cloud-atlas-2004", "jonathan-strange-and-mr-norrell-2004", "gilead-2004", "the-plot-against-america-2004", "my-sister-s-keeper-2004", "the-devil-in-the-white-city-2003", "the-time-traveler-s-wife-2003", "the-curious-incident-of-the-dog-in-the-night-time-2003", "moneyball-2003", "middlesex-2002", "coraline-2002", "the-lovely-bones-2002", "everything-is-illuminated-2002", "the-corrections-2001", "american-gods-2001", "atonement-2001", "the-shadow-of-the-wind-2001", "the-secret-life-of-bees-2001", "seabiscuit-2001", "the-amazing-adventures-of-kavalier-and-clay-2000", "kitchen-confidential-2000", "the-tipping-point-2000", "white-teeth-2000", "the-perks-of-being-a-wallflower-1999", "interpreter-of-maladies-1999", "holes-1998", "the-poisonwood-bible-1998", "angela-s-ashes-1996", "into-the-wild-1996", "blindness-1995", "a-fine-balance-1995", "the-diamond-age-1995", "midnight-in-the-garden-of-good-and-evil-1994", "the-hot-zone-1994", "snow-falling-on-cedars-1994", "the-giver-1993", "the-shipping-news-1993", "a-lesson-before-dying-1993", "the-secret-history-1992", "snow-crash-1992", "the-english-patient-1992", "wild-swans-1991", "sophie-s-world-1991", "jurassic-park-1990", "the-things-they-carried-1990", "good-omens-1990", "the-remains-of-the-day-1989", "the-joy-luck-club-1989", "the-alchemist-1988", "a-brief-history-of-time-1988", "matilda-1988", "beloved-1987", "norwegian-wood-1987", "misery-1987", "it-1986", "hatchet-1986", "howl-s-moving-castle-1986", "the-handmaid-s-tale-1985", "blood-meridian-1985", "neuromancer-1984", "the-unbearable-lightness-of-being-1984", "pet-sematary-1983", "the-mists-of-avalon-1983", "the-color-purple-1982", "the-house-of-the-spirits-1982", "midnight-s-children-1981", "red-dragon-1981", "the-name-of-the-rose-1980", "a-confederacy-of-dunces-1980", "kindred-1979", "the-world-according-to-garp-1978", "the-shining-1977", "song-of-solomon-1977", "the-silmarillion-1977", "the-selfish-gene-1976", "roots-1976", "shogun-1975", "salem-s-lot-1975", "carrie-1974", "gravity-s-rainbow-1973", "watership-down-1972", "invisible-cities-1972", "fear-and-loathing-in-las-vegas-1971", "the-lathe-of-heaven-1971", "the-bluest-eye-1970", "deliverance-1970", "sophie-s-choice-1979", "tinker-tailor-soldier-spy-1974", "breakfast-of-champions-1973", "the-48-laws-of-power-1998", "the-power-of-now-1997", "alexander-hamilton-2004", "ready-player-one-2011", "the-daily-stoic-2016", "friends-lovers-and-the-big-terrible-thing-2022", "1929-2025", "strangers-2026", "nobody-s-girl-2025"],
-  "C": ["the-lord-of-the-rings", "how-to-win-friends-and-influence-people-1936", "man-s-search-for-meaning-1946", "endurance-1959", "night-1956", "think-and-grow-rich-1937", "dune-1965", "the-hobbit-1937", "dracula-2026", "pride-and-prejudice-1813", "jane-eyre-1847", "wuthering-heights-1847", "frankenstein-1818", "moby-dick-1851", "great-expectations-1861", "les-miserables-1862", "the-count-of-monte-cristo-1844", "little-women-1868", "crime-and-punishment-1866", "anna-karenina-1877", "the-picture-of-dorian-gray-1890", "the-great-gatsby-1925", "to-kill-a-mockingbird-1960", "1984-1949", "animal-farm-1945", "brave-new-world-1932", "of-mice-and-men-1937", "east-of-eden-1952", "fahrenheit-451-1953", "the-catcher-in-the-rye-1951", "lord-of-the-flies-1954", "catch-22-1961", "slaughterhouse-five-1969", "one-hundred-years-of-solitude-1967", "rebecca-1938", "the-diary-of-a-young-girl-1947", "meditations-180", "in-cold-blood-1966", "silent-spring-1962"],
+  "M": ["dungeon-crawler-carl", "harry-potter", "throne-of-glass", "the-empyrean", "the-hunger-games", "project-hail-mary-2021", "can-t-hurt-me-2018", "becoming-2018", "atomic-habits-2018", "born-a-crime-2016", "greenlights-2020", "the-martian-2011", "where-the-crawdads-sing-2018", "the-midnight-library-2020", "i-m-glad-my-mom-died-2022", "the-nightingale-2015", "house-of-earth-and-blood-2020", "theo-of-golden-2025", "the-correspondent-2025", "the-seven-husbands-of-evelyn-hugo-2017", "lessons-in-chemistry-2022", "a-court-of-thorns-and-roses-2015", "verity-2019", "the-invisible-life-of-addie-larue-2020", "all-the-light-we-cannot-see-2014", "the-let-them-theory-2024", "the-four-winds-2021", "the-love-hypothesis-2021", "malibu-rising-2021", "the-great-alone-2018", "the-women-2024", "remarkably-bright-creatures-2022", "daisy-jones-and-the-six-2019", "the-7-habits-of-highly-effective-people-1989", "educated-2018", "the-song-of-achilles-2011", "circe-2018", "the-book-thief-2005", "the-help-2009", "the-dutch-house-2019", "cloud-cuckoo-land-2021", "the-vanishing-half-2020", "anxious-people-2020", "the-lincoln-highway-2021", "tomorrow-and-tomorrow-and-tomorrow-2022", "demon-copperhead-2022", "carrie-soto-is-back-2022", "the-rose-code-2021", "the-alice-network-2017", "the-tattooist-of-auschwitz-2018", "a-promised-land-2020", "caste-2020", "sapiens-2011", "the-psychology-of-money-2020", "the-power-of-habit-2012", "shoe-dog-2016", "bad-blood-2018", "empire-of-pain-2021", "the-wager-2023", "killers-of-the-flower-moon-2017", "the-boys-in-the-boat-2013", "unbroken-2010", "the-immortal-life-of-henrietta-lacks-2010", "the-glass-castle-2005", "when-breath-becomes-air-2016", "outlive-2023", "why-we-sleep-2017", "the-subtle-art-of-not-giving-a-f-ck-2016", "gone-girl-2012", "the-girl-on-the-train-2015", "big-little-lies-2014", "the-silent-patient-2019", "the-maid-2022", "the-housemaid-2022", "none-of-this-is-true-2023", "the-guest-list-2020", "the-paris-apartment-2022", "the-thursday-murder-club-2020", "magpie-murders-2016", "the-lincoln-lawyer-2005", "atmosphere-2025", "the-calamity-club-2026", "mad-mabel-2026", "yesteryear-2026", "hollow-bones-2026", "the-french-illusion-2026", "a-man-called-ove-2012", "the-kite-runner-2003", "a-thousand-splendid-suns-2007", "pachinko-2017", "the-covenant-of-water-2023", "lonesome-dove-1985", "hamnet-2020", "the-road-2006", "life-of-pi-2001", "just-mercy-2014", "the-body-keeps-the-score-2014", "thinking-fast-and-slow-2011", "into-thin-air-1997", "the-pillars-of-the-earth-1989", "threshing-day-2026", "the-warmth-of-other-suns-2010", "the-new-jim-crow-2010", "say-nothing-2018", "evicted-2016", "team-of-rivals-2005", "never-split-the-difference-2016", "never-finished-2022", "daring-greatly-2012", "the-four-agreements-1997", "extreme-ownership-2015", "the-gifts-of-imperfection-2010", "the-stand-1978", "11-22-63-2011", "being-mortal-2014", "braiding-sweetgrass-2013", "adult-children-of-emotionally-immature-parents-2015", "cosmos-1980", "the-anxious-generation-2024", "how-not-to-die-2015", "an-immense-world-2022", "the-emperor-of-all-maladies-2010", "reminders-of-him-2022", "play-along-2024", "the-right-move-2023", "just-for-the-summer-2024", "yours-truly-2023", "part-of-your-world-2022", "the-notebook-1996", "love-and-other-words-2018", "the-stormlight-archive", "mistborn", "the-kingkiller-chronicle", "a-song-of-ice-and-fire", "six-of-crows", "percy-jackson-and-the-olympians", "hierarchy", "red-rising", "the-expanse", "the-murderbot-diaries", "arc-of-a-scythe", "bobiverse", "remembrance-of-earths-past", "boys-of-tommen-johnny-and-shannon", "it-ends-with-us", "me-before-you", "he-who-fights-with-monsters", "warformed-stormweaver", "the-primal-hunter", "defiance-of-the-fall", "all-the-skills", "completionist-chronicles", "awaken-online", "the-wandering-inn", "the-ripple-system", "system-universe", "james-2024", "the-god-of-the-woods-2024", "all-the-colors-of-the-dark-2024", "martyr-2024", "intermezzo-2024", "careless-people-2025", "my-friends-2025", "great-big-beautiful-life-2025", "katabasis-2025", "everything-is-tuberculosis-2025", "the-goldfinch-2013", "the-ocean-at-the-end-of-the-lane-2013", "and-the-mountains-echoed-2013", "wolf-hall-2009", "cutting-for-stone-2009", "the-sweetness-at-the-bottom-of-the-pie-2009", "the-guernsey-literary-and-potato-peel-pie-society-2008", "the-art-of-racing-in-the-rain-2008", "outliers-2008", "the-brief-wondrous-life-of-oscar-wao-2007", "water-for-elephants-2006", "world-war-z-2006", "the-looming-tower-2006", "cloud-atlas-2004", "jonathan-strange-and-mr-norrell-2004", "gilead-2004", "the-plot-against-america-2004", "my-sister-s-keeper-2004", "the-devil-in-the-white-city-2003", "the-time-traveler-s-wife-2003", "the-curious-incident-of-the-dog-in-the-night-time-2003", "moneyball-2003", "middlesex-2002", "coraline-2002", "the-lovely-bones-2002", "everything-is-illuminated-2002", "the-corrections-2001", "american-gods-2001", "atonement-2001", "the-shadow-of-the-wind-2001", "the-secret-life-of-bees-2001", "seabiscuit-2001", "the-amazing-adventures-of-kavalier-and-clay-2000", "kitchen-confidential-2000", "the-tipping-point-2000", "white-teeth-2000", "the-perks-of-being-a-wallflower-1999", "interpreter-of-maladies-1999", "holes-1998", "the-poisonwood-bible-1998", "angela-s-ashes-1996", "into-the-wild-1996", "blindness-1995", "a-fine-balance-1995", "the-diamond-age-1995", "midnight-in-the-garden-of-good-and-evil-1994", "the-hot-zone-1994", "snow-falling-on-cedars-1994", "the-giver-1993", "the-shipping-news-1993", "a-lesson-before-dying-1993", "the-secret-history-1992", "snow-crash-1992", "the-english-patient-1992", "wild-swans-1991", "sophie-s-world-1991", "jurassic-park-1990", "the-things-they-carried-1990", "good-omens-1990", "the-remains-of-the-day-1989", "the-joy-luck-club-1989", "the-alchemist-1988", "a-brief-history-of-time-1988", "matilda-1988", "beloved-1987", "norwegian-wood-1987", "misery-1987", "it-1986", "hatchet-1986", "howl-s-moving-castle-1986", "blood-meridian-1985", "neuromancer-1984", "the-unbearable-lightness-of-being-1984", "pet-sematary-1983", "the-mists-of-avalon-1983", "the-color-purple-1982", "the-house-of-the-spirits-1982", "midnight-s-children-1981", "red-dragon-1981", "the-name-of-the-rose-1980", "a-confederacy-of-dunces-1980", "kindred-1979", "the-world-according-to-garp-1978", "the-shining-1977", "song-of-solomon-1977", "the-silmarillion-1977", "the-selfish-gene-1976", "roots-1976", "shogun-1975", "salem-s-lot-1975", "carrie-1974", "gravity-s-rainbow-1973", "watership-down-1972", "invisible-cities-1972", "fear-and-loathing-in-las-vegas-1971", "the-lathe-of-heaven-1971", "the-bluest-eye-1970", "deliverance-1970", "sophie-s-choice-1979", "tinker-tailor-soldier-spy-1974", "breakfast-of-champions-1973", "the-48-laws-of-power-1998", "the-power-of-now-1997", "alexander-hamilton-2004", "ready-player-one-2011", "the-daily-stoic-2016", "friends-lovers-and-the-big-terrible-thing-2022", "1929-2025", "strangers-2026", "nobody-s-girl-2025", "the-handmaids-tale", "silo", "earthseed", "the-maze-runner", "divergent", "the-passage", "unwind", "legend", "maddaddam", "chaos-walking", "the-broken-earth", "station-eleven-2014", "never-let-me-go-2005", "swan-song-1987", "battle-royale-1999", "the-dog-stars-2012", "the-long-walk-1979", "the-running-man-1982", "the-girl-with-all-the-gifts-2014", "i-who-have-never-known-men-1995", "one-second-after-2009", "klara-and-the-sun-2021", "the-memory-police-1994", "tender-is-the-flesh-2017", "chain-gang-all-stars-2023", "the-children-of-men-1992"],
+  "C": ["the-lord-of-the-rings", "how-to-win-friends-and-influence-people-1936", "man-s-search-for-meaning-1946", "endurance-1959", "night-1956", "think-and-grow-rich-1937", "dune-1965", "the-hobbit-1937", "dracula-2026", "pride-and-prejudice-1813", "jane-eyre-1847", "wuthering-heights-1847", "frankenstein-1818", "moby-dick-1851", "great-expectations-1861", "les-miserables-1862", "the-count-of-monte-cristo-1844", "little-women-1868", "crime-and-punishment-1866", "anna-karenina-1877", "the-picture-of-dorian-gray-1890", "the-great-gatsby-1925", "to-kill-a-mockingbird-1960", "1984-1949", "animal-farm-1945", "brave-new-world-1932", "of-mice-and-men-1937", "east-of-eden-1952", "fahrenheit-451-1953", "the-catcher-in-the-rye-1951", "lord-of-the-flies-1954", "catch-22-1961", "slaughterhouse-five-1969", "one-hundred-years-of-solitude-1967", "rebecca-1938", "the-diary-of-a-young-girl-1947", "meditations-180", "in-cold-blood-1966", "silent-spring-1962", "a-clockwork-orange-1962", "we-1924", "the-man-in-the-high-castle-1962", "do-androids-dream-of-electric-sheep-1968", "a-canticle-for-leibowitz-1959", "i-am-legend-1954", "the-day-of-the-triffids-1951", "earth-abides-1949", "alas-babylon-1959"],
   "N": ["the-poison-daughter-2026", "the-lion-and-the-deathless-dark-2026", "whistler-2026", "dolly-all-the-time-2026", "a-trade-of-blood-2026", "tempting-venom-2026", "land-2026", "grim-tidings-2026", "daughters-of-the-sun-and-moon-2026", "the-secrets-we-hide-2026", "moonfall", "the-stonewater-kingdom", "dearly-beloathed", "dungeon-crawler-carl-2", "threshing-day-2026", "in-the-shadow-of-eight-2026", "hollow-bones-2026", "the-washwoman-at-the-rivers-end-2026", "dead-beat-2026", "the-pirate-queen-2026", "into-the-fading-twilight-2026", "sunlight-finds-you-2026", "trust-fall-2026", "under-the-iron-sky-2026", "the-wretched-divine-2026", "bad-words-2026", "the-last-king-of-faerie-2026", "dangerous-impulses-2026", "defy-the-dusk-2026", "victorious-2026"]
  }
 }
