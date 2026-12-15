@@ -7,7 +7,26 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 
-const CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
+function findChrome() {
+  const candidates = [
+    process.env.CHROME_BIN,
+    '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
+    '/Applications/Chromium.app/Contents/MacOS/Chromium'
+  ].filter(Boolean);
+  for (const p of candidates) {
+    if (fs.existsSync(p)) return p;
+  }
+  for (const bin of ['google-chrome', 'chromium', 'chromium-browser']) {
+    try {
+      const p = execFileSync('which', [bin], { stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim();
+      if (p) return p;
+    } catch {}
+  }
+  console.error('ERROR: Chrome binary not found. Set CHROME_BIN env var to your Chrome/Chromium executable.');
+  process.exit(1);
+}
+
+const CHROME = findChrome();
 const args = process.argv.slice(2);
 const positional = [];
 let outMap = '.cache/cover-map.json';
