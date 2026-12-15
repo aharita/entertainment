@@ -68,4 +68,8 @@ Refresh the ratings for "Ranked" in this repo. Read REFRESH.md, ROADMAP.md and r
 6. Give every new title a cover saved as a small .webp in covers/ (about 112×168, named like the existing ones and set as "img") and a short, original, spoiler-free summary. Delete covers that node tools/check.mjs reports as unused.
 
 7. Before committing, run node tools/check.mjs (it must say OK) and node tools/diff.mjs, check the page on desktop and phone, and tell me which ratings changed the most and which titles entered or left the lists. If the #1 title of any Modern list changed, update tools/og.html and run tools/render-images.sh.
+
+8. Once verified, commit only the intended changed/added files and push to `origin main` so GitHub Pages publishes live.
 ```
+
+For Books-specific updates (including the full 35+ award/nomination source catalog, Goodreads WAF priming notes, and automated cover fetching), see the workspace skill at [`.agents/skills/refresh-books/SKILL.md`](.agents/skills/refresh-books/SKILL.md).

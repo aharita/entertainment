@@ -9,7 +9,7 @@ const CFG={
          {k:'amz',l:'Amazon',c:4.5,m:20000,w:.3,f:v=>v.toFixed(1),to5:v=>v,url:q=>'https://www.amazon.com/s?k='+q+'&i=stripbooks'},
          {k:'aud',l:'Audible',c:4.6,m:10000,w:.3,f:v=>v.toFixed(1),to5:v=>v,url:q=>'https://www.audible.com/search?keywords='+q}],
     caveat:'Audible scores belong to one recording and can differ by narrator; Harry Potter uses the Jim Dale recordings and Dracula the Audible Original. Goodreads and Amazon cover the book itself; for classics with many editions, the most-rated listing is used.',
-    awards:'Major prizes (Pulitzer, Booker, Women’s Prize, Hugo, Nebula and a few others) and the reader-voted Goodreads Choice Awards. Awards are shown for context and don’t change the score.',
+    awards:'Major prizes (Pulitzer, Booker, National Book Award, Women’s Prize, Hugo, Nebula, Locus, Edgar, Bram Stoker, Baillie Gifford, Audie and more) and reader or bookseller awards (Goodreads Choice, Barnes & Noble, Waterstones). Awards are shown for context and don’t change the score.',
     foot:'Ratings read from Goodreads, Amazon.com and Audible.com on {date}. Covers from Open Library and may show a different edition.'},
   movies:{base:4.1,noun:'films',creator:'Director',cut:1980,curText:'Current: last 6 months',cutText:'Classics: released before 1980',
     sub:'Films, ranked by audiences',

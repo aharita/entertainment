@@ -1,15 +1,16 @@
 {
  "current": {
-  "from": "2026-05-11",
-  "to": "2026-11-11",
-  "about": "Books published 11 May – 11 November 2026, or a series with a new book in that time"
+  "from": "2026-06-14",
+  "to": "2026-12-14",
+  "about": "Books published 14 June – 14 December 2026, or a series with a new book in that time"
  },
  "works": {
   "dungeon-crawler-carl-2021": {
    "t": "Dungeon Crawler Carl",
    "y": 2021,
    "img": "b15143022",
-   "cw": 52,
+   "aw": ["Arthur C. Clarke Award 2026 (nominee)"],
+   "cw": 55,
    "ids": {
     "gr": "211721806"
    },
@@ -23,7 +24,7 @@
    "t": "Carl's Doomsday Scenario",
    "y": 2021,
    "img": "b11702962",
-   "cw": 42,
+   "cw": 45,
    "ids": {
     "gr": "212393364"
    },
@@ -37,7 +38,7 @@
    "t": "The Dungeon Anarchist's Cookbook",
    "y": 2021,
    "img": "b15258910",
-   "cw": 37,
+   "cw": 40,
    "ids": {
     "gr": "211721809"
    },
@@ -51,7 +52,7 @@
    "t": "The Gate of the Feral Gods",
    "y": 2021,
    "img": "b15258911",
-   "cw": 33,
+   "cw": 36,
    "ids": {
     "gr": "220772908"
    },
@@ -65,7 +66,7 @@
    "t": "The Butcher's Masquerade",
    "y": 2022,
    "img": "b15258912",
-   "cw": 34,
+   "cw": 37,
    "ids": {
     "gr": "220772913"
    },
@@ -79,7 +80,7 @@
    "t": "The Eye of the Bedlam Bride",
    "y": 2023,
    "img": "b15258913",
-   "cw": 36,
+   "cw": 39,
    "ids": {
     "gr": "220772912"
    },
@@ -93,7 +94,7 @@
    "t": "This Inevitable Ruin",
    "y": 2025,
    "img": "b15142977",
-   "cw": 40,
+   "cw": 43,
    "ids": {
     "gr": "232497556"
    },
@@ -107,22 +108,22 @@
    "t": "A Parade of Horribles",
    "y": 2026,
    "img": "b15221497",
-   "aw": ["Goodreads Choice: Science Fiction 2026 (nominee)", "Goodreads Choice: Audiobook 2026 (nominee)"],
-   "cw": 27,
+   "aw": ["Goodreads Choice: Science Fiction 2026", "Goodreads Choice: Audiobook 2026 (nominee)"],
+   "cw": 30,
    "ids": {
     "gr": "228928465"
    },
    "s": {
-    "gr": [4.59, 145625, "2026-11-11"],
-    "amz": [4.8, 42188, "2026-11-11"],
-    "aud": [4.9, 33033, "2026-11-11"]
+    "gr": [4.58, 163661, "2026-12-14"],
+    "amz": [4.8, 46124, "2026-12-14"],
+    "aud": [4.9, 35610, "2026-12-14"]
    }
   },
   "harry-potter-and-the-sorcerer-s-stone-1997": {
    "t": "Harry Potter and the Sorcerer's Stone",
    "y": 1997,
    "img": "b15159585",
-   "cw": 497,
+   "cw": 500,
    "ids": {
     "gr": "3"
    },
@@ -165,7 +166,7 @@
    "y": 2000,
    "img": "b15158355",
    "aw": ["Hugo Award for Best Novel 2001"],
-   "cw": 497,
+   "cw": 500,
    "ids": {
     "gr": "58613424"
    },
@@ -179,7 +180,7 @@
    "t": "Harry Potter and the Order of the Phoenix",
    "y": 2003,
    "img": "b15158666",
-   "cw": 487,
+   "cw": 490,
    "ids": {
     "gr": "58613451"
    },
@@ -330,7 +331,7 @@
    "y": 2023,
    "img": "b14407898",
    "aw": ["Goodreads Choice: Romantasy 2023"],
-   "cw": 158,
+   "cw": 161,
    "ids": {
     "gr": "61431922"
    },
@@ -344,7 +345,7 @@
    "t": "Iron Flame",
    "y": 2023,
    "img": "b14405746",
-   "cw": 142,
+   "cw": 145,
    "ids": {
     "gr": "90202302"
    },
@@ -358,7 +359,7 @@
    "t": "Onyx Storm",
    "y": 2025,
    "img": "b14826089",
-   "aw": ["Goodreads Choice: Romantasy 2025"],
+   "aw": ["Goodreads Choice: Romantasy 2025", "Goodreads Choice: Audiobook 2025"],
    "cw": 60,
    "ids": {
     "gr": "209439446"
@@ -468,7 +469,7 @@
    "g": "Personal Development",
    "sum": "A practical guide to building good habits and breaking bad ones through small, 1% changes that compound over time.",
    "img": "b12539702",
-   "cw": 413,
+   "cw": 416,
    "ids": {
     "gr": "40121378"
    },
@@ -591,6 +592,7 @@
    "sum": "Two very different sisters in Nazi-occupied France resist the occupation in their own ways, one at home and one in the Resistance.",
    "img": "b8314147",
    "aw": ["Goodreads Choice: Historical Fiction 2015"],
+   "cw": 18,
    "ids": {
     "gr": "21853621"
    },
@@ -626,7 +628,7 @@
    "sum": "A mysterious elderly stranger arrives in a Southern town and starts buying the portraits on a café wall to hand them back to their subjects.",
    "img": "b15205233",
    "aw": ["Goodreads Choice: Audiobook 2026 (nominee)"],
-   "cw": 50,
+   "cw": 53,
    "ids": {
     "gr": "242376245"
    },
@@ -643,6 +645,7 @@
    "g": "Fiction",
    "sum": "Told through letters, a retired lawyer writes to friends, family and strangers, and slowly faces the regrets of her life.",
    "img": "b15254278",
+   "aw": ["Women's Prize for Fiction 2026"],
    "cw": 42,
    "ids": {
     "gr": "223001257"
@@ -701,8 +704,8 @@
    },
    "s": {
     "gr": [4.14, 4658873, "2026-10-26"],
-    "amz": [4.6, 350569, "2026-10-03"],
-    "aud": [4.6, 79710, "2026-10-26"]
+    "amz": [4.6, 361372, "2026-12-14"],
+    "aud": [4.6, 80086, "2026-12-14"]
    }
   },
   "verity-2019": {
@@ -764,7 +767,7 @@
    "g": "Personal Development",
    "sum": "Mel Robbins argues that letting other people do what they'll do, and focusing on your own response, frees up your life.",
    "img": "b15164500",
-   "cw": 99,
+   "cw": 102,
    "ids": {
     "gr": "216351768"
    },
@@ -1243,7 +1246,7 @@
    "g": "Personal Finance",
    "sum": "Short stories and lessons on how behaviour, not maths, decides how well people handle money.",
    "img": "b10389354",
-   "cw": 178,
+   "cw": 181,
    "ids": {
     "gr": "41881472"
    },
@@ -1480,7 +1483,7 @@
    "g": "Personal Development",
    "sum": "A blunt self-help book about choosing what's worth caring about and accepting life's limits.",
    "img": "b8231990",
-   "cw": 461,
+   "cw": 463,
    "ids": {
     "gr": "28257707"
    },
@@ -1698,7 +1701,7 @@
    "g": "Historical Fiction",
    "sum": "In the early 1980s, a woman training as a NASA astronaut falls for a fellow trainee as the shuttle program takes off.",
    "img": "b15098710",
-   "aw": ["Goodreads Choice: Historical Fiction 2025"],
+   "aw": ["Goodreads Choice: Historical Fiction 2025", "Audie Award: Fiction 2026", "Libby Book Award: Adult Fiction 2026"],
    "cw": 14,
    "ids": {
     "gr": "220817728"
@@ -1716,8 +1719,8 @@
    "g": "Historical Fiction",
    "sum": "In Depression-era Oxford, Mississippi, a band of women on society's edges team up to fight for what they're owed.",
    "img": "b15236189",
-   "aw": ["Goodreads Choice: Historical Fiction 2026 (nominee)", "Goodreads Choice: Audiobook 2026 (nominee)"],
-   "cw": 28,
+   "aw": ["Goodreads Choice: Historical Fiction 2026", "Goodreads Choice: Audiobook 2026", "Indies Choice: Indie Press Fiction 2026", "Barnes & Noble Book of the Year 2026 (nominee)"],
+   "cw": 31,
    "ids": {
     "gr": "228820257"
    },
@@ -1734,8 +1737,8 @@
    "g": "Mystery / Thriller",
    "sum": "An 81-year-old in suburban Melbourne becomes the talk of the street when a neighbour dies and her own past resurfaces.",
    "img": "b15149022",
-   "aw": ["Goodreads Choice: Mystery & Thriller 2026 (nominee)", "Goodreads Choice: Audiobook 2026 (nominee)"],
-   "cw": 17,
+   "aw": ["Goodreads Choice: Mystery & Thriller 2026", "Goodreads Choice: Audiobook 2026 (nominee)"],
+   "cw": 20,
    "ids": {
     "gr": "231127044"
    },
@@ -1752,7 +1755,7 @@
    "g": "Fiction",
    "sum": "A wealthy 'tradwife' influencer wakes up to find the old-fashioned life she performed online has become terrifyingly real.",
    "img": "b15234864",
-   "aw": ["Goodreads Choice: Fiction 2026 (nominee)", "Goodreads Choice: Debut Novel 2026 (nominee)", "Goodreads Choice: Audiobook 2026 (nominee)"],
+   "aw": ["Goodreads Choice: Fiction 2026", "Goodreads Choice: Debut Novel 2026", "Goodreads Choice: Audiobook 2026 (nominee)", "Indies Choice: Debut Adult 2026", "Barnes & Noble Book of the Year 2026 (nominee)"],
    "cw": 26,
    "ids": {
     "gr": "238226942"
@@ -1776,9 +1779,9 @@
     "gr": "245670591"
    },
    "s": {
-    "gr": [4.41, 67565, "2026-11-11"],
-    "amz": [4.6, 15354, "2026-11-11"],
-    "aud": [4.6, 2403, "2026-11-11"]
+    "gr": [4.38, 114073, "2026-12-14"],
+    "amz": [4.6, 23831, "2026-12-14"],
+    "aud": [4.6, 3779, "2026-12-14"]
    }
   },
   "the-french-illusion-2026": {
@@ -1788,7 +1791,8 @@
    "g": "Legal Thriller",
    "sum": "A newlywed couple are kidnapped on their Paris honeymoon, and the hunt for them reveals they aren't the first victims.",
    "img": "fx1",
-   "cw": 3,
+   "aw": ["Goodreads Choice: Mystery & Thriller 2026 (nominee)"],
+   "cw": 7,
    "ids": {
     "gr": "248286863"
    },
@@ -1971,7 +1975,7 @@
    "g": "Science / Health",
    "sum": "A psychiatrist explains how trauma reshapes the brain and body, and the treatments that help people recover.",
    "img": "nb10",
-   "cw": 274,
+   "cw": 277,
    "ids": {
     "gr": "18693771"
    },
@@ -2037,15 +2041,15 @@
    "g": "Fantasy Romance",
    "sum": "A companion story set in the world of the Empyrean, Rebecca Yarros's dragon-rider series.",
    "img": "fx2",
-   "aw": ["Goodreads Choice: Romantasy 2026 (nominee)"],
+   "aw": ["Goodreads Choice: Romantasy 2026"],
    "cw": 16,
    "ids": {
     "gr": "251172932"
    },
    "s": {
-    "gr": [4.43, 454234, "2026-11-11"],
-    "amz": [4.6, 64618, "2026-11-11"],
-    "aud": [4.8, 9555, "2026-11-11"]
+    "gr": [4.39, 555292, "2026-12-14"],
+    "amz": [4.6, 73771, "2026-12-14"],
+    "aud": [4.8, 10617, "2026-12-14"]
    }
   },
   "the-ballad-of-songbirds-and-snakes-2020": {
@@ -2066,15 +2070,15 @@
    "t": "Sunrise on the Reaping",
    "y": 2025,
    "img": "b14847912",
-   "aw": ["Goodreads Choice: Young Adult Fantasy 2025"],
-   "cw": 27,
+   "aw": ["Goodreads Choice: Young Adult Fantasy 2025", "Audie Award: Audiobook of the Year 2026"],
+   "cw": 30,
    "ids": {
     "gr": "214331246"
    },
    "s": {
     "gr": [4.49, 1361861, "2026-10-26"],
-    "amz": [4.7, 102926, "2026-10-03"],
-    "aud": [4.8, 37888, "2026-10-26"]
+    "amz": [4.7, 104544, "2026-12-14"],
+    "aud": [4.9, 43775, "2026-12-14"]
    }
   },
   "the-fellowship-of-the-ring-1954": {
@@ -2124,7 +2128,7 @@
    "g": "Personal Development",
    "sum": "Dale Carnegie's 1936 classic on getting along with people, persuading them and winning them over.",
    "img": "b14548395",
-   "cw": 306,
+   "cw": 308,
    "ids": {
     "gr": "4865"
    },
@@ -2242,6 +2246,7 @@
    "g": "Horror",
    "sum": "A young English solicitor travels to Transylvania on business with a mysterious count, and a group of friends must later hunt the vampire who follows him to London, told through letters and diaries.",
    "img": "b12216503",
+   "aw": ["Goodreads Choice: Audiobook 2026 (nominee)"],
    "note": "Audible rating is for the Audible Original adaptation.",
    "audQ": "Bram Stoker's Dracula",
    "ids": {
@@ -2297,8 +2302,8 @@
    },
    "s": {
     "gr": [3.89, 2311637, "2026-10-26"],
-    "amz": [4.1, 37153, "2026-10-03"],
-    "aud": [4.4, 8656, "2026-10-26"]
+    "amz": [4.1, 37574, "2026-12-14"],
+    "aud": [4.4, 8669, "2026-12-14"]
    }
   },
   "frankenstein-1818": {
@@ -2555,8 +2560,8 @@
    },
    "s": {
     "gr": [4.46, 757327, "2026-10-26"],
-    "amz": [4.7, 16618, "2026-10-03"],
-    "aud": [4.8, 21906, "2026-10-26"]
+    "amz": [4.7, 32370, "2026-12-14"],
+    "aud": [4.8, 22992, "2026-12-14"]
    }
   },
   "fahrenheit-451-1953": {
@@ -2682,8 +2687,8 @@
    },
    "s": {
     "gr": [4.21, 4350881, "2026-10-26"],
-    "amz": [4.8, 10903, "2026-10-26"],
-    "aud": [4.8, 7691, "2026-10-03"]
+    "amz": [4.7, 53236, "2026-12-14"],
+    "aud": [4.8, 7727, "2026-12-14"]
    }
   },
   "meditations-180": {
@@ -2745,9 +2750,9 @@
     "gr": "250163569"
    },
    "s": {
-    "gr": [4.36, 171969, "2026-11-11"],
-    "amz": [4.6, 80343, "2026-11-11"],
-    "aud": [4.8, 3739, "2026-11-11"]
+    "gr": [4.35, 197001, "2026-12-14"],
+    "amz": [4.6, 86230, "2026-12-14"],
+    "aud": [4.8, 4682, "2026-12-14"]
    }
   },
   "the-lion-and-the-deathless-dark-2026": {
@@ -2757,13 +2762,14 @@
    "g": "Fantasy Romance",
    "sum": "A new standalone story in the vampire world of the Crowns of Nyaxia.",
    "img": "cb3",
+   "aw": ["Goodreads Choice: Romantasy 2026 (nominee)"],
    "ids": {
     "gr": "239937277"
    },
    "s": {
-    "gr": [4.45, 17866, "2026-11-11"],
-    "aud": [4.7, 215, "2026-11-11"],
-    "amz": [4.6, 7101, "2026-11-11"]
+    "gr": [4.44, 20067, "2026-12-14"],
+    "aud": [4.7, 236, "2026-12-14"],
+    "amz": [4.6, 7749, "2026-12-14"]
    }
   },
   "whistler-2026": {
@@ -2773,15 +2779,15 @@
    "g": "Fiction",
    "sum": "A moving, luminous novel about family and the sweetness that can be found late in life.",
    "img": "cb4",
-   "aw": ["Goodreads Choice: Fiction 2026 (nominee)"],
+   "aw": ["Goodreads Choice: Fiction 2026 (nominee)", "Goodreads Choice: Audiobook 2026 (nominee)"],
    "cw": 19,
    "ids": {
     "gr": "242693052"
    },
    "s": {
-    "gr": [4.29, 273600, "2026-11-11"],
-    "amz": [4.5, 53475, "2026-11-11"],
-    "aud": [4.5, 11590, "2026-11-11"]
+    "gr": [4.27, 322233, "2026-12-14"],
+    "amz": [4.5, 59600, "2026-12-14"],
+    "aud": [4.5, 12992, "2026-12-14"]
    }
   },
   "dolly-all-the-time-2026": {
@@ -2796,9 +2802,9 @@
     "gr": "240687665"
    },
    "s": {
-    "gr": [4.27, 202763, "2026-11-11"],
-    "amz": [4.5, 14548, "2026-11-11"],
-    "aud": [4.7, 5895, "2026-11-11"]
+    "gr": [4.25, 229667, "2026-12-14"],
+    "amz": [4.4, 15786, "2026-12-14"],
+    "aud": [4.7, 6493, "2026-12-14"]
    }
   },
   "a-trade-of-blood-2026": {
@@ -2813,9 +2819,9 @@
     "gr": "102615935"
    },
    "s": {
-    "gr": [4.53, 26493, "2026-11-11"],
-    "amz": [4.7, 5171, "2026-11-11"],
-    "aud": [4.8, 1069, "2026-11-11"]
+    "gr": [4.51, 31743, "2026-12-14"],
+    "amz": [4.7, 5932, "2026-12-14"],
+    "aud": [4.8, 1168, "2026-12-14"]
    }
   },
   "tempting-venom-2026": {
@@ -2829,9 +2835,9 @@
     "gr": "244241746"
    },
    "s": {
-    "gr": [4.32, 33011, "2026-11-11"],
-    "amz": [4.6, 12024, "2026-11-11"],
-    "aud": [4.9, 2281, "2026-11-11"]
+    "gr": [4.32, 35363, "2026-12-14"],
+    "amz": [4.6, 12630, "2026-12-14"],
+    "aud": [4.8, 2460, "2026-12-14"]
    }
   },
   "land-2026": {
@@ -2841,14 +2847,14 @@
    "g": "Historical Fiction",
    "sum": "The author of Hamnet returns with a sweeping historical novel about the land and the people bound to it.",
    "img": "cb9",
-   "aw": ["Goodreads Choice: Historical Fiction 2026 (nominee)"],
+   "aw": ["Goodreads Choice: Historical Fiction 2026 (nominee)", "Barnes & Noble Book of the Year 2026 (nominee)"],
    "ids": {
     "gr": "241126782"
    },
    "s": {
-    "gr": [4.18, 66168, "2026-11-11"],
-    "amz": [4.4, 15520, "2026-11-11"],
-    "aud": [4.6, 1867, "2026-11-11"]
+    "gr": [4.17, 76833, "2026-12-14"],
+    "amz": [4.4, 17177, "2026-12-14"],
+    "aud": [4.6, 2116, "2026-12-14"]
    }
   },
   "grim-tidings-2026": {
@@ -2863,9 +2869,9 @@
     "gr": "243395030"
    },
    "s": {
-    "gr": [4.16, 40599, "2026-11-11"],
-    "amz": [4.4, 3875, "2026-11-11"],
-    "aud": [4.5, 498, "2026-11-11"]
+    "gr": [4.11, 59238, "2026-12-14"],
+    "amz": [4.3, 5524, "2026-12-14"],
+    "aud": [4.6, 744, "2026-12-14"]
    }
   },
   "daughters-of-the-sun-and-moon-2026": {
@@ -2879,9 +2885,9 @@
     "gr": "242975698"
    },
    "s": {
-    "gr": [4.17, 24099, "2026-11-11"],
-    "amz": [4.5, 3072, "2026-11-11"],
-    "aud": [4.6, 339, "2026-11-11"]
+    "gr": [4.16, 27816, "2026-12-14"],
+    "amz": [4.5, 3359, "2026-12-14"],
+    "aud": [4.6, 374, "2026-12-14"]
    }
   },
   "the-secrets-we-hide-2026": {
@@ -2891,13 +2897,14 @@
    "g": "Thriller / Mystery",
    "sum": "The next mystery in the North Falls series, where a small town’s secrets turn deadly.",
    "img": "cb17",
+   "aw": ["Goodreads Choice: Mystery & Thriller 2026 (nominee)"],
    "ids": {
     "gr": "238549268"
    },
    "s": {
-    "gr": [4.17, 46803, "2026-11-11"],
-    "amz": [4.5, 9482, "2026-11-11"],
-    "aud": [4.7, 4374, "2026-11-11"]
+    "gr": [4.16, 57400, "2026-12-14"],
+    "amz": [4.5, 11502, "2026-12-14"],
+    "aud": [4.7, 4928, "2026-12-14"]
    }
   },
   "when-the-moon-hatched-2024": {
@@ -2920,9 +2927,9 @@
     "gr": "216815055"
    },
    "s": {
-    "gr": [4.34, 84834, "2026-11-11"],
-    "amz": [4.6, 16095, "2026-11-11"],
-    "aud": [4.7, 2295, "2026-11-11"]
+    "gr": [4.32, 91397, "2026-12-14"],
+    "amz": [4.6, 16922, "2026-12-14"],
+    "aud": [4.7, 2462, "2026-12-14"]
    }
   },
   "the-knight-and-the-moth-2025": {
@@ -2945,9 +2952,9 @@
     "gr": "241564688"
    },
    "s": {
-    "gr": [4.18, 83271, "2026-11-11"],
-    "amz": [4.4, 12282, "2026-11-11"],
-    "aud": [4.6, 1259, "2026-11-11"]
+    "gr": [4.14, 104234, "2026-12-14"],
+    "amz": [4.4, 14626, "2026-12-14"],
+    "aud": [4.6, 1454, "2026-12-14"]
    }
   },
   "the-irresistible-urge-to-fall-for-your-enemy-2025": {
@@ -2969,9 +2976,9 @@
     "gr": "239205900"
    },
    "s": {
-    "gr": [4.44, 29995, "2026-11-11"],
-    "amz": [4.6, 3076, "2026-11-11"],
-    "aud": [4.9, 682, "2026-11-11"]
+    "gr": [4.43, 34231, "2026-12-14"],
+    "amz": [4.6, 3377, "2026-12-14"],
+    "aud": [4.9, 747, "2026-12-14"]
    }
   },
   "into-the-fading-twilight-2026": {
@@ -2985,9 +2992,9 @@
     "gr": "243390305"
    },
    "s": {
-    "gr": [4.29, 33728, "2026-11-11"],
-    "amz": [4.4, 13453, "2026-11-11"],
-    "aud": [4.7, 1499, "2026-11-11"]
+    "gr": [4.28, 37692, "2026-12-14"],
+    "amz": [4.4, 14530, "2026-12-14"],
+    "aud": [4.7, 1712, "2026-12-14"]
    }
   },
   "sunlight-finds-you-2026": {
@@ -2997,13 +3004,14 @@
    "g": "Historical Fiction",
    "sum": "In booming 1949 Florida, a seventeen-year-old's forbidden first love sends her life down a path she never planned.",
    "img": "cb30",
+   "aw": ["Goodreads Choice: Historical Fiction 2026 (nominee)"],
    "ids": {
     "gr": "244206039"
    },
    "s": {
-    "gr": [4.26, 19917, "2026-11-11"],
-    "amz": [4.5, 4125, "2026-11-11"],
-    "aud": [4.7, 607, "2026-11-11"]
+    "gr": [4.24, 26528, "2026-12-14"],
+    "amz": [4.4, 4974, "2026-12-14"],
+    "aud": [4.6, 739, "2026-12-14"]
    }
   },
   "the-pirate-queen-2026": {
@@ -3013,14 +3021,14 @@
    "g": "Historical Fiction",
    "sum": "The Irish chieftain's daughter Grace O'Malley defies her family's plans for her and takes to the sea to defend her people.",
    "img": "cb28",
-   "aw": ["Goodreads Choice: Historical Fiction 2026 (nominee)"],
+   "aw": ["Goodreads Choice: Historical Fiction 2026 (nominee)", "Indies Choice: Adult Fiction 2026"],
    "ids": {
     "gr": "223641004"
    },
    "s": {
-    "gr": [4.32, 37414, "2026-11-11"],
-    "amz": [4.5, 5666, "2026-11-11"],
-    "aud": [4.7, 1539, "2026-11-11"]
+    "gr": [4.3, 66025, "2026-12-14"],
+    "amz": [4.5, 9387, "2026-12-14"],
+    "aud": [4.6, 2498, "2026-12-14"]
    }
   },
   "dead-beat-2026": {
@@ -3035,9 +3043,9 @@
     "gr": "247785403"
    },
    "s": {
-    "gr": [4.37, 25257, "2026-11-11"],
-    "amz": [4.6, 3260, "2026-11-11"],
-    "aud": [4.8, 838, "2026-11-11"]
+    "gr": [4.33, 35436, "2026-12-14"],
+    "amz": [4.6, 4366, "2026-12-14"],
+    "aud": [4.7, 1047, "2026-12-14"]
    }
   },
   "trust-fall-2026": {
@@ -3052,9 +3060,9 @@
     "gr": "248283842"
    },
    "s": {
-    "gr": [4.19, 33242, "2026-11-11"],
-    "amz": [4.4, 2273, "2026-11-11"],
-    "aud": [4.7, 193, "2026-11-11"]
+    "gr": [4.17, 53373, "2026-12-14"],
+    "amz": [4.4, 3408, "2026-12-14"],
+    "aud": [4.7, 236, "2026-12-14"]
    }
   },
   "the-wretched-divine-2026": {
@@ -3068,9 +3076,9 @@
     "gr": "243263467"
    },
    "s": {
-    "gr": [4.19, 6735, "2026-10-26"],
-    "amz": [4.4, 1946, "2026-11-11"],
-    "aud": [4.6, 149, "2026-11-11"]
+    "gr": [4.12, 13810, "2026-12-14"],
+    "amz": [4.4, 3315, "2026-12-14"],
+    "aud": [4.5, 237, "2026-12-14"]
    }
   },
   "the-washwoman-at-the-rivers-end-2026": {
@@ -3080,13 +3088,14 @@
    "g": "Fantasy Romance",
    "sum": "A cursed immortal who washes the grave clothes of the dying meets the man sworn to kill her, in a gothic romance drawn from Scottish legend.",
    "img": "cb26",
+   "aw": ["Goodreads Choice: Romantasy 2026 (nominee)"],
    "cw": 1,
    "ids": {
     "gr": "255803383"
    },
    "s": {
-    "gr": [4.42, 23213, "2026-11-11"],
-    "amz": [4.6, 11324, "2026-11-11"]
+    "gr": [4.36, 46196, "2026-12-14"],
+    "amz": [4.5, 22635, "2026-12-14"]
    }
   },
   "bad-words-2026": {
@@ -3096,13 +3105,14 @@
    "g": "Romance",
    "sum": "A novelist and the critic who sank his debut start a very public feud when she reviews his comeback book.",
    "img": "cb34",
+   "aw": ["Goodreads Choice: Romance 2026 (nominee)"],
    "ids": {
     "gr": "241344658"
    },
    "s": {
-    "gr": [4.11, 19314, "2026-11-11"],
-    "amz": [4.3, 1388, "2026-11-11"],
-    "aud": [4.4, 238, "2026-11-11"]
+    "gr": [4.05, 38390, "2026-12-14"],
+    "amz": [4.2, 2960, "2026-12-14"],
+    "aud": [4.3, 444, "2026-12-14"]
    }
   },
   "under-the-iron-sky-2026": {
@@ -3116,9 +3126,9 @@
     "gr": "248285113"
    },
    "s": {
-    "gr": [4.46, 6242, "2026-11-11"],
-    "amz": [4.6, 768, "2026-11-11"],
-    "aud": [4.8, 258, "2026-11-11"]
+    "gr": [4.43, 14205, "2026-12-14"],
+    "amz": [4.6, 2067, "2026-12-14"],
+    "aud": [4.8, 741, "2026-12-14"]
    }
   },
   "in-the-shadow-of-eight-2026": {
@@ -3128,15 +3138,15 @@
    "g": "Memoir",
    "sum": "One of the sextuplets raised on a reality TV show describes the childhood that carried on after the cameras were switched off.",
    "img": "cb25",
-   "aw": ["Goodreads Choice: Memoir 2026 (nominee)"],
-   "cw": 6,
+   "aw": ["Goodreads Choice: Memoir 2026 (nominee)", "Goodreads Choice: Audiobook 2026 (nominee)"],
+   "cw": 8,
    "ids": {
     "gr": "253943224"
    },
    "s": {
-    "gr": [4.57, 31443, "2026-11-11"],
-    "amz": [4.8, 7280, "2026-11-11"],
-    "aud": [4.9, 6907, "2026-11-11"]
+    "gr": [4.51, 58001, "2026-12-14"],
+    "amz": [4.8, 10824, "2026-12-14"],
+    "aud": [4.9, 8966, "2026-12-14"]
    }
   },
   "the-last-king-of-faerie-2026": {
@@ -3151,9 +3161,9 @@
     "gr": "247655090"
    },
    "s": {
-    "gr": [4.36, 2936, "2026-11-11"],
-    "amz": [4.7, 150, "2026-11-11"],
-    "aud": [4.7, 52, "2026-11-11"]
+    "gr": [4.31, 8294, "2026-12-14"],
+    "amz": [4.7, 662, "2026-12-14"],
+    "aud": [4.7, 144, "2026-12-14"]
    }
   },
   "dangerous-impulses-2026": {
@@ -3168,9 +3178,9 @@
     "gr": "249218771"
    },
    "s": {
-    "gr": [4.42, 2482, "2026-11-11"],
-    "amz": [4.6, 249, "2026-11-11"],
-    "aud": [3.9, 8, "2026-11-11"]
+    "gr": [4.23, 11325, "2026-12-14"],
+    "amz": [4.5, 1125, "2026-12-14"],
+    "aud": [4.2, 19, "2026-12-14"]
    }
   },
   "defy-the-dusk-2026": {
@@ -3184,9 +3194,9 @@
     "gr": "249687122"
    },
    "s": {
-    "gr": [4.43, 1364, "2026-11-11"],
-    "amz": [4.7, 114, "2026-11-11"],
-    "aud": [4.9, 44, "2026-11-11"]
+    "gr": [4.41, 8741, "2026-12-14"],
+    "amz": [4.7, 1071, "2026-12-14"],
+    "aud": [4.8, 503, "2026-12-14"]
    }
   },
   "victorious-2026": {
@@ -3201,9 +3211,9 @@
     "gr": "44232064"
    },
    "s": {
-    "gr": [4.43, 7405, "2026-11-11"],
-    "amz": [4.6, 510, "2026-11-11"],
-    "aud": [4.8, 147, "2026-11-11"]
+    "gr": [4.39, 12188, "2026-12-14"],
+    "amz": [4.6, 854, "2026-12-14"],
+    "aud": [4.7, 220, "2026-12-14"]
    }
   },
   "the-warmth-of-other-suns-2010": {
@@ -4017,7 +4027,7 @@
    "t": "Red Rising",
    "y": 2014,
    "img": "b7316188",
-   "cw": 7,
+   "cw": 9,
    "ids": {
     "gr": "15839976"
    },
@@ -5912,7 +5922,7 @@
    "g": "Thriller / Mystery",
    "sum": "When thirteen-year-old Barbara Van Laar vanishes from an Adirondack summer camp owned by her wealthy family, investigators unearth another Van Laar child who disappeared fourteen years earlier.",
    "img": "b14645734",
-   "aw": ["Goodreads Choice: Mystery & Thriller 2024"],
+   "aw": ["Goodreads Choice: Mystery & Thriller 2024", "Book of the Month: Book of the Year 2024"],
    "cw": 26,
    "ids": {
     "gr": "199698485"
@@ -5979,6 +5989,7 @@
    "g": "Memoir / History",
    "sum": "Former Facebook global public policy director Sarah Wynn-Williams chronicles seven years inside Meta's upper echelon and its quiet compromises.",
    "img": "b14852090",
+   "aw": ["British Book Awards: Audiobook Nonfiction 2026"],
    "cw": 27,
    "ids": {
     "gr": "223436601"
@@ -6014,7 +6025,7 @@
    "g": "Romance",
    "sum": "Two rival writers summoned to a mist-shrouded Georgia island compete to win the rights to an elusive tabloid heiress's unauthorized biography.",
    "img": "b14861424",
-   "aw": ["Goodreads Choice: Romance 2025"],
+   "aw": ["Goodreads Choice: Romance 2025", "Libby Book Award: Reader's Choice 2026"],
    "cw": 13,
    "ids": {
     "gr": "218559595"
@@ -6032,6 +6043,7 @@
    "g": "Fantasy",
    "sum": "Two rival Cambridge magicians descend into the underworld together to rescue the soul of their recently deceased advisor—or risk never returning.",
    "img": "b15117021",
+   "aw": ["Nebula Award 2026 (nominee)", "Locus Award: Fantasy 2026 (nominee)"],
    "ids": {
     "gr": "210223811"
    },
@@ -6263,10 +6275,13 @@
    "sum": "Lawrence Wright traces the parallel paths of Osama bin Laden, Ayman al-Zawahiri, intelligence failures and John O'Neill leading up to September 11.",
    "img": "b8172445",
    "aw": ["Pulitzer Prize 2007"],
-   "ids": {},
+   "ids": {
+    "gr": "110890"
+   },
    "s": {
     "amz": [4.6, 4611, "2026-11-24"],
-    "aud": [4.7, 2343, "2026-11-24"]
+    "aud": [4.7, 2343, "2026-11-24"],
+    "gr": [4.36, 40422, "2026-12-14"]
    }
   },
   "cloud-atlas-2004": {
@@ -6276,10 +6291,13 @@
    "g": "Science Fiction / Fiction",
    "sum": "Six nested narratives leap from a nineteenth-century Pacific voyage to distant post-apocalyptic Hawaii, linked by shared journals, music and repeating souls.",
    "img": "b6714077",
-   "ids": {},
+   "ids": {
+    "gr": "49628"
+   },
    "s": {
     "amz": [4.3, 13639, "2026-11-24"],
-    "aud": [4.1, 7136, "2026-11-24"]
+    "aud": [4.1, 7136, "2026-11-24"],
+    "gr": [4.01, 278019, "2026-12-14"]
    }
   },
   "jonathan-strange-and-mr-norrell-2004": {
@@ -6290,10 +6308,13 @@
    "sum": "During the Napoleonic Wars, fastidious scholar Mr. Norrell and daring apprentice Jonathan Strange restore practical English magic—at an ominous faerie cost.",
    "img": "b525391",
    "aw": ["Hugo Award 2005"],
-   "ids": {},
+   "ids": {
+    "gr": "14201"
+   },
    "s": {
     "amz": [4.4, 13035, "2026-11-24"],
-    "aud": [4.3, 11501, "2026-11-24"]
+    "aud": [4.3, 11501, "2026-11-24"],
+    "gr": [3.88, 265541, "2026-12-14"]
    }
   },
   "gilead-2004": {
@@ -6304,10 +6325,13 @@
    "sum": "Facing a failing heart in 1956 Iowa, elderly Congregationalist pastor John Ames writes a tender long letter of family memory and grace for his seven-year-old son.",
    "img": "b1472533",
    "aw": ["Pulitzer Prize 2005"],
-   "ids": {},
+   "ids": {
+    "gr": "68210"
+   },
    "s": {
     "amz": [4.2, 11823, "2026-11-24"],
-    "aud": [4, 3205, "2026-11-24"]
+    "aud": [4, 3205, "2026-11-24"],
+    "gr": [3.84, 133282, "2026-12-14"]
    }
   },
   "the-plot-against-america-2004": {
@@ -6317,10 +6341,13 @@
    "g": "Historical Fiction / Fiction",
    "sum": "In an alternate 1940 where isolationist hero Charles Lindbergh defeats FDR, a Jewish family in Newark watches quiet fascism creep across America.",
    "img": "b8349176",
-   "ids": {},
+   "ids": {
+    "gr": "703"
+   },
    "s": {
     "amz": [4.3, 6361, "2026-11-24"],
-    "aud": [4.4, 3615, "2026-11-24"]
+    "aud": [4.4, 3615, "2026-11-24"],
+    "gr": [3.82, 72572, "2026-12-14"]
    }
   },
   "my-sister-s-keeper-2004": {
@@ -6330,10 +6357,13 @@
    "g": "Fiction",
    "sum": "Conceived as a genetic donor match for her leukemic older sister, thirteen-year-old Anna hires an attorney to sue her parents for medical emancipation.",
    "img": "b12643437",
-   "ids": {},
+   "ids": {
+    "gr": "10917"
+   },
    "s": {
     "amz": [4.6, 11953, "2026-11-24"],
-    "aud": [4.7, 3108, "2026-11-24"]
+    "aud": [4.7, 3108, "2026-11-24"],
+    "gr": [4.11, 1298333, "2026-12-14"]
    }
   },
   "the-devil-in-the-white-city-2003": {
@@ -6343,10 +6373,13 @@
    "g": "History / True Crime",
    "sum": "Daniel Burnham's monumental race to build the 1893 Chicago World's Fair unfolds alongside charismatic pharmacist H.H. Holmes constructing his Murder Castle nearby.",
    "img": "b541027",
-   "ids": {},
+   "ids": {
+    "gr": "397483"
+   },
    "s": {
     "amz": [4.3, 31642, "2026-11-24"],
-    "aud": [4.3, 31747, "2026-11-24"]
+    "aud": [4.3, 31747, "2026-11-24"],
+    "gr": [4, 790889, "2026-12-14"]
    }
   },
   "the-time-traveler-s-wife-2003": {
@@ -6356,10 +6389,13 @@
    "g": "Romance / Science Fiction",
    "sum": "Afflicted with a genetic disorder that unpredictably hurls him across his own timeline, librarian Henry DeTamble builds an impossible marriage with artist Clare Abshire.",
    "img": "b9273734",
-   "ids": {},
+   "ids": {
+    "gr": "18619684"
+   },
    "s": {
     "amz": [4.4, 12479, "2026-11-24"],
-    "aud": [4.3, 14507, "2026-11-24"]
+    "aud": [4.3, 14507, "2026-11-24"],
+    "gr": [4, 1884259, "2026-12-14"]
    }
   },
   "the-curious-incident-of-the-dog-in-the-night-time-2003": {
@@ -6369,10 +6405,13 @@
    "g": "Mystery / Fiction",
    "sum": "Mathematically brilliant fifteen-year-old Christopher Boone launches a methodical neighborhood detective investigation after finding his neighbor's poodle dead.",
    "img": "b7890719",
-   "ids": {},
+   "ids": {
+    "gr": "1618"
+   },
    "s": {
     "amz": [4.2, 38592, "2026-11-24"],
-    "aud": [4.3, 16526, "2026-11-24"]
+    "aud": [4.3, 16526, "2026-11-24"],
+    "gr": [3.89, 1646645, "2026-12-14"]
    }
   },
   "moneyball-2003": {
@@ -6382,10 +6421,13 @@
    "g": "Business / History",
    "sum": "Michael Lewis follows Oakland A's general manager Billy Beane as statistical misfits outperform baseball franchises spending three times as much.",
    "img": "b467718",
-   "ids": {},
+   "ids": {
+    "gr": "1301"
+   },
    "s": {
     "amz": [4.6, 7521, "2026-11-24"],
-    "aud": [4.6, 6200, "2026-11-24"]
+    "aud": [4.6, 6200, "2026-11-24"],
+    "gr": [4.27, 150142, "2026-12-14"]
    }
   },
   "middlesex-2002": {
@@ -6396,10 +6438,13 @@
    "sum": "Spanning Smyrna's 1922 burning to 1970s Detroit and Berlin, Cal Stephanides traces a recessive gene through three generations of Greek-American family secrets.",
    "img": "b12367196",
    "aw": ["Pulitzer Prize 2003"],
-   "ids": {},
+   "ids": {
+    "gr": "2187"
+   },
    "s": {
     "amz": [4.4, 14357, "2026-11-24"],
-    "aud": [4.4, 11482, "2026-11-24"]
+    "aud": [4.4, 11482, "2026-11-24"],
+    "gr": [4.04, 675935, "2026-12-14"]
    }
   },
   "coraline-2002": {
@@ -6410,10 +6455,13 @@
    "sum": "Exploring a bricked-up parlor door in her new flat, eleven-year-old Coraline discovers a dazzling mirror apartment where an \"Other Mother\" with black button eyes wants to keep her forever.",
    "img": "b14171421",
    "aw": ["Hugo Award 2003", "Nebula Award 2003"],
-   "ids": {},
+   "ids": {
+    "gr": "17061"
+   },
    "s": {
     "amz": [4.7, 24038, "2026-11-24"],
-    "aud": [4.7, 10065, "2026-11-24"]
+    "aud": [4.7, 10065, "2026-11-24"],
+    "gr": [4.13, 816106, "2026-12-14"]
    }
   },
   "the-lovely-bones-2002": {
@@ -6423,10 +6471,13 @@
    "g": "Fiction / Mystery",
    "sum": "Looking down from her personal heaven after being murdered at fourteen in 1973, Susie Salmon watches her shattered family grieve and search for her killer.",
    "img": "b6413803",
-   "ids": {},
+   "ids": {
+    "gr": "12232938"
+   },
    "s": {
     "amz": [4.3, 17511, "2026-11-24"],
-    "aud": [4, 2258, "2026-11-24"]
+    "aud": [4, 2258, "2026-11-24"],
+    "gr": [3.86, 2496666, "2026-12-14"]
    }
   },
   "everything-is-illuminated-2002": {
@@ -6436,10 +6487,13 @@
    "g": "Historical Fiction / Fiction",
    "sum": "Armed with a faded photograph, a young American collector hires a fractured Ukrainian grandfather and a hilariously broken-English translator to locate the woman who saved his grandfather.",
    "img": "b1011104",
-   "ids": {},
+   "ids": {
+    "gr": "256566"
+   },
    "s": {
     "amz": [4, 2060, "2026-11-24"],
-    "aud": [4.1, 131, "2026-11-24"]
+    "aud": [4.1, 131, "2026-11-24"],
+    "gr": [3.89, 185907, "2026-12-14"]
    }
   },
   "the-corrections-2001": {
@@ -6450,10 +6504,13 @@
    "sum": "As aging Midwestern parents face Parkinson's and retirement, matriarch Enid desperately tries to summon her three estranged adult children home for one last Christmas.",
    "img": "b9273701",
    "aw": ["National Book Award 2001"],
-   "ids": {},
+   "ids": {
+    "gr": "3805"
+   },
    "s": {
     "amz": [4.2, 7257, "2026-11-24"],
-    "aud": [4.2, 3151, "2026-11-24"]
+    "aud": [4.2, 3151, "2026-11-24"],
+    "gr": [3.85, 206461, "2026-12-14"]
    }
   },
   "american-gods-2001": {
@@ -6464,10 +6521,13 @@
    "sum": "Fresh out of prison, Shadow Moon becomes the bodyguard of cryptic Mr. Wednesday on an eerie American road trip gathering forgotten Old World gods for war against new idols.",
    "img": "b8494659",
    "aw": ["Hugo Award 2002", "Nebula Award 2002"],
-   "ids": {},
+   "ids": {
+    "gr": "30165203"
+   },
    "s": {
     "amz": [4.4, 58748, "2026-11-24"],
-    "aud": [4.6, 63087, "2026-11-24"]
+    "aud": [4.6, 63087, "2026-11-24"],
+    "gr": [4.1, 1010570, "2026-12-14"]
    }
   },
   "atonement-2001": {
@@ -6477,10 +6537,13 @@
    "g": "Historical Fiction / Fiction",
    "sum": "On a stifling summer afternoon in 1935 England, thirteen-year-old Briony Tallis's catastrophic misreading destroys her older sister and a housekeeper's son.",
    "img": "b8381043",
-   "ids": {},
+   "ids": {
+    "gr": "6867"
+   },
    "s": {
     "amz": [4.3, 11476, "2026-11-24"],
-    "aud": [4.2, 3422, "2026-11-24"]
+    "aud": [4.2, 3422, "2026-11-24"],
+    "gr": [3.96, 583485, "2026-12-14"]
    }
   },
   "the-shadow-of-the-wind-2001": {
@@ -6490,10 +6553,13 @@
    "g": "Mystery / Historical Fiction",
    "sum": "Brought to Barcelona's hidden Cemetery of Forgotten Books in 1945, young Daniel selects one haunting novel whose obscure author someone has spent decades burning.",
    "img": "b10107644",
-   "ids": {},
+   "ids": {
+    "gr": "1232"
+   },
    "s": {
     "amz": [4.5, 27120, "2026-11-24"],
-    "aud": [4.2, 7135, "2026-11-24"]
+    "aud": [4.2, 7135, "2026-11-24"],
+    "gr": [4.31, 764545, "2026-12-14"]
    }
   },
   "the-secret-life-of-bees-2001": {
@@ -6503,10 +6569,13 @@
    "g": "Historical Fiction / Fiction",
    "sum": "Fleeing her abusive father in 1964 South Carolina alongside her Black caregiver Rosaleen, fourteen-year-old Lily finds refuge on three eccentric sisters' honey farm.",
    "img": "b402759",
-   "ids": {},
+   "ids": {
+    "gr": "37435"
+   },
    "s": {
     "amz": [4.6, 36761, "2026-11-24"],
-    "aud": [4.7, 8583, "2026-11-24"]
+    "aud": [4.7, 8583, "2026-11-24"],
+    "gr": [4.1, 1378445, "2026-12-14"]
    }
   },
   "seabiscuit-2001": {
@@ -6516,10 +6585,13 @@
    "g": "History / Biography",
    "sum": "Laura Hillenbrand chronicles how a crooked-legged, overlooked Depression-era thoroughbred, a half-blind boxer and a quiet cowboy trainer captivated America.",
    "img": "b3193824",
-   "ids": {},
+   "ids": {
+    "gr": "110737"
+   },
    "s": {
     "amz": [4.6, 4777, "2026-11-24"],
-    "aud": [4.7, 2971, "2026-11-24"]
+    "aud": [4.7, 2971, "2026-11-24"],
+    "gr": [4.23, 171807, "2026-12-14"]
    }
   },
   "the-amazing-adventures-of-kavalier-and-clay-2000": {
@@ -6530,10 +6602,13 @@
    "sum": "Escape artist Josef Kavalier escapes Nazi Prague to Brooklyn, teaming with his cousin Sammy Clay to launch the Golden Age of superhero comics.",
    "img": "b12745205",
    "aw": ["Pulitzer Prize 2001"],
-   "ids": {},
+   "ids": {
+    "gr": "3985"
+   },
    "s": {
     "amz": [4.5, 6088, "2026-11-24"],
-    "aud": [4.4, 5848, "2026-11-24"]
+    "aud": [4.4, 5848, "2026-11-24"],
+    "gr": [4.19, 218100, "2026-12-14"]
    }
   },
   "kitchen-confidential-2000": {
@@ -6544,10 +6619,13 @@
    "sum": "Chef Anthony Bourdain slices open restaurant kitchens' blistering heat, chaos, bad behavior and hard-won camaraderie in his breakout memoir.",
    "img": "b843879",
    "cw": 11,
-   "ids": {},
+   "ids": {
+    "gr": "33313"
+   },
    "s": {
     "amz": [4.5, 28005, "2026-11-24"],
-    "aud": [4.8, 38913, "2026-11-24"]
+    "aud": [4.8, 38913, "2026-11-24"],
+    "gr": [4.2, 420654, "2026-12-14"]
    }
   },
   "the-tipping-point-2000": {
@@ -6557,10 +6635,13 @@
    "g": "Social Science / Psychology",
    "sum": "Analyzing sneakers, crime drops, children's television and Paul Revere, Gladwell explores the sudden social thresholds that turn ideas into epidemics.",
    "img": "b10873292",
-   "ids": {},
+   "ids": {
+    "gr": "2612"
+   },
    "s": {
     "amz": [4.4, 10050, "2026-11-24"],
-    "aud": [4.5, 22704, "2026-11-24"]
+    "aud": [4.5, 22704, "2026-11-24"],
+    "gr": [4.01, 872539, "2026-12-14"]
    }
   },
   "white-teeth-2000": {
@@ -6570,10 +6651,13 @@
    "g": "Fiction",
    "sum": "War buddies Archie Jones and Samad Iqbal raise wildly colliding Anglo-Jamaican and Bangladeshi families across multicultural North London.",
    "img": "b5276331",
-   "ids": {},
+   "ids": {
+    "gr": "3711"
+   },
    "s": {
     "amz": [4.1, 7799, "2026-11-24"],
-    "aud": [4.2, 857, "2026-11-24"]
+    "aud": [4.2, 857, "2026-11-24"],
+    "gr": [3.79, 183183, "2026-12-14"]
    }
   },
   "the-perks-of-being-a-wallflower-1999": {
@@ -6583,10 +6667,13 @@
    "g": "Fiction / Young Adult",
    "sum": "Through vulnerable letters to an anonymous stranger, shy freshman Charlie tries to outrun past trauma when two charismatic seniors welcome him into their circle.",
    "img": "b14315052",
-   "ids": {},
+   "ids": {
+    "gr": "22628"
+   },
    "s": {
     "amz": [4.6, 47869, "2026-11-24"],
-    "aud": [4.8, 4522, "2026-11-24"]
+    "aud": [4.8, 4522, "2026-11-24"],
+    "gr": [4.24, 2095430, "2026-12-14"]
    }
   },
   "interpreter-of-maladies-1999": {
@@ -6597,10 +6684,13 @@
    "sum": "Nine luminous short stories follow Indian immigrants and their children navigating marriage, memory and quiet distance between Calcutta and New England.",
    "img": "b4915588",
    "aw": ["Pulitzer Prize 2000"],
-   "ids": {},
+   "ids": {
+    "gr": "5439"
+   },
    "s": {
     "amz": [4.4, 9549, "2026-11-24"],
-    "aud": [4.1, 1789, "2026-11-24"]
+    "aud": [4.1, 1789, "2026-11-24"],
+    "gr": [4.18, 213161, "2026-12-14"]
    }
   },
   "holes-1998": {
@@ -6611,10 +6701,13 @@
    "sum": "Wrongly convicted Stanley Yelnats spends scorching Texas days digging five-foot desert holes at Camp Green Lake, uncovering why the warden keeps them digging.",
    "img": "b19797",
    "aw": ["Newbery Medal 1999", "National Book Award 1998"],
-   "ids": {},
+   "ids": {
+    "gr": "38709"
+   },
    "s": {
     "amz": [4.7, 37129, "2026-11-24"],
-    "aud": [4.7, 4849, "2026-11-24"]
+    "aud": [4.7, 4849, "2026-11-24"],
+    "gr": [4.02, 1410364, "2026-12-14"]
    }
   },
   "the-poisonwood-bible-1998": {
@@ -6624,10 +6717,13 @@
    "g": "Historical Fiction / Fiction",
    "sum": "Told in alternating voices by his wife and four daughters, a rigid Baptist missionary hauls his Georgia family into the Belgian Congo in 1959 on the brink of independence.",
    "img": "b853663",
-   "ids": {},
+   "ids": {
+    "gr": "7244"
+   },
    "s": {
     "amz": [4.5, 21435, "2026-11-24"],
-    "aud": [4.6, 15946, "2026-11-24"]
+    "aud": [4.6, 15946, "2026-11-24"],
+    "gr": [4.12, 820586, "2026-12-14"]
    }
   },
   "angela-s-ashes-1996": {
@@ -6638,10 +6734,13 @@
    "sum": "Frank McCourt recalls a childhood marked by rain, hunger and his storytelling father's drinking across 1930s and '40s Limerick tenements.",
    "img": "b8231802",
    "aw": ["Pulitzer Prize 1997"],
-   "ids": {},
+   "ids": {
+    "gr": "252577"
+   },
    "s": {
     "amz": [4.4, 7220, "2026-11-24"],
-    "aud": [4.6, 10126, "2026-11-24"]
+    "aud": [4.6, 10126, "2026-11-24"],
+    "gr": [4.16, 673556, "2026-12-14"]
    }
   },
   "into-the-wild-1996": {
@@ -6651,10 +6750,13 @@
    "g": "Biography / Adventure",
    "sum": "Jon Krakauer reconstructs why brilliant twenty-four-year-old Chris McCandless shed his name, savings and car before walking alone onto an Alaskan trail.",
    "img": "b10399843",
-   "ids": {},
+   "ids": {
+    "gr": "60869516"
+   },
    "s": {
     "amz": [4.4, 23596, "2026-11-24"],
-    "aud": [4.4, 10752, "2026-11-24"]
+    "aud": [4.4, 10752, "2026-11-24"],
+    "gr": [4.02, 1236156, "2026-12-14"]
    }
   },
   "blindness-1995": {
@@ -6664,10 +6766,13 @@
    "g": "Dystopian / Fiction",
    "sum": "When an unexplained white blindness sweeps an unnamed city, the first victims are locked inside an abandoned asylum where civilization rapidly strips bare.",
    "img": "b115428",
-   "ids": {},
+   "ids": {
+    "gr": "40495148"
+   },
    "s": {
     "amz": [4.1, 4645, "2026-11-24"],
-    "aud": [4, 2788, "2026-11-24"]
+    "aud": [4, 2788, "2026-11-24"],
+    "gr": [4.19, 371692, "2026-12-14"]
    }
   },
   "a-fine-balance-1995": {
@@ -6677,10 +6782,13 @@
    "g": "Historical Fiction / Fiction",
    "sum": "During India's 1975 State of Emergency, a fierce widow, two outcast tailors and a student forge an unlikely household inside one tiny city flat.",
    "img": "b8348310",
-   "ids": {},
+   "ids": {
+    "gr": "5211"
+   },
    "s": {
     "amz": [4.3, 12627, "2026-11-24"],
-    "aud": [4.5, 1907, "2026-11-24"]
+    "aud": [4.5, 1907, "2026-11-24"],
+    "gr": [4.38, 167237, "2026-12-14"]
    }
   },
   "the-diamond-age-1995": {
@@ -6691,10 +6799,13 @@
    "sum": "A streetwise girl in a nanotech-stratified neo-Victorian Shanghai comes into possession of a stolen interactive primer built to raise a rebel leader.",
    "img": "b8598269",
    "aw": ["Hugo Award 1996"],
-   "ids": {},
+   "ids": {
+    "gr": "827"
+   },
    "s": {
     "amz": [4.4, 5406, "2026-11-24"],
-    "aud": [4.2, 7936, "2026-11-24"]
+    "aud": [4.2, 7936, "2026-11-24"],
+    "gr": [4.16, 94538, "2026-12-14"]
    }
   },
   "midnight-in-the-garden-of-good-and-evil-1994": {
@@ -6704,10 +6815,13 @@
    "g": "True Crime / History",
    "sum": "A visiting New York journalist moves into haunted, eccentric Savannah just as flamboyant antiques dealer Jim Williams stands trial for shooting his young companion.",
    "img": "b8231883",
-   "ids": {},
+   "ids": {
+    "gr": "386187"
+   },
    "s": {
     "amz": [4.4, 18218, "2026-11-24"],
-    "aud": [4.5, 8569, "2026-11-24"]
+    "aud": [4.5, 8569, "2026-11-24"],
+    "gr": [3.91, 309476, "2026-12-14"]
    }
   },
   "the-hot-zone-1994": {
@@ -6717,10 +6831,13 @@
    "g": "Science / History",
    "sum": "Richard Preston traces deadly African filoviruses from remote caves and hospitals to a frightening 1989 outbreak inside a suburban monkey house minutes from Washington.",
    "img": "b417976",
-   "ids": {},
+   "ids": {
+    "gr": "16213"
+   },
    "s": {
     "amz": [4.6, 8351, "2026-11-24"],
-    "aud": [4.6, 3550, "2026-11-24"]
+    "aud": [4.6, 3550, "2026-11-24"],
+    "gr": [4.16, 126603, "2026-12-14"]
    }
   },
   "snow-falling-on-cedars-1994": {
@@ -6730,10 +6847,13 @@
    "g": "Historical Fiction / Mystery",
    "sum": "As a fierce 1954 blizzard grips a Puget Sound island, a Japanese-American fisherman stands accused of murder while a local reporter battles his own postwar memories.",
    "img": "b13108904",
-   "ids": {},
+   "ids": {
+    "gr": "77142"
+   },
    "s": {
     "amz": [4.3, 4792, "2026-11-24"],
-    "aud": [4.5, 1926, "2026-11-24"]
+    "aud": [4.5, 1926, "2026-11-24"],
+    "gr": [3.86, 198205, "2026-12-14"]
    }
   },
   "the-giver-1993": {
@@ -6744,10 +6864,13 @@
    "sum": "Assigned at age twelve to inherit his controlled community's outlawed memories of color, winter and grief, Jonas begins seeing the real price of \"Sameness.\"",
    "img": "b8352502",
    "aw": ["Newbery Medal 1994"],
-   "ids": {},
+   "ids": {
+    "gr": "3636"
+   },
    "s": {
     "amz": [4.6, 47545, "2026-11-24"],
-    "aud": [4.4, 15518, "2026-11-24"]
+    "aud": [4.4, 15518, "2026-11-24"],
+    "gr": [4.12, 2931900, "2026-12-14"]
    }
   },
   "the-shipping-news-1993": {
@@ -6758,10 +6881,13 @@
    "sum": "Bruised by grief and failure, bumbling newspaperman Quoyle relocates with his two young daughters to a harsh ancestral Newfoundland fishing town.",
    "img": "b10522593",
    "aw": ["Pulitzer Prize 1994", "National Book Award 1993"],
-   "ids": {},
+   "ids": {
+    "gr": "7354"
+   },
    "s": {
     "amz": [4.3, 4601, "2026-11-24"],
-    "aud": [4.3, 890, "2026-11-24"]
+    "aud": [4.3, 890, "2026-11-24"],
+    "gr": [3.88, 156465, "2026-12-14"]
    }
   },
   "a-lesson-before-dying-1993": {
@@ -6771,10 +6897,13 @@
    "g": "Historical Fiction / Fiction",
    "sum": "In 1948 Louisiana, weary schoolteacher Grant Wiggins visits a wrongly condemned Black young man on death row to help him face the chair with dignity.",
    "img": "b4671827",
-   "ids": {},
+   "ids": {
+    "gr": "5197"
+   },
    "s": {
     "amz": [4.5, 3352, "2026-11-24"],
-    "aud": [4, 883, "2026-11-24"]
+    "aud": [4, 883, "2026-11-24"],
+    "gr": [3.99, 66957, "2026-12-14"]
    }
   },
   "the-secret-history-1992": {
@@ -6784,10 +6913,13 @@
    "g": "Mystery / Fiction",
    "sum": "Under an aloof classics professor at an elite Vermont college, six tightly insular Greek scholars commit an ancient ritual that leads straight to murder.",
    "img": "b744854",
-   "ids": {},
+   "ids": {
+    "gr": "29044"
+   },
    "s": {
     "amz": [4.2, 56083, "2026-11-24"],
-    "aud": [4.2, 2731, "2026-11-24"]
+    "aud": [4.2, 2731, "2026-11-24"],
+    "gr": [4.14, 1164016, "2026-12-14"]
    }
   },
   "snow-crash-1992": {
@@ -6797,10 +6929,13 @@
    "g": "Science Fiction",
    "sum": "Hiro Protagonist delivers Mafia pizza in a corporate-franchised America and duels inside the virtual Metaverse when a new digital-and-biological drug strikes hackers.",
    "img": "b392508",
-   "ids": {},
+   "ids": {
+    "gr": "61240297"
+   },
    "s": {
     "amz": [4.3, 20848, "2026-11-24"],
-    "aud": [4.2, 21860, "2026-11-24"]
+    "aud": [4.2, 21860, "2026-11-24"],
+    "gr": [4.01, 305403, "2026-12-14"]
    }
   },
   "the-english-patient-1992": {
@@ -6811,10 +6946,13 @@
    "sum": "In the scarred rooms of a ruined Tuscan villa at World War II's end, a young Canadian nurse tends a burned nameless flyer carrying maps and doomed memories.",
    "img": "b417585",
    "aw": ["Booker Prize 1992"],
-   "ids": {},
+   "ids": {
+    "gr": "11713"
+   },
    "s": {
     "amz": [4.2, 4474, "2026-11-24"],
-    "aud": [4.1, 122, "2026-11-24"]
+    "aud": [4.1, 122, "2026-11-24"],
+    "gr": [3.86, 143593, "2026-12-14"]
    }
   },
   "wild-swans-1991": {
@@ -6824,10 +6962,13 @@
    "g": "Memoir / History",
    "sum": "Through her grandmother's bound feet, her mother's revolutionary ideals and her own Red Guard youth, Jung Chang chronicles three women's century in modern China.",
    "img": "b6809006",
-   "ids": {},
+   "ids": {
+    "gr": "1848"
+   },
    "s": {
     "amz": [4.4, 11137, "2026-11-24"],
-    "aud": [4.5, 2074, "2026-11-24"]
+    "aud": [4.5, 2074, "2026-11-24"],
+    "gr": [4.31, 131136, "2026-12-14"]
    }
   },
   "sophie-s-world-1991": {
@@ -6837,10 +6978,13 @@
    "g": "Philosophy / Fiction",
    "sum": "Coming home from school in Norway, fourteen-year-old Sophie opens a mailbox stuffed with anonymous philosophical questions and slips into an escalating mystery.",
    "img": "b10563354",
-   "ids": {},
+   "ids": {
+    "gr": "10959"
+   },
    "s": {
     "amz": [4.5, 7564, "2026-11-24"],
-    "aud": [4.4, 2072, "2026-11-24"]
+    "aud": [4.4, 2072, "2026-11-24"],
+    "gr": [3.97, 295242, "2026-12-14"]
    }
   },
   "jurassic-park-1990": {
@@ -6850,10 +6994,13 @@
    "g": "Science Fiction / Thriller",
    "sum": "Before his Costa Rican island resort opens, eccentric billionaire John Hammond flies paleontologists in to inspect real cloned dinosaurs—right before the power drops.",
    "img": "b12882940",
-   "ids": {},
+   "ids": {
+    "gr": "40604658"
+   },
    "s": {
     "amz": [4.7, 35429, "2026-11-24"],
-    "aud": [4.8, 47654, "2026-11-24"]
+    "aud": [4.8, 47654, "2026-11-24"],
+    "gr": [4.14, 1111260, "2026-12-14"]
    }
   },
   "the-things-they-carried-1990": {
@@ -6863,10 +7010,13 @@
    "g": "Historical Fiction / Fiction",
    "sum": "Linking battlefield weight, superstition and postwar hauntings, Tim O'Brien chronicles the men of Alpha Company in Vietnam and the stories that keep the dead alive.",
    "img": "b12639079",
-   "ids": {},
+   "ids": {
+    "gr": "133518"
+   },
    "s": {
     "amz": [4.4, 16626, "2026-11-24"],
-    "aud": [4.3, 13706, "2026-11-24"]
+    "aud": [4.3, 13706, "2026-11-24"],
+    "gr": [4.15, 359685, "2026-12-14"]
    }
   },
   "good-omens-1990": {
@@ -6876,10 +7026,13 @@
    "g": "Fantasy / Fiction",
    "sum": "Grown comfortably fond of London restaurants and rare books after millennia on Earth, fussy angel Aziraphale and sleek demon Crowley team up to halt an inconvenient Apocalypse.",
    "img": "b10482258",
-   "ids": {},
+   "ids": {
+    "gr": "23347067"
+   },
    "s": {
     "amz": [4.6, 37895, "2026-11-24"],
-    "aud": [4.5, 40911, "2026-11-24"]
+    "aud": [4.5, 40911, "2026-11-24"],
+    "gr": [4.41, 14267, "2026-12-14"]
    }
   },
   "the-remains-of-the-day-1989": {
@@ -6890,10 +7043,13 @@
    "sum": "Taking a rare 1956 motoring holiday through the English countryside, devoted head butler Stevens re-examines a lifetime of misplaced dignity and unspoken love.",
    "img": "b95742",
    "aw": ["Booker Prize 1989"],
-   "ids": {},
+   "ids": {
+    "gr": "28921"
+   },
    "s": {
     "amz": [4.4, 29659, "2026-11-24"],
-    "aud": [4.6, 3383, "2026-11-24"]
+    "aud": [4.6, 3383, "2026-11-24"],
+    "gr": [4.14, 396101, "2026-12-14"]
    }
   },
   "the-joy-luck-club-1989": {
@@ -6903,10 +7059,13 @@
    "g": "Historical Fiction / Fiction",
    "sum": "Four aging Chinese immigrant mothers meet weekly over mahjong in San Francisco while their American-born daughters untangle inherited silence and expectation.",
    "img": "b6391793",
-   "ids": {},
+   "ids": {
+    "gr": "7763"
+   },
    "s": {
     "amz": [4.5, 11373, "2026-11-24"],
-    "aud": [4.5, 3306, "2026-11-24"]
+    "aud": [4.5, 3306, "2026-11-24"],
+    "gr": [3.97, 721677, "2026-12-14"]
    }
   },
   "the-alchemist-1988": {
@@ -6916,10 +7075,13 @@
    "g": "Fiction / Fantasy",
    "sum": "Andalusian shepherd boy Santiago follows a recurring dream across the Strait of Gibraltar toward Egypt's pyramids in search of his \"Personal Legend.\"",
    "img": "b11556106",
-   "ids": {},
+   "ids": {
+    "gr": "18144590"
+   },
    "s": {
     "amz": [4.6, 185969, "2026-11-24"],
-    "aud": [4.7, 86899, "2026-11-24"]
+    "aud": [4.7, 86899, "2026-11-24"],
+    "gr": [3.92, 3807779, "2026-12-14"]
    }
   },
   "a-brief-history-of-time-1988": {
@@ -6929,10 +7091,13 @@
    "g": "Science",
    "sum": "Physicist Stephen Hawking guides everyday readers from big bangs, black holes and relativity toward humanity's quest for a unified theory of the cosmos.",
    "img": "b10432365",
-   "ids": {},
+   "ids": {
+    "gr": "3869"
+   },
    "s": {
     "amz": [4.5, 15567, "2026-11-24"],
-    "aud": [4.4, 7909, "2026-11-24"]
+    "aud": [4.4, 7909, "2026-11-24"],
+    "gr": [4.21, 497551, "2026-12-14"]
    }
   },
   "matilda-1988": {
@@ -6942,10 +7107,13 @@
    "g": "Fantasy / Fiction",
    "sum": "Neglected by cruel parents and terrorized at school by tyrannical Miss Trunchbull, brilliant young bookworm Matilda discovers quiet telekinetic revenge.",
    "img": "b12889769",
-   "ids": {},
+   "ids": {
+    "gr": "39988"
+   },
    "s": {
     "amz": [4.7, 24066, "2026-11-24"],
-    "aud": [4.8, 8048, "2026-11-24"]
+    "aud": [4.8, 8048, "2026-11-24"],
+    "gr": [4.34, 1163885, "2026-12-14"]
    }
   },
   "beloved-1987": {
@@ -6956,10 +7124,13 @@
    "sum": "Outside Cincinnati in 1873, formerly enslaved Sethe lives inside a haunted house whose ghost takes flesh as an uncanny young woman named Beloved.",
    "img": "b8261367",
    "aw": ["Pulitzer Prize 1988"],
-   "ids": {},
+   "ids": {
+    "gr": "6149"
+   },
    "s": {
     "amz": [4.4, 20823, "2026-11-24"],
-    "aud": [4.5, 5543, "2026-11-24"]
+    "aud": [4.5, 5543, "2026-11-24"],
+    "gr": [4, 523839, "2026-12-14"]
    }
   },
   "norwegian-wood-1987": {
@@ -6969,10 +7140,13 @@
    "g": "Fiction / Romance",
    "sum": "Hearing a Beatles song on a rainy landing in Hamburg, Toru Watanabe recalls the late-1960s Tokyo student days he spent torn between fragile Naoko and fierce Midori.",
    "img": "b2237620",
-   "ids": {},
+   "ids": {
+    "gr": "11297"
+   },
    "s": {
     "amz": [4.4, 23911, "2026-11-24"],
-    "aud": [4.2, 2569, "2026-11-24"]
+    "aud": [4.2, 2569, "2026-11-24"],
+    "gr": [3.98, 786187, "2026-12-14"]
    }
   },
   "misery-1987": {
@@ -6982,10 +7156,13 @@
    "g": "Thriller / Horror",
    "sum": "Pulled from a snowy Colorado car wreck by obsessive nurse Annie Wilkes, bestselling novelist Paul Sheldon is forced to resurrect the heroine he just killed off.",
    "img": "b8259296",
-   "ids": {},
+   "ids": {
+    "gr": "10614"
+   },
    "s": {
     "amz": [4.6, 21883, "2026-11-24"],
-    "aud": [4.8, 11730, "2026-11-24"]
+    "aud": [4.8, 11730, "2026-11-24"],
+    "gr": [4.22, 879806, "2026-12-14"]
    }
   },
   "it-1986": {
@@ -6996,10 +7173,13 @@
    "sum": "Called back to Derry, Maine twenty-seven years after barely surviving a summer of childhood terror, the Losers' Club must finish what they faced beneath the sewers.",
    "img": "b8569284",
    "cw": 23,
-   "ids": {},
+   "ids": {
+    "gr": "830502"
+   },
    "s": {
     "amz": [4.6, 54744, "2026-11-24"],
-    "aud": [4.7, 66128, "2026-11-24"]
+    "aud": [4.7, 66128, "2026-11-24"],
+    "gr": [4.23, 1341045, "2026-12-14"]
    }
   },
   "hatchet-1986": {
@@ -7009,10 +7189,13 @@
    "g": "Adventure / Fiction",
    "sum": "When his bush pilot suffers a heart attack over northern Canada, thirteen-year-old Brian Robeson survives a lake crash with only a belt hatchet.",
    "img": "b11240448",
-   "ids": {},
+   "ids": {
+    "gr": "50"
+   },
    "s": {
     "amz": [4.7, 28772, "2026-11-24"],
-    "aud": [4.7, 11260, "2026-11-24"]
+    "aud": [4.7, 11260, "2026-11-24"],
+    "gr": [3.8, 470792, "2026-12-14"]
    }
   },
   "howl-s-moving-castle-1986": {
@@ -7022,10 +7205,13 @@
    "g": "Fantasy",
    "sum": "Turned overnight into an old crone by the vain Witch of the Waste, quiet eldest sister Sophie Hatter barges into the infamous wizard Howl's roaming castle as a housekeeper.",
    "img": "b8783945",
-   "ids": {},
+   "ids": {
+    "gr": "6294"
+   },
    "s": {
     "amz": [4.6, 24308, "2026-11-24"],
-    "aud": [4.7, 14061, "2026-11-24"]
+    "aud": [4.7, 14061, "2026-11-24"],
+    "gr": [4.27, 483929, "2026-12-14"]
    }
   },
   "the-handmaid-s-tale-1985": {
@@ -7033,10 +7219,13 @@
    "y": 1985,
    "img": "b8231851",
    "cw": 83,
-   "ids": {},
+   "ids": {
+    "gr": "34454589"
+   },
    "s": {
     "amz": [4.3, 181308, "2026-11-24"],
-    "aud": [4.4, 45639, "2026-11-24"]
+    "aud": [4.4, 45639, "2026-11-24"],
+    "gr": [4.16, 2603423, "2026-12-14"]
    }
   },
   "blood-meridian-1985": {
@@ -7046,10 +7235,13 @@
    "g": "Historical Fiction / Western",
    "sum": "Set along the brutal Texas-Mexico borderlands of 1849, an unnamed runaway teenager rides into nightmare alongside a scalp-hunting gang and the eerie Judge Holden.",
    "img": "b419991",
-   "ids": {},
+   "ids": {
+    "gr": "394535"
+   },
    "s": {
     "amz": [4.3, 22231, "2026-11-24"],
-    "aud": [4.4, 12715, "2026-11-24"]
+    "aud": [4.4, 12715, "2026-11-24"],
+    "gr": [4.14, 254632, "2026-12-14"]
    }
   },
   "neuromancer-1984": {
@@ -7060,10 +7252,13 @@
    "sum": "Burned-out console cowboy Case gets one shot to repair his ruined nervous system if he joins razor-nailed mercenary Molly in an impossible cyberspace heist.",
    "img": "b283860",
    "aw": ["Hugo Award 1985", "Nebula Award 1984"],
-   "ids": {},
+   "ids": {
+    "gr": "6088007"
+   },
    "s": {
     "amz": [4.3, 20668, "2026-11-24"],
-    "aud": [4.3, 9594, "2026-11-24"]
+    "aud": [4.3, 9594, "2026-11-24"],
+    "gr": [3.88, 386441, "2026-12-14"]
    }
   },
   "the-unbearable-lightness-of-being-1984": {
@@ -7073,10 +7268,13 @@
    "g": "Fiction / Philosophy",
    "sum": "Following the 1968 Prague Spring invasion, philandering brain surgeon Tomas, fragile Tereza and artist Sabina wrestle with freedom, fidelity and political exile.",
    "img": "b967823",
-   "ids": {},
+   "ids": {
+    "gr": "9717"
+   },
    "s": {
     "amz": [4.3, 6659, "2026-11-24"],
-    "aud": [4.3, 2311, "2026-11-24"]
+    "aud": [4.3, 2311, "2026-11-24"],
+    "gr": [4.1, 576935, "2026-12-14"]
    }
   },
   "pet-sematary-1983": {
@@ -7086,10 +7284,13 @@
    "g": "Horror / Thriller",
    "sum": "Doctor Louis Creed moves his young family to a picturesque Maine house near a busy logging road—and discovers an ancient burial ground deep in the woods behind it.",
    "img": "b12015500",
-   "ids": {},
+   "ids": {
+    "gr": "33124137"
+   },
    "s": {
     "amz": [4.6, 24400, "2026-11-24"],
-    "aud": [4.8, 30789, "2026-11-24"]
+    "aud": [4.8, 30789, "2026-11-24"],
+    "gr": [4.09, 748368, "2026-12-14"]
    }
   },
   "the-mists-of-avalon-1983": {
@@ -7099,10 +7300,13 @@
    "g": "Fantasy / Historical Fiction",
    "sum": "Retelling Arthurian legend through Morgaine and the high priestesses of Avalon, Marion Zimmer Bradley turns Camelot into a clash between old matriarchal magic and incoming Christianity.",
    "img": "b96817",
-   "ids": {},
+   "ids": {
+    "gr": "40605251"
+   },
    "s": {
     "amz": [4.6, 6410, "2026-11-24"],
-    "aud": [4.5, 7535, "2026-11-24"]
+    "aud": [4.5, 7535, "2026-11-24"],
+    "gr": [4.13, 215861, "2026-12-14"]
    }
   },
   "the-color-purple-1982": {
@@ -7113,10 +7317,13 @@
    "sum": "Addressing letters to God in rural early-twentieth-century Georgia, brutalized teen Celie slowly discovers selfhood, voice and love through sisterhood.",
    "img": "b8564628",
    "aw": ["Pulitzer Prize 1983", "National Book Award 1983"],
-   "ids": {},
+   "ids": {
+    "gr": "52892857"
+   },
    "s": {
     "amz": [4.6, 29277, "2026-11-24"],
-    "aud": [4.8, 5824, "2026-11-24"]
+    "aud": [4.8, 5824, "2026-11-24"],
+    "gr": [4.28, 779853, "2026-12-14"]
    }
   },
   "the-house-of-the-spirits-1982": {
@@ -7126,10 +7333,13 @@
    "g": "Historical Fiction / Fiction",
    "sum": "Spanning four tumultuous generations of the Trueba family in an unnamed South American nation, clairvoyant Clara preserves memory through terror and revolution.",
    "img": "b3205226",
-   "ids": {},
+   "ids": {
+    "gr": "9328"
+   },
    "s": {
     "amz": [4.5, 10676, "2026-11-24"],
-    "aud": [4.5, 3122, "2026-11-24"]
+    "aud": [4.5, 3122, "2026-11-24"],
+    "gr": [4.31, 356734, "2026-12-14"]
    }
   },
   "midnight-s-children-1981": {
@@ -7140,10 +7350,13 @@
    "sum": "Born at the exact stroke of India's 1947 independence with telepathic powers, Saleem Sinai watches his tangled life mirror the subcontinent's chaos.",
    "img": "b8346713",
    "aw": ["Booker Prize 1981"],
-   "ids": {},
+   "ids": {
+    "gr": "14836"
+   },
    "s": {
     "amz": [4.3, 7190, "2026-11-24"],
-    "aud": [3.9, 2064, "2026-11-24"]
+    "aud": [3.9, 2064, "2026-11-24"],
+    "gr": [3.97, 137750, "2026-12-14"]
    }
   },
   "red-dragon-1981": {
@@ -7153,10 +7366,13 @@
    "g": "Thriller / Mystery",
    "sum": "Drawn out of early FBI retirement to stop a serial killer slaughtering families on full moons, profiler Will Graham must consult an imprisoned psychiatrist: Hannibal Lecter.",
    "img": "b6997898",
-   "ids": {},
+   "ids": {
+    "gr": "28877"
+   },
    "s": {
     "amz": [4.5, 11155, "2026-11-24"],
-    "aud": [4.6, 5704, "2026-11-24"]
+    "aud": [4.6, 5704, "2026-11-24"],
+    "gr": [4.07, 389585, "2026-12-14"]
    }
   },
   "the-name-of-the-rose-1980": {
@@ -7166,10 +7382,13 @@
    "g": "Mystery / Historical Fiction",
    "sum": "Arriving at a wealthy northern Italian abbey in 1327, sharp Franciscan friar William of Baskerville investigates seven bizarre monastic deaths surrounding a forbidden library.",
    "img": "b15023290",
-   "ids": {},
+   "ids": {
+    "gr": "119073"
+   },
    "s": {
     "amz": [4.2, 6551, "2026-11-24"],
-    "aud": [4.4, 2924, "2026-11-24"]
+    "aud": [4.4, 2924, "2026-11-24"],
+    "gr": [4.14, 411573, "2026-12-14"]
    }
   },
   "a-confederacy-of-dunces-1980": {
@@ -7180,10 +7399,13 @@
    "sum": "Convinced New Orleans lacks geometry and taste, pompous thirty-year-old medievalist Ignatius J. Reilly blunders through hot-dog carts, factory strikes and civic mayhem.",
    "img": "b2195715",
    "aw": ["Pulitzer Prize 1981"],
-   "ids": {},
+   "ids": {
+    "gr": "310612"
+   },
    "s": {
     "amz": [4.2, 17032, "2026-11-24"],
-    "aud": [4.2, 9051, "2026-11-24"]
+    "aud": [4.2, 9051, "2026-11-24"],
+    "gr": [3.89, 312026, "2026-12-14"]
    }
   },
   "kindred-1979": {
@@ -7193,10 +7415,13 @@
    "g": "Science Fiction / Historical Fiction",
    "sum": "Without warning on her twenty-sixth birthday in 1976 California, Black writer Dana is violently yanked back into antebellum Maryland whenever her white slaveholding ancestor faces death.",
    "img": "b8745330",
-   "ids": {},
+   "ids": {
+    "gr": "60931"
+   },
    "s": {
     "amz": [4.6, 26307, "2026-11-24"],
-    "aud": [4.6, 15971, "2026-11-24"]
+    "aud": [4.6, 15971, "2026-11-24"],
+    "gr": [4.31, 302638, "2026-12-14"]
    }
   },
   "the-world-according-to-garp-1978": {
@@ -7207,10 +7432,13 @@
    "sum": "Raised at a boys' prep school by fiercely independent nurse Jenny Fields, writer T.S. Garp collides with love, fame and relentless eccentricity.",
    "img": "b13080378",
    "aw": ["National Book Award 1980"],
-   "ids": {},
+   "ids": {
+    "gr": "7069"
+   },
    "s": {
     "amz": [4.5, 3520, "2026-11-24"],
-    "aud": [4.6, 1128, "2026-11-24"]
+    "aud": [4.6, 1128, "2026-11-24"],
+    "gr": [4.11, 243956, "2026-12-14"]
    }
   },
   "the-shining-1977": {
@@ -7220,10 +7448,13 @@
    "g": "Horror / Thriller",
    "sum": "Taking a winter caretaker job at the snowbound Overlook Hotel to save his sobriety and writing, Jack Torrance watches cabin fever wake the resort's predatory ghosts.",
    "img": "b12376585",
-   "ids": {},
+   "ids": {
+    "gr": "11588"
+   },
    "s": {
     "amz": [4.7, 54567, "2026-11-24"],
-    "aud": [4.7, 41948, "2026-11-24"]
+    "aud": [4.7, 41948, "2026-11-24"],
+    "gr": [4.28, 1797147, "2026-12-14"]
    }
   },
   "song-of-solomon-1977": {
@@ -7233,10 +7464,13 @@
    "g": "Fiction / Historical Fiction",
    "sum": "Searching Michigan and the rural South for rumored family gold, pampered young Milkman Dead discovers the true hidden lineage of flight and survival behind his name.",
    "img": "b9317262",
-   "ids": {},
+   "ids": {
+    "gr": "11334"
+   },
    "s": {
     "amz": [4.6, 6187, "2026-11-24"],
-    "aud": [4.7, 2076, "2026-11-24"]
+    "aud": [4.7, 2076, "2026-11-24"],
+    "gr": [4.17, 138031, "2026-12-14"]
    }
   },
   "the-silmarillion-1977": {
@@ -7246,10 +7480,13 @@
    "g": "Fantasy",
    "sum": "Assembled from J.R.R. Tolkien's lifelong manuscripts, these mythic annals chronicle Middle-earth's creation, the stolen Silmarils and the ruin of ancient elven realms.",
    "img": "b14627042",
-   "ids": {},
+   "ids": {
+    "gr": "7332"
+   },
    "s": {
     "amz": [4.7, 24814, "2026-11-24"],
-    "aud": [4.7, 2824, "2026-11-24"]
+    "aud": [4.7, 2824, "2026-11-24"],
+    "gr": [4.05, 354458, "2026-12-14"]
    }
   },
   "the-selfish-gene-1976": {
@@ -7259,10 +7496,13 @@
    "g": "Science",
    "sum": "Richard Dawkins flips Darwinian evolution on its head, framing bodies and minds as survival machines steered by immortal, replicating genes.",
    "img": "b133936",
-   "ids": {},
+   "ids": {
+    "gr": "61535"
+   },
    "s": {
     "amz": [4.6, 9020, "2026-11-24"],
-    "aud": [4.4, 9057, "2026-11-24"]
+    "aud": [4.4, 9057, "2026-11-24"],
+    "gr": [4.16, 199456, "2026-12-14"]
    }
   },
   "roots-1976": {
@@ -7273,10 +7513,13 @@
    "sum": "Tracing his lineage back seven generations from Tennessee to eighteenth-century Gambia, Alex Haley follows abducted teen Kunta Kinte and his descendants through bondage and freedom.",
    "img": "b10027318",
    "aw": ["Pulitzer Prize 1977"],
-   "ids": {},
+   "ids": {
+    "gr": "546018"
+   },
    "s": {
     "amz": [4.8, 3917, "2026-11-24"],
-    "aud": [4.9, 501, "2026-11-24"]
+    "aud": [4.9, 501, "2026-11-24"],
+    "gr": [4.45, 167252, "2026-12-14"]
    }
   },
   "shogun-1975": {
@@ -7286,10 +7529,13 @@
    "g": "Historical Fiction / Adventure",
    "sum": "Shipwrecked off feudal Japan in 1600, English pilot John Blackthorne becomes a crucial pawn in Lord Toranaga's deadly chess match for the title of Shogun.",
    "img": "b2394441",
-   "ids": {},
+   "ids": {
+    "gr": "52382796"
+   },
    "s": {
     "amz": [4.7, 27941, "2026-11-24"],
-    "aud": [4.7, 2112, "2026-11-24"]
+    "aud": [4.7, 2112, "2026-11-24"],
+    "gr": [4.41, 223723, "2026-12-14"]
    }
   },
   "salem-s-lot-1975": {
@@ -7299,10 +7545,13 @@
    "g": "Horror / Thriller",
    "sum": "Returning home to small-town Jerusalem's Lot, Maine to write about its abandoned hilltop mansion, novelist Ben Mears watches residents quietly disappear night after night.",
    "img": "b14654118",
-   "ids": {},
+   "ids": {
+    "gr": "11590"
+   },
    "s": {
     "amz": [4.6, 30061, "2026-11-24"],
-    "aud": [4.6, 28987, "2026-11-24"]
+    "aud": [4.6, 28987, "2026-11-24"],
+    "gr": [4.1, 698915, "2026-12-14"]
    }
   },
   "carrie-1974": {
@@ -7312,10 +7561,13 @@
    "g": "Horror / Thriller",
    "sum": "Endlessly tormented by cruel classmates and her fanatical mother in a Maine town, shy teenager Carrie White discovers her telekinetic wrath on prom night.",
    "img": "b9256043",
-   "ids": {},
+   "ids": {
+    "gr": "10592"
+   },
    "s": {
     "amz": [4.5, 20886, "2026-11-24"],
-    "aud": [4.6, 9074, "2026-11-24"]
+    "aud": [4.6, 9074, "2026-11-24"],
+    "gr": [3.99, 912809, "2026-12-14"]
    }
   },
   "gravity-s-rainbow-1973": {
@@ -7326,10 +7578,13 @@
    "sum": "Across late-WWII London and Occupied Europe, Allied scientists realize American lieutenant Tyrone Slothrop's trysts inexplicably precede V-2 rocket strikes.",
    "img": "b97894",
    "aw": ["National Book Award 1974"],
-   "ids": {},
+   "ids": {
+    "gr": "415"
+   },
    "s": {
     "amz": [4.2, 2498, "2026-11-24"],
-    "aud": [4.1, 1205, "2026-11-24"]
+    "aud": [4.1, 1205, "2026-11-24"],
+    "gr": [4.02, 50923, "2026-12-14"]
    }
   },
   "watership-down-1972": {
@@ -7339,10 +7594,13 @@
    "g": "Fantasy / Fiction",
    "sum": "Sensing doom over their English countryside warren, quiet prophet Fiver and brave brother Hazel lead a scrappy band of rabbits on a perilous search for a new home.",
    "img": "b418890",
-   "ids": {},
+   "ids": {
+    "gr": "76620"
+   },
    "s": {
     "amz": [4.7, 13124, "2026-11-24"],
-    "aud": [4.8, 5820, "2026-11-24"]
+    "aud": [4.8, 5820, "2026-11-24"],
+    "gr": [4.1, 518598, "2026-12-14"]
    }
   },
   "invisible-cities-1972": {
@@ -7352,10 +7610,13 @@
    "g": "Fiction / Fantasy",
    "sum": "Seated inside an imperial garden at dusk, Venetian traveler Marco Polo conjures fifty-five fantastical imaginary cities to aging emperor Kublai Khan.",
    "img": "b963147",
-   "ids": {},
+   "ids": {
+    "gr": "9809"
+   },
    "s": {
     "amz": [4.3, 2801, "2026-11-24"],
-    "aud": [4.1, 47, "2026-11-24"]
+    "aud": [4.1, 47, "2026-11-24"],
+    "gr": [4.09, 104399, "2026-12-14"]
    }
   },
   "fear-and-loathing-in-las-vegas-1971": {
@@ -7365,10 +7626,13 @@
    "g": "Fiction / Memoir",
    "sum": "Armed with a convertible full of contraband on an ostensible motorcycle-race assignment, Raoul Duke and his attorney chase the wreckage of the American Dream in 1971 Vegas.",
    "img": "b13396",
-   "ids": {},
+   "ids": {
+    "gr": "7745"
+   },
    "s": {
     "amz": [4.5, 11836, "2026-11-24"],
-    "aud": [4.4, 5497, "2026-11-24"]
+    "aud": [4.4, 5497, "2026-11-24"],
+    "gr": [4.06, 391966, "2026-12-14"]
    }
   },
   "the-lathe-of-heaven-1971": {
@@ -7378,10 +7642,13 @@
    "g": "Science Fiction",
    "sum": "In a rainy 2002 Portland, mild draftsman George Orr learns his dreams literally rewrite reality—and an ambitious psychiatrist tries hijacking that power.",
    "img": "b26458",
-   "ids": {},
+   "ids": {
+    "gr": "59924"
+   },
    "s": {
     "amz": [4.4, 8773, "2026-11-24"],
-    "aud": [4.4, 3168, "2026-11-24"]
+    "aud": [4.4, 3168, "2026-11-24"],
+    "gr": [4.12, 98691, "2026-12-14"]
    }
   },
   "the-bluest-eye-1970": {
@@ -7391,10 +7658,13 @@
    "g": "Historical Fiction / Fiction",
    "sum": "In 1941 Ohio, eleven-year-old Pecola Breedlove prays fiercely for blue eyes, convinced beauty alone can shield her from poverty, violence and self-hatred.",
    "img": "b15152696",
-   "ids": {},
+   "ids": {
+    "gr": "11337"
+   },
    "s": {
     "amz": [4.5, 19041, "2026-11-24"],
-    "aud": [4.6, 5978, "2026-11-24"]
+    "aud": [4.6, 5978, "2026-11-24"],
+    "gr": [4.14, 335263, "2026-12-14"]
    }
   },
   "deliverance-1970": {
@@ -7404,10 +7674,13 @@
    "g": "Thriller / Adventure",
    "sum": "Seeking one last wild weekend canoeing a Georgia river before a dam floods the valley forever, four suburban Atlanta men encounter brutal survival terror downstream.",
    "img": "b4382581",
-   "ids": {},
+   "ids": {
+    "gr": "592657"
+   },
    "s": {
     "amz": [4.4, 1635, "2026-11-24"],
-    "aud": [4.4, 5288, "2026-11-24"]
+    "aud": [4.4, 5288, "2026-11-24"],
+    "gr": [3.89, 34610, "2026-12-14"]
    }
   },
   "sophie-s-choice-1979": {
@@ -7418,10 +7691,13 @@
    "sum": "Moving into a pink Brooklyn boarding house in 1947 to write his first novel, young Southerner Stingo is drawn into the turbulent romance and dark Auschwitz secret of Polish survivor Sophie Zawistowska.",
    "img": "b6616199",
    "aw": ["National Book Award 1980"],
-   "ids": {},
+   "ids": {
+    "gr": "228560"
+   },
    "s": {
     "amz": [4.2, 3639, "2026-11-24"],
-    "aud": [3.9, 275, "2026-11-24"]
+    "aud": [3.9, 275, "2026-11-24"],
+    "gr": [4.16, 96046, "2026-12-14"]
    }
   },
   "tinker-tailor-soldier-spy-1974": {
@@ -7431,10 +7707,13 @@
    "g": "Thriller / Mystery",
    "sum": "Forced back out of quiet retirement after a disastrous Budapest operation, veteran British spymaster George Smiley hunts a Soviet mole sitting near the very top of the Circus.",
    "img": "b7021556",
-   "ids": {},
+   "ids": {
+    "gr": "10073506"
+   },
    "s": {
     "amz": [4.4, 15198, "2026-11-24"],
-    "aud": [4.5, 242, "2026-11-24"]
+    "aud": [4.5, 242, "2026-11-24"],
+    "gr": [4.06, 112541, "2026-12-14"]
    }
   },
   "breakfast-of-champions-1973": {
@@ -7444,10 +7723,13 @@
    "g": "Fiction / Science Fiction",
    "sum": "Unaware that struggling sci-fi hack Kilgore Trout's trashy paperback will untether him completely, Pontiac dealer Dwayne Hoover barrels toward a surreal Midwestern collision.",
    "img": "b280213",
-   "ids": {},
+   "ids": {
+    "gr": "4980"
+   },
    "s": {
     "amz": [4.3, 7600, "2026-11-24"],
-    "aud": [4.3, 4548, "2026-11-24"]
+    "aud": [4.3, 4548, "2026-11-24"],
+    "gr": [4.06, 288407, "2026-12-14"]
    }
   },
   "the-48-laws-of-power-1998": {
@@ -7457,11 +7739,14 @@
    "g": "Business / Philosophy",
    "sum": "Synthesizing three millennia of court intrigue, statecraft and psychological strategy, Robert Greene distills forty-eight amoral rules for acquiring and defending power.",
    "img": "b6424160",
-   "cw": 279,
-   "ids": {},
+   "cw": 282,
+   "ids": {
+    "gr": "1303"
+   },
    "s": {
     "amz": [4.7, 90791, "2026-11-24"],
-    "aud": [4.6, 26419, "2026-11-24"]
+    "aud": [4.6, 26419, "2026-11-24"],
+    "gr": [4.07, 250699, "2026-12-14"]
    }
   },
   "the-power-of-now-1997": {
@@ -7472,10 +7757,13 @@
    "sum": "Eckhart Tolle outlines how stepping outside compulsive mental chatter into anchored present-moment awareness quiets anxiety and reshapes everyday life.",
    "img": "b551262",
    "cw": 151,
-   "ids": {},
+   "ids": {
+    "gr": "6708"
+   },
    "s": {
     "amz": [4.7, 55087, "2026-11-24"],
-    "aud": [4.7, 41429, "2026-11-24"]
+    "aud": [4.7, 41429, "2026-11-24"],
+    "gr": [4.15, 481539, "2026-12-14"]
    }
   },
   "alexander-hamilton-2004": {
@@ -7486,10 +7774,13 @@
    "sum": "Tracing Alexander Hamilton from impoverished Caribbean orphan to Treasury architect and fatal duelist, Ron Chernow delivers the sprawling portrait that inspired the hit Broadway musical.",
    "img": "b8261375",
    "cw": 77,
-   "ids": {},
+   "ids": {
+    "gr": "16130"
+   },
    "s": {
     "amz": [4.7, 32951, "2026-11-24"],
-    "aud": [4.8, 25265, "2026-11-24"]
+    "aud": [4.8, 25265, "2026-11-24"],
+    "gr": [4.22, 211151, "2026-12-14"]
    }
   },
   "ready-player-one-2011": {
@@ -7500,10 +7791,13 @@
    "sum": "Inside a bleak 2045 where humanity escapes into virtual universe the OASIS, teenage gunter Wade Watts races ruthless corporate players through 1980s pop trivia for control of its founder's fortune.",
    "img": "b8737626",
    "cw": 59,
-   "ids": {},
+   "ids": {
+    "gr": "9969571"
+   },
    "s": {
     "amz": [4.6, 155849, "2026-11-24"],
-    "aud": [4.8, 262139, "2026-11-24"]
+    "aud": [4.8, 262139, "2026-11-24"],
+    "gr": [4.22, 1358600, "2026-12-14"]
    }
   },
   "the-daily-stoic-2016": {
@@ -7513,11 +7807,14 @@
    "g": "Philosophy / Personal Development",
    "sum": "Pairing freshly translated lines from Marcus Aurelius, Seneca and Epictetus with brief daily reflections, Ryan Holiday builds a year-long Stoic discipline handbook.",
    "img": "b13098570",
-   "cw": 303,
-   "ids": {},
+   "cw": 306,
+   "ids": {
+    "gr": "29093292"
+   },
    "s": {
     "amz": [4.8, 15295, "2026-11-24"],
-    "aud": [5, 3, "2026-11-24"]
+    "aud": [5, 3, "2026-11-24"],
+    "gr": [4.36, 56092, "2026-12-14"]
    }
   },
   "friends-lovers-and-the-big-terrible-thing-2022": {
@@ -7529,10 +7826,13 @@
    "img": "b13133707",
    "aw": ["Goodreads Choice: Memoir 2022"],
    "cw": 50,
-   "ids": {},
+   "ids": {
+    "gr": "59641216"
+   },
    "s": {
     "amz": [4.5, 64303, "2026-11-24"],
-    "aud": [4.7, 34452, "2026-11-24"]
+    "aud": [4.7, 34452, "2026-11-24"],
+    "gr": [3.95, 437717, "2026-12-14"]
    }
   },
   "1929-2025": {
@@ -7543,10 +7843,13 @@
    "sum": "Reconstructing the euphoria, backroom leverage and frantic October collapse of Wall Street's 1929 crash, Andrew Ross Sorkin reveals how modern finance's sharpest boom-and-bust instincts were born.",
    "img": "b15161980",
    "cw": 44,
-   "ids": {},
+   "ids": {
+    "gr": "211179569"
+   },
    "s": {
     "amz": [4.6, 12155, "2026-11-24"],
-    "aud": [4.6, 3597, "2026-11-24"]
+    "aud": [4.6, 3597, "2026-11-24"],
+    "gr": [4.14, 39379, "2026-12-14"]
    }
   },
   "strangers-2026": {
@@ -7556,12 +7859,15 @@
    "g": "Memoir",
    "sum": "After discovering a secret double life inside her seemingly serene thirty-year marriage, Belle Burden traces her family's quiet history and the sharp reinvention that follows betrayal.",
    "img": "b15165045",
-   "aw": ["Goodreads Choice: Memoir 2026 (nominee)"],
-   "cw": 44,
-   "ids": {},
+   "aw": ["Goodreads Choice: Memoir 2026", "Goodreads Choice: Audiobook 2026 (nominee)", "Barnes & Noble Book of the Year 2026 (nominee)"],
+   "cw": 47,
+   "ids": {
+    "gr": "231108670"
+   },
    "s": {
     "amz": [4.4, 70449, "2026-11-24"],
-    "aud": [4.6, 9448, "2026-11-24"]
+    "aud": [4.6, 9448, "2026-11-24"],
+    "gr": [4.02, 422978, "2026-12-14"]
    }
   },
   "nobody-s-girl-2025": {
@@ -7571,11 +7877,15 @@
    "g": "Memoir / True Crime",
    "sum": "Completed before her death, Virginia Roberts Giuffre recounts her teenage trafficking at the hands of Jeffrey Epstein and Ghislaine Maxwell and the long fight to be believed.",
    "img": "b15134796",
+   "aw": ["British Book Awards: Book of the Year 2026"],
    "cw": 39,
-   "ids": {},
+   "ids": {
+    "gr": "193388653"
+   },
    "s": {
     "amz": [4.7, 34487, "2026-11-24"],
-    "aud": [4.8, 9197, "2026-11-24"]
+    "aud": [4.8, 9197, "2026-11-24"],
+    "gr": [4.48, 140438, "2026-12-14"]
    }
   },
   "the-testaments-2019": {
@@ -7584,40 +7894,52 @@
    "img": "b12366815",
    "aw": ["Booker Prize 2019"],
    "cw": 10,
-   "ids": {},
+   "ids": {
+    "gr": "42975172"
+   },
    "s": {
     "amz": [4.6, 52498, "2026-11-24"],
-    "aud": [4.7, 26142, "2026-11-24"]
+    "aud": [4.7, 26142, "2026-11-24"],
+    "gr": [4.2, 473984, "2026-12-14"]
    }
   },
   "wool-2012": {
    "t": "Wool",
    "y": 2012,
    "img": "b14369537",
-   "ids": {},
+   "ids": {
+    "gr": "12287209"
+   },
    "s": {
     "amz": [4.6, 53876, "2026-11-24"],
-    "aud": [4.7, 6794, "2026-11-24"]
+    "aud": [4.7, 6794, "2026-11-24"],
+    "gr": [4.14, 117835, "2026-12-14"]
    }
   },
   "shift-2013": {
    "t": "Shift",
    "y": 2013,
    "img": "b11712987",
-   "ids": {},
+   "ids": {
+    "gr": "17306293"
+   },
    "s": {
     "amz": [4.5, 29330, "2026-11-24"],
-    "aud": [4.6, 3939, "2026-11-24"]
+    "aud": [4.6, 3939, "2026-11-24"],
+    "gr": [4.12, 174844, "2026-12-14"]
    }
   },
   "dust-2013": {
    "t": "Dust",
    "y": 2013,
    "img": "b10054840",
-   "ids": {},
+   "ids": {
+    "gr": "18866705"
+   },
    "s": {
     "amz": [4.6, 29955, "2026-11-24"],
-    "aud": [4.7, 3807, "2026-11-24"]
+    "aud": [4.7, 3807, "2026-11-24"],
+    "gr": [4.22, 156008, "2026-12-14"]
    }
   },
   "parable-of-the-sower-1993": {
@@ -7625,10 +7947,13 @@
    "y": 1993,
    "img": "b10466266",
    "cw": 1,
-   "ids": {},
+   "ids": {
+    "gr": "52397"
+   },
    "s": {
     "amz": [4.5, 24093, "2026-11-24"],
-    "aud": [4.7, 15137, "2026-11-24"]
+    "aud": [4.7, 15137, "2026-11-24"],
+    "gr": [4.18, 307278, "2026-12-14"]
    }
   },
   "parable-of-the-talents-1998": {
@@ -7636,200 +7961,260 @@
    "y": 1998,
    "img": "b12384358",
    "aw": ["Nebula Award 1999"],
-   "ids": {},
+   "ids": {
+    "gr": "60932"
+   },
    "s": {
     "amz": [4.6, 11235, "2026-11-24"],
-    "aud": [4.7, 6344, "2026-11-24"]
+    "aud": [4.7, 6344, "2026-11-24"],
+    "gr": [4.32, 96197, "2026-12-14"]
    }
   },
   "the-maze-runner-2009": {
    "t": "The Maze Runner",
    "y": 2009,
    "img": "b10464801",
-   "ids": {},
+   "ids": {
+    "gr": "6186357"
+   },
    "s": {
     "amz": [4.4, 46885, "2026-11-24"],
-    "aud": [4.3, 17634, "2026-11-24"]
+    "aud": [4.3, 17634, "2026-11-24"],
+    "gr": [4.06, 1766831, "2026-12-14"]
    }
   },
   "the-scorch-trials-2010": {
    "t": "The Scorch Trials",
    "y": 2010,
    "img": "b6636110",
-   "ids": {},
+   "ids": {
+    "gr": "7631105"
+   },
    "s": {
     "amz": [4.4, 32069, "2026-11-24"],
-    "aud": [4.4, 11526, "2026-11-24"]
+    "aud": [4.4, 11526, "2026-11-24"],
+    "gr": [3.9, 673574, "2026-12-14"]
    }
   },
   "the-death-cure-2011": {
    "t": "The Death Cure",
    "y": 2011,
    "img": "b6935538",
-   "ids": {},
+   "ids": {
+    "gr": "7864437"
+   },
    "s": {
     "amz": [4.4, 32136, "2026-11-24"],
-    "aud": [4.3, 10223, "2026-11-24"]
+    "aud": [4.3, 10223, "2026-11-24"],
+    "gr": [3.79, 521285, "2026-12-14"]
    }
   },
   "divergent-2011": {
    "t": "Divergent",
    "y": 2011,
    "img": "b13274634",
-   "ids": {},
+   "ids": {
+    "gr": "13335037"
+   },
    "s": {
     "amz": [4.5, 63497, "2026-11-24"],
-    "aud": [4.4, 38474, "2026-11-24"]
+    "aud": [4.4, 38474, "2026-11-24"],
+    "gr": [4.13, 4521749, "2026-12-14"]
    }
   },
   "insurgent-2012": {
    "t": "Insurgent",
    "y": 2012,
    "img": "b7083755",
-   "ids": {},
+   "ids": {
+    "gr": "11735983"
+   },
    "s": {
     "amz": [4.5, 60823, "2026-11-24"],
-    "aud": [4.3, 26010, "2026-11-24"]
+    "aud": [4.3, 26010, "2026-11-24"],
+    "gr": [3.96, 1667631, "2026-12-14"]
    }
   },
   "allegiant-2013": {
    "t": "Allegiant",
    "y": 2013,
    "img": "b7276393",
-   "ids": {},
+   "ids": {
+    "gr": "18710190"
+   },
    "s": {
     "amz": [4, 68001, "2026-11-24"],
-    "aud": [4.1, 21295, "2026-11-24"]
+    "aud": [4.1, 21295, "2026-11-24"],
+    "gr": [3.6, 1174491, "2026-12-14"]
    }
   },
   "the-passage-2010": {
    "t": "The Passage",
    "y": 2010,
    "img": "b8261369",
-   "ids": {},
+   "ids": {
+    "gr": "6690798"
+   },
    "s": {
     "amz": [4.4, 20866, "2026-11-24"],
-    "aud": [4.3, 20948, "2026-11-24"]
+    "aud": [4.3, 20948, "2026-11-24"],
+    "gr": [4.05, 228463, "2026-12-14"]
    }
   },
   "the-twelve-2012": {
    "t": "The Twelve",
    "y": 2012,
    "img": "b12884497",
-   "ids": {},
+   "ids": {
+    "gr": "13281368"
+   },
    "s": {
     "amz": [4.4, 16002, "2026-11-24"],
-    "aud": [4.5, 11607, "2026-11-24"]
+    "aud": [4.5, 11607, "2026-11-24"],
+    "gr": [4.04, 108973, "2026-12-14"]
    }
   },
   "the-city-of-mirrors-2016": {
    "t": "The City of Mirrors",
    "y": 2016,
    "img": "b12884475",
-   "ids": {},
+   "ids": {
+    "gr": "26891429"
+   },
    "s": {
     "amz": [4.6, 22294, "2026-11-24"],
-    "aud": [4.6, 10304, "2026-11-24"]
+    "aud": [4.6, 10304, "2026-11-24"],
+    "gr": [4.22, 63626, "2026-12-14"]
    }
   },
   "unwind-2007": {
    "t": "Unwind",
    "y": 2007,
    "img": "b2787713",
-   "ids": {},
+   "ids": {
+    "gr": "764347"
+   },
    "s": {
     "amz": [4.5, 8270, "2026-11-24"],
-    "aud": [4.7, 1643, "2026-11-24"]
+    "aud": [4.7, 1643, "2026-11-24"],
+    "gr": [4.17, 257478, "2026-12-14"]
    }
   },
   "unwholly-2012": {
    "t": "Unwholly",
    "y": 2012,
    "img": "b7272957",
-   "ids": {},
+   "ids": {
+    "gr": "13545075"
+   },
    "s": {
     "amz": [4.6, 3781, "2026-11-24"],
-    "aud": [4.6, 2653, "2026-11-24"]
+    "aud": [4.6, 2653, "2026-11-24"],
+    "gr": [4.24, 70141, "2026-12-14"]
    }
   },
   "unsouled-2013": {
    "t": "Unsouled",
    "y": 2013,
    "img": "b7773110",
-   "ids": {},
+   "ids": {
+    "gr": "12792658"
+   },
    "s": {
     "amz": [4.6, 2719, "2026-11-24"],
-    "aud": [4.7, 2053, "2026-11-24"]
+    "aud": [4.7, 2053, "2026-11-24"],
+    "gr": [4.22, 42933, "2026-12-14"]
    }
   },
   "undivided-2014": {
    "t": "Undivided",
    "y": 2014,
    "img": "b8199918",
-   "ids": {},
+   "ids": {
+    "gr": "17950614"
+   },
    "s": {
     "amz": [4.8, 3346, "2026-11-24"],
-    "aud": [4.8, 2014, "2026-11-24"]
+    "aud": [4.8, 2014, "2026-11-24"],
+    "gr": [4.45, 33975, "2026-12-14"]
    }
   },
   "legend-2011": {
    "t": "Legend",
    "y": 2011,
    "img": "b7268930",
-   "ids": {},
+   "ids": {
+    "gr": "29863662"
+   },
    "s": {
     "amz": [4.5, 14861, "2026-11-24"],
-    "aud": [4.4, 5532, "2026-11-24"]
+    "aud": [4.4, 5532, "2026-11-24"],
+    "gr": [4.15, 577793, "2026-12-14"]
    }
   },
   "prodigy-2013": {
    "t": "Prodigy",
    "y": 2013,
    "img": "b9257778",
-   "ids": {},
+   "ids": {
+    "gr": "16287469"
+   },
    "s": {
     "amz": [4.6, 9509, "2026-11-24"],
-    "aud": [4.5, 3055, "2026-11-24"]
+    "aud": [4.5, 3055, "2026-11-24"],
+    "gr": [4.21, 288818, "2026-12-14"]
    }
   },
   "champion-2013": {
    "t": "Champion",
    "y": 2013,
    "img": "b8371540",
-   "ids": {},
+   "ids": {
+    "gr": "18291576"
+   },
    "s": {
     "amz": [4.6, 10109, "2026-11-24"],
-    "aud": [4.5, 2665, "2026-11-24"]
+    "aud": [4.5, 2665, "2026-11-24"],
+    "gr": [4.3, 239535, "2026-12-14"]
    }
   },
   "oryx-and-crake-2003": {
    "t": "Oryx and Crake",
    "y": 2003,
    "img": "b12507658",
-   "ids": {},
+   "ids": {
+    "gr": "46756"
+   },
    "s": {
     "amz": [4.3, 14317, "2026-11-24"],
-    "aud": [4.3, 8891, "2026-11-24"]
+    "aud": [4.3, 8891, "2026-11-24"],
+    "gr": [4, 297623, "2026-12-14"]
    }
   },
   "the-year-of-the-flood-2009": {
    "t": "The Year of the Flood",
    "y": 2009,
    "img": "b12816870",
-   "ids": {},
+   "ids": {
+    "gr": "6080337"
+   },
    "s": {
     "amz": [4.4, 8398, "2026-11-24"],
-    "aud": [4.4, 4871, "2026-11-24"]
+    "aud": [4.4, 4871, "2026-11-24"],
+    "gr": [4.07, 136916, "2026-12-14"]
    }
   },
   "maddaddam-2013": {
    "t": "MaddAddam",
    "y": 2013,
    "img": "b9164869",
-   "ids": {},
+   "ids": {
+    "gr": "17262203"
+   },
    "s": {
     "amz": [4.4, 8763, "2026-11-24"],
-    "aud": [4.5, 4025, "2026-11-24"]
+    "aud": [4.5, 4025, "2026-11-24"],
+    "gr": [4.03, 85448, "2026-12-14"]
    }
   },
   "the-knife-of-never-letting-go-2008": {
@@ -7876,10 +8261,13 @@
    "y": 2015,
    "img": "b8133598",
    "aw": ["Hugo Award 2016"],
-   "ids": {},
+   "ids": {
+    "gr": "19161852"
+   },
    "s": {
     "amz": [4.5, 43198, "2026-11-24"],
-    "aud": [4.4, 27404, "2026-11-24"]
+    "aud": [4.4, 27404, "2026-11-24"],
+    "gr": [4.28, 360582, "2026-12-14"]
    }
   },
   "the-obelisk-gate-2016": {
@@ -7887,10 +8275,13 @@
    "y": 2016,
    "img": "b8138324",
    "aw": ["Hugo Award 2017"],
-   "ids": {},
+   "ids": {
+    "gr": "26228034"
+   },
    "s": {
     "amz": [4.6, 27999, "2026-11-24"],
-    "aud": [4.6, 15445, "2026-11-24"]
+    "aud": [4.6, 15445, "2026-11-24"],
+    "gr": [4.28, 210457, "2026-12-14"]
    }
   },
   "the-stone-sky-2017": {
@@ -7898,10 +8289,13 @@
    "y": 2017,
    "img": "b8191910",
    "aw": ["Hugo Award 2018", "Nebula Award 2018"],
-   "ids": {},
+   "ids": {
+    "gr": "31817749"
+   },
    "s": {
     "amz": [4.6, 21740, "2026-11-24"],
-    "aud": [4.6, 13778, "2026-11-24"]
+    "aud": [4.6, 13778, "2026-11-24"],
+    "gr": [4.32, 179505, "2026-12-14"]
    }
   },
   "station-eleven-2014": {
@@ -7912,10 +8306,13 @@
    "sum": "Twenty years after a flu pandemic collapses modern civilization, a traveling symphony performs Shakespeare across Great Lakes settlements linked to a forgotten comic book.",
    "img": "b7369961",
    "aw": ["Arthur C. Clarke Award 2015"],
-   "ids": {},
+   "ids": {
+    "gr": "20170404"
+   },
    "s": {
     "amz": [4.3, 74028, "2026-11-24"],
-    "aud": [4.3, 14702, "2026-11-24"]
+    "aud": [4.3, 14702, "2026-11-24"],
+    "gr": [4.06, 660364, "2026-12-14"]
    }
   },
   "never-let-me-go-2005": {
@@ -7925,10 +8322,13 @@
    "g": "Dystopian / Literary Fiction",
    "sum": "Looking back on their idyllic English boarding school, Kathy H. and her closest friends gradually confront the purpose for which they were raised.",
    "img": "b1047334",
-   "ids": {},
+   "ids": {
+    "gr": "6334"
+   },
    "s": {
     "amz": [4.1, 44474, "2026-11-24"],
-    "aud": [4, 11242, "2026-11-24"]
+    "aud": [4, 11242, "2026-11-24"],
+    "gr": [3.85, 933211, "2026-12-14"]
    }
   },
   "swan-song-1987": {
@@ -7939,10 +8339,13 @@
    "sum": "After nuclear war turns America into an ash-choked wasteland, scattered survivors gravitate toward either a young girl with a gift for renewal or a ruthless shapeshifter.",
    "img": "b1405021",
    "aw": ["Bram Stoker Award 1987"],
-   "ids": {},
+   "ids": {
+    "gr": "11557"
+   },
    "s": {
     "amz": [4.6, 15159, "2026-11-24"],
-    "aud": [4.5, 14097, "2026-11-24"]
+    "aud": [4.5, 14097, "2026-11-24"],
+    "gr": [4.3, 80022, "2026-12-14"]
    }
   },
   "battle-royale-1999": {
@@ -7952,10 +8355,13 @@
    "g": "Dystopian / Thriller",
    "sum": "Under an authoritarian Japanese government, a junior high class is abducted to an isolated island and ordered to fight until only one student remains alive.",
    "img": "b813816",
-   "ids": {},
+   "ids": {
+    "gr": "57891"
+   },
    "s": {
     "amz": [4.8, 1238, "2026-11-24"],
-    "aud": [4.4, 1526, "2026-11-24"]
+    "aud": [4.4, 1526, "2026-11-24"],
+    "gr": [4.26, 89992, "2026-12-14"]
    }
   },
   "the-dog-stars-2012": {
@@ -7965,10 +8371,13 @@
    "g": "Post-Apocalyptic / Dystopian",
    "sum": "Nine years after a flu pandemic empties the Colorado Front Range, a pilot and his dog fly out of a fortified hangar after catching an unexplained radio transmission.",
    "img": "b8226289",
-   "ids": {},
+   "ids": {
+    "gr": "13330761"
+   },
    "s": {
     "amz": [4.4, 15121, "2026-11-24"],
-    "aud": [4.3, 5640, "2026-11-24"]
+    "aud": [4.3, 5640, "2026-11-24"],
+    "gr": [3.91, 97129, "2026-12-14"]
    }
   },
   "the-long-walk-1979": {
@@ -7978,10 +8387,13 @@
    "g": "Dystopian / Horror",
    "sum": "In a brutal near-future America, one hundred teenage boys enter an annual televised walking contest where slowing below four miles an hour means instant execution.",
    "img": "b14653609",
-   "ids": {},
+   "ids": {
+    "gr": "9014"
+   },
    "s": {
     "amz": [4.2, 23216, "2026-11-24"],
-    "aud": [4.2, 11175, "2026-11-24"]
+    "aud": [4.2, 11175, "2026-11-24"],
+    "gr": [3.97, 321488, "2026-12-14"]
    }
   },
   "the-running-man-1982": {
@@ -7991,10 +8403,13 @@
    "g": "Dystopian / Thriller",
    "sum": "Desperate to pay for his daughter’s medicine in a polluted police state, Ben Richards enters a lethal televised manhunt where every citizen is paid to turn him in.",
    "img": "b14651762",
-   "ids": {},
+   "ids": {
+    "gr": "11607"
+   },
    "s": {
     "amz": [4.4, 7899, "2026-11-24"],
-    "aud": [4.4, 4447, "2026-11-24"]
+    "aud": [4.4, 4447, "2026-11-24"],
+    "gr": [3.87, 184455, "2026-12-14"]
    }
   },
   "the-girl-with-all-the-gifts-2014": {
@@ -8004,10 +8419,13 @@
    "g": "Post-Apocalyptic / Dystopian",
    "sum": "Held inside a heavily guarded military bunker after a fungal plague turns most humans into flesh-eaters, a polite young girl becomes central to a scientist’s search for a cure.",
    "img": "b15204549",
-   "ids": {},
+   "ids": {
+    "gr": "17235026"
+   },
    "s": {
     "amz": [4.3, 32893, "2026-11-24"],
-    "aud": [4.4, 39825, "2026-11-24"]
+    "aud": [4.4, 39825, "2026-11-24"],
+    "gr": [3.95, 252580, "2026-12-14"]
    }
   },
   "i-who-have-never-known-men-1995": {
@@ -8017,10 +8435,13 @@
    "g": "Dystopian / Fiction",
    "sum": "Locked in an underground bunker beneath silent guards without knowing why, thirty-nine women and a younger girl emerge into an empty plain and search for answers.",
    "img": "b7487522",
-   "ids": {},
+   "ids": {
+    "gr": "60811826"
+   },
    "s": {
     "amz": [4, 23406, "2026-11-24"],
-    "aud": [4.3, 2921, "2026-11-24"]
+    "aud": [4.3, 2921, "2026-11-24"],
+    "gr": [4.02, 780043, "2026-12-14"]
    }
   },
   "one-second-after-2009": {
@@ -8030,10 +8451,13 @@
    "g": "Post-Apocalyptic / Dystopian",
    "sum": "When high-altitude electromagnetic pulses fry the American power grid in an instant, a former army officer fights to keep his small North Carolina mountain town alive.",
    "img": "b6457468",
-   "ids": {},
+   "ids": {
+    "gr": "4922079"
+   },
    "s": {
     "amz": [4.5, 31136, "2026-11-24"],
-    "aud": [4.5, 30490, "2026-11-24"]
+    "aud": [4.5, 30490, "2026-11-24"],
+    "gr": [3.98, 80349, "2026-12-14"]
    }
   },
   "klara-and-the-sun-2021": {
@@ -8043,10 +8467,13 @@
    "g": "Dystopian / Science Fiction",
    "sum": "Waiting in a shop window, an observant solar-powered Artificial Friend is chosen by a frail teenager and watches closely as a family’s hopes hinge on genetic engineering.",
    "img": "b10648686",
-   "ids": {},
+   "ids": {
+    "gr": "54120408"
+   },
    "s": {
     "amz": [4.2, 59775, "2026-11-24"],
-    "aud": [4.2, 11042, "2026-11-24"]
+    "aud": [4.2, 11042, "2026-11-24"],
+    "gr": [3.73, 508434, "2026-12-14"]
    }
   },
   "the-memory-police-1994": {
@@ -8056,10 +8483,13 @@
    "g": "Dystopian / Fiction",
    "sum": "On an unnamed island where objects, birds, and photographs vanish from collective memory one by one, a novelist hides her editor in a secret room under the floorboards.",
    "img": "b15223719",
-   "ids": {},
+   "ids": {
+    "gr": "37004370"
+   },
    "s": {
     "amz": [4, 10513, "2026-11-24"],
-    "aud": [3.9, 1138, "2026-11-24"]
+    "aud": [3.9, 1138, "2026-11-24"],
+    "gr": [3.67, 168743, "2026-12-14"]
    }
   },
   "tender-is-the-flesh-2017": {
@@ -8069,10 +8499,13 @@
    "g": "Dystopian / Horror",
    "sum": "After a virus renders animal meat lethal, society legalizes breeding humans for slaughter, leaving a processing-plant manager shaken when he receives a live specimen.",
    "img": "b8169547",
-   "ids": {},
+   "ids": {
+    "gr": "240139608"
+   },
    "s": {
     "amz": [4.1, 28118, "2026-11-24"],
-    "aud": [4.3, 5824, "2026-11-24"]
+    "aud": [4.3, 5824, "2026-11-24"],
+    "gr": [3.77, 514162, "2026-12-14"]
    }
   },
   "chain-gang-all-stars-2023": {
@@ -8082,10 +8515,13 @@
    "g": "Dystopian / Fiction",
    "sum": "In a privatized American prison system, death-row inmates fight in televised gladiatorial matches for a slim promise of freedom while protesters gather outside the arenas.",
    "img": "b15199344",
-   "ids": {},
+   "ids": {
+    "gr": "61190770"
+   },
    "s": {
     "amz": [4.2, 6828, "2026-11-24"],
-    "aud": [4.3, 1614, "2026-11-24"]
+    "aud": [4.3, 1614, "2026-11-24"],
+    "gr": [4.1, 110104, "2026-12-14"]
    }
   },
   "the-children-of-men-1992": {
@@ -8095,10 +8531,13 @@
    "g": "Dystopian / Thriller",
    "sum": "Quarter of a century after the entire human race has become infertile under an authoritarian English regime, an Oxford historian joins a small group sheltering a miracle.",
    "img": "b3218320",
-   "ids": {},
+   "ids": {
+    "gr": "41913"
+   },
    "s": {
     "amz": [4.1, 3876, "2026-11-24"],
-    "aud": [3.8, 573, "2026-11-24"]
+    "aud": [3.8, 573, "2026-11-24"],
+    "gr": [3.66, 54538, "2026-12-14"]
    }
   },
   "a-clockwork-orange-1962": {
@@ -8108,10 +8547,13 @@
    "g": "Classic Dystopian",
    "sum": "In a bleak near-future Britain ruled by youth gangs and state bureaucrats, fifteen-year-old Alex is subjected to an experimental conditioning therapy meant to erase free choice.",
    "img": "b14430663",
-   "ids": {},
+   "ids": {
+    "gr": "41817486"
+   },
    "s": {
     "amz": [4.4, 11249, "2026-11-24"],
-    "aud": [4.4, 3830, "2026-11-24"]
+    "aud": [4.4, 3830, "2026-11-24"],
+    "gr": [4, 799195, "2026-12-14"]
    }
   },
   "we-1924": {
@@ -8121,10 +8563,13 @@
    "g": "Classic Dystopian",
    "sum": "In a glass-walled totalitarian state where citizens are known by numbers and every hour is rationed, a chief rocket engineer begins keeping a secret diary.",
    "img": "b5484189",
-   "ids": {},
+   "ids": {
+    "gr": "76171"
+   },
    "s": {
     "amz": [4.1, 5244, "2026-11-24"],
-    "aud": [4, 1219, "2026-11-24"]
+    "aud": [4, 1219, "2026-11-24"],
+    "gr": [3.87, 122084, "2026-12-14"]
    }
   },
   "the-man-in-the-high-castle-1962": {
@@ -8135,10 +8580,13 @@
    "sum": "Fifteen years after the Axis powers won World War II and partitioned the United States, ordinary residents in the occupied West trade a banned novel imagining Allied victory.",
    "img": "b420452",
    "aw": ["Hugo Award 1963"],
-   "ids": {},
+   "ids": {
+    "gr": "216363"
+   },
    "s": {
     "amz": [3.7, 22848, "2026-11-24"],
-    "aud": [3.7, 130, "2026-11-24"]
+    "aud": [3.7, 130, "2026-11-24"],
+    "gr": [3.58, 247566, "2026-12-14"]
    }
   },
   "do-androids-dream-of-electric-sheep-1968": {
@@ -8148,10 +8596,13 @@
    "g": "Classic Dystopian / Sci-Fi",
    "sum": "On a radioactive Earth where real animals are prized status symbols, bounty hunter Rick Deckard tracks six escaped androids across San Francisco.",
    "img": "b207515",
-   "ids": {},
+   "ids": {
+    "gr": "36402034"
+   },
    "s": {
     "amz": [4.4, 25903, "2026-11-24"],
-    "aud": [4.3, 11193, "2026-11-24"]
+    "aud": [4.3, 11193, "2026-11-24"],
+    "gr": [4.09, 542655, "2026-12-14"]
    }
   },
   "a-canticle-for-leibowitz-1959": {
@@ -8162,10 +8613,13 @@
    "sum": "Across centuries following a nuclear holocaust, monks in a Utah desert abbey preserve scraps of pre-war science as civilization rises and risks repeating its fall.",
    "img": "b10221348",
    "aw": ["Hugo Award 1961"],
-   "ids": {},
+   "ids": {
+    "gr": "164154"
+   },
    "s": {
     "amz": [4.4, 5448, "2026-11-24"],
-    "aud": [4.1, 6030, "2026-11-24"]
+    "aud": [4.1, 6030, "2026-11-24"],
+    "gr": [3.99, 125534, "2026-12-14"]
    }
   },
   "i-am-legend-1954": {
@@ -8175,10 +8629,13 @@
    "g": "Classic Post-Apocalyptic / Horror",
    "sum": "Believing himself the sole human survivor of a pandemic that turned everyone else into nocturnal vampires, Robert Neville fortifies his suburban house and studies the plague.",
    "img": "b911109",
-   "ids": {},
+   "ids": {
+    "gr": "40940649"
+   },
    "s": {
     "amz": [4.3, 19616, "2026-11-24"],
-    "aud": [4.2, 15557, "2026-11-24"]
+    "aud": [4.2, 15557, "2026-11-24"],
+    "gr": [4.04, 163679, "2026-12-14"]
    }
   },
   "the-day-of-the-triffids-1951": {
@@ -8188,10 +8645,13 @@
    "g": "Classic Post-Apocalyptic",
    "sum": "Waking in a London hospital after a meteor shower blinds most of the population, Bill Masen contends with venomous walking plants that begin hunting survivors.",
    "img": "b535027",
-   "ids": {},
+   "ids": {
+    "gr": "530965"
+   },
    "s": {
     "amz": [4.4, 6965, "2026-11-24"],
-    "aud": [4.5, 361, "2026-11-24"]
+    "aud": [4.5, 361, "2026-11-24"],
+    "gr": [4, 121773, "2026-12-14"]
    }
   },
   "earth-abides-1949": {
@@ -8201,10 +8661,13 @@
    "g": "Classic Post-Apocalyptic",
    "sum": "Returning from the California mountains to find a fast-moving plague has emptied the cities, ecologist Isherwood Williams watches nature reclaim an unpeopled world.",
    "img": "b8310472",
-   "ids": {},
+   "ids": {
+    "gr": "93269"
+   },
    "s": {
     "amz": [4.3, 6253, "2026-11-24"],
-    "aud": [4.4, 604, "2026-11-24"]
+    "aud": [4.4, 604, "2026-11-24"],
+    "gr": [3.94, 35991, "2026-12-14"]
    }
   },
   "alas-babylon-1959": {
@@ -8214,10 +8677,1632 @@
    "g": "Classic Post-Apocalyptic",
    "sum": "Warned hours before a nuclear exchange devastates the United States, Randy Bragg pulls his neighbors together in a small central Florida town to survive without power or law.",
    "img": "b2540438",
-   "ids": {},
+   "ids": {
+    "gr": "38169"
+   },
    "s": {
     "amz": [4.6, 6893, "2026-11-24"],
-    "aud": [4.5, 13766, "2026-11-24"]
+    "aud": [4.5, 13766, "2026-11-24"],
+    "gr": [4.09, 49932, "2026-12-14"]
+   }
+  },
+  "the-night-we-met-2026": {
+   "t": "The Night We Met",
+   "y": 2026,
+   "by": "Abby Jimenez",
+   "g": "Romance",
+   "sum": "After a chance encounter changes both of their lives, two guarded strangers keep crossing paths over years of near-misses and second chances.",
+   "img": "b15205818",
+   "aw": ["Goodreads Choice: Romance 2026"],
+   "ids": {
+    "gr": "240048726"
+   },
+   "s": {
+    "gr": [3.94, 410094, "2026-12-14"],
+    "amz": [4.2, 46850, "2026-12-14"],
+    "aud": [4.7, 7148, "2026-12-14"]
+   }
+  },
+  "the-midnight-train-2026": {
+   "t": "The Midnight Train",
+   "y": 2026,
+   "by": "Matt Haig",
+   "g": "Fantasy",
+   "sum": "A woman boarder on a mysterious nocturnal train revisits the turning points of her life, discovering what it means to step back onto the platform.",
+   "img": "b6665494",
+   "aw": ["Goodreads Choice: Fantasy 2026"],
+   "ids": {
+    "gr": "242380266"
+   },
+   "s": {
+    "gr": [3.93, 117169, "2026-12-14"],
+    "amz": [4.3, 13531, "2026-12-14"],
+    "aud": [4.6, 1576, "2026-12-14"]
+   }
+  },
+  "kiss-slay-replay-2026": {
+   "t": "Kiss Slay Replay",
+   "y": 2026,
+   "by": "Rachel Harrison",
+   "g": "Horror",
+   "sum": "Trapped in a deadly time loop at an isolated horror-fan retreat, a sharp-tongued survivor has to outwit a masked killer before midnight resets.",
+   "img": "b15262339",
+   "aw": ["Goodreads Choice: Horror 2026"],
+   "ids": {
+    "gr": "234746583"
+   },
+   "s": {
+    "gr": [3.7, 30813, "2026-12-14"],
+    "amz": [3.9, 1283, "2026-12-14"],
+    "aud": [4, 311, "2026-12-14"]
+   }
+  },
+  "release-me-2026": {
+   "t": "Release Me",
+   "y": 2026,
+   "by": "Tahereh Mafi",
+   "g": "Young Adult / Fantasy",
+   "sum": "Ten years after the fall of the Reestablishment, old allies and hunted survivors face a new regime determined to weaponize unnatural gifts.",
+   "img": "b15234261",
+   "aw": ["Goodreads Choice: Young Adult Fantasy & Sci-Fi 2026"],
+   "ids": {
+    "gr": "237100512"
+   },
+   "s": {
+    "gr": [4.23, 41987, "2026-12-14"],
+    "amz": [4.5, 2417, "2026-12-14"],
+    "aud": [4.6, 139, "2026-12-14"]
+   }
+  },
+  "heartstopper-volume-six-2026": {
+   "t": "Heartstopper: Volume Six",
+   "y": 2026,
+   "by": "Alice Oseman",
+   "g": "Young Adult / Romance",
+   "sum": "As school draws to a close and university applications loom, Nick and Charlie navigate distance, adulthood, and the next chapter of their lives together.",
+   "img": "b9020805",
+   "aw": ["Goodreads Choice: Young Adult Fiction 2026"],
+   "ids": {
+    "gr": "239320055"
+   },
+   "s": {
+    "gr": [4.54, 48217, "2026-12-14"],
+    "amz": [4.8, 29639, "2026-12-14"]
+   }
+  },
+  "london-falling-2026": {
+   "t": "London Falling",
+   "y": 2026,
+   "by": "Patrick Radden Keefe",
+   "g": "True Crime / History",
+   "sum": "Investigative reporting into the unexplained death of a well-connected young aristocrat exposes a web of wealth, secrecy, and official silence in modern London.",
+   "img": "b15254324",
+   "aw": ["Goodreads Choice: Nonfiction 2026", "Waterstones Book of the Year 2026", "Baillie Gifford Prize 2026 (nominee)", "Barnes & Noble Book of the Year 2026 (nominee)"],
+   "cw": 34,
+   "ids": {
+    "gr": "238226991"
+   },
+   "s": {
+    "gr": [4.24, 124048, "2026-12-14"],
+    "amz": [4.3, 18659, "2026-12-14"],
+    "aud": [4.6, 2594, "2026-12-14"]
+   }
+  },
+  "ain-t-nobody-s-fool-2026": {
+   "t": "Ain't Nobody's Fool",
+   "y": 2026,
+   "by": "Martha Ackmann",
+   "g": "Biography / History",
+   "sum": "A sweeping biography tracing Dolly Parton's journey from the Smoky Mountains to becoming a songwriting force, businesswoman, and cultural icon.",
+   "img": "nb53",
+   "aw": ["Goodreads Choice: History & Biography 2026"],
+   "ids": {
+    "gr": "231127147"
+   },
+   "s": {
+    "gr": [3.79, 9890, "2026-12-14"],
+    "amz": [4.2, 960, "2026-12-14"],
+    "aud": [4.6, 174, "2026-12-14"]
+   }
+  },
+  "angel-down-2025": {
+   "t": "Angel Down",
+   "y": 2025,
+   "by": "Daniel Kraus",
+   "g": "Historical Fiction / Horror",
+   "sum": "Five World War I soldiers sent into no-man's-land to silence a fallen comrade encounter a wounded celestial being that upends the horror of the trenches.",
+   "img": "b15110807",
+   "aw": ["Pulitzer Prize for Fiction 2026"],
+   "ids": {
+    "gr": "220160849"
+   },
+   "s": {
+    "gr": [4.03, 32501, "2026-12-14"],
+    "amz": [4.3, 4541, "2026-12-14"],
+    "aud": [4.1, 497, "2026-12-14"]
+   }
+  },
+  "there-is-no-place-for-us-2025": {
+   "t": "There Is No Place for Us",
+   "y": 2025,
+   "by": "Brian Goldstone",
+   "g": "Social Science / History",
+   "sum": "Five working families in Atlanta struggle to hold onto shelter, dignity, and stability amid soaring rents and quiet evictions.",
+   "img": "b7884139",
+   "aw": ["Pulitzer Prize for General Nonfiction 2026"],
+   "ids": {
+    "gr": "252701820"
+   },
+   "s": {
+    "gr": [4.59, 12342, "2026-12-14"],
+    "amz": [4.6, 932, "2026-12-14"],
+    "aud": [4.8, 246, "2026-12-14"]
+   }
+  },
+  "we-the-people-2025": {
+   "t": "We the People",
+   "y": 2025,
+   "by": "Jill Lepore",
+   "g": "History",
+   "sum": "A narrative history of the United States Constitution following the drafters, reformers, and forgotten citizens who fought to amend it over two centuries.",
+   "img": "b12366237",
+   "aw": ["Pulitzer Prize for History 2026"],
+   "ids": {
+    "gr": "223736225"
+   },
+   "s": {
+    "gr": [4.21, 3064, "2026-12-14"],
+    "amz": [4.6, 469, "2026-12-14"],
+    "aud": [4.6, 225, "2026-12-14"]
+   }
+  },
+  "things-in-nature-merely-grow-2025": {
+   "t": "Things in Nature Merely Grow",
+   "y": 2025,
+   "by": "Yiyun Li",
+   "g": "Memoir",
+   "sum": "A luminous, unflinching memoir of grief, motherhood, and the quiet endurance of living after unimaginable loss.",
+   "img": "b15236534",
+   "aw": ["Pulitzer Prize for Memoir 2026", "Carnegie Medal for Nonfiction 2026"],
+   "ids": {
+    "gr": "221164555"
+   },
+   "s": {
+    "gr": [4.31, 22458, "2026-12-14"],
+    "amz": [4.6, 1530, "2026-12-14"],
+    "aud": [4.6, 182, "2026-12-14"]
+   }
+  },
+  "pride-and-pleasure-2025": {
+   "t": "Pride and Pleasure",
+   "y": 2025,
+   "by": "Amanda Vaill",
+   "g": "Biography / History",
+   "sum": "A dual biography of Angelica and Eliza Schuyler, revealing the sharp minds, private rivalries, and political influence behind the revolutionary era.",
+   "img": "nb66",
+   "aw": ["Pulitzer Prize for Biography 2026"],
+   "ids": {
+    "gr": "222376494"
+   },
+   "s": {
+    "gr": [4.09, 822, "2026-12-14"],
+    "amz": [4.5, 127, "2026-12-14"],
+    "aud": [4.3, 44, "2026-12-14"]
+   }
+  },
+  "the-end-of-everything-2026": {
+   "t": "The End of Everything",
+   "y": 2026,
+   "by": "M. John Harrison",
+   "g": "Fiction",
+   "sum": "Set across coastal ruins and vanishing towns, a darkly comic meditation on memory, inheritance, and the strange persistence of ordinary lives.",
+   "img": "b15239006",
+   "aw": ["Booker Prize 2026"],
+   "ids": {
+    "gr": "241835818"
+   },
+   "s": {
+    "gr": [2.91, 13243, "2026-12-14"],
+    "amz": [3.1, 2711, "2026-12-14"],
+    "aud": [3, 226, "2026-12-14"]
+   }
+  },
+  "the-disappearers-2026": {
+   "t": "The Disappearers",
+   "y": 2026,
+   "by": "Marlon James",
+   "g": "Fiction",
+   "sum": "Across decades and continents, an ensemble of outsiders, runaways, and witnesses confront the secrets binding their families to a vanished past.",
+   "img": "b15273668",
+   "aw": ["Booker Prize 2026 (nominee)"],
+   "ids": {
+    "gr": "247031766"
+   },
+   "s": {
+    "gr": [4.16, 11822, "2026-12-14"],
+    "amz": [4.3, 1419, "2026-12-14"],
+    "aud": [4.3, 262, "2026-12-14"]
+   }
+  },
+  "the-things-we-never-say-2026": {
+   "t": "The Things We Never Say",
+   "y": 2026,
+   "by": "Elizabeth Strout",
+   "g": "Fiction",
+   "sum": "In coastal Maine, quiet conversations and buried family resentments force longtime neighbors to reckon with what they chose to leave unspoken.",
+   "img": "b15284917",
+   "aw": ["Booker Prize 2026 (nominee)", "Goodreads Choice: Fiction 2026 (nominee)"],
+   "ids": {
+    "gr": "242082631"
+   },
+   "s": {
+    "gr": [4.06, 157275, "2026-12-14"],
+    "amz": [4.4, 47940, "2026-12-14"],
+    "aud": [4, 2248, "2026-12-14"]
+   }
+  },
+  "john-of-john-2026": {
+   "t": "John of John",
+   "y": 2026,
+   "by": "Douglas Stuart",
+   "g": "Fiction",
+   "sum": "Returning to a stark Scottish island community, a young artist faces memory, class divides, and the cost of leaving home behind.",
+   "img": "b5584745",
+   "aw": ["Booker Prize 2026 (nominee)"],
+   "ids": {
+    "gr": "235260861"
+   },
+   "s": {
+    "gr": [4.23, 69615, "2026-12-14"],
+    "amz": [4.4, 7306, "2026-12-14"],
+    "aud": [4.6, 1388, "2026-12-14"]
+   }
+  },
+  "taiwan-travelogue-2024": {
+   "t": "Taiwan Travelogue",
+   "y": 2024,
+   "by": "Yáng Shuāng-zǐ",
+   "g": "Historical Fiction",
+   "sum": "In 1938 colonial Taiwan, a Japanese novelist and her Taiwanese interpreter bond over regional cuisine while navigating empire, language, and desire.",
+   "img": "nb54",
+   "aw": ["International Booker Prize 2026", "Waterstones Fiction Book of the Year 2026"],
+   "ids": {
+    "gr": "205363984"
+   },
+   "s": {
+    "gr": [3.93, 26956, "2026-12-14"],
+    "amz": [4.4, 1492, "2026-12-14"],
+    "aud": [3.6, 104, "2026-12-14"]
+   }
+  },
+  "paradiso-17-2026": {
+   "t": "Paradiso 17",
+   "y": 2026,
+   "by": "Hannah Lillith Assadi",
+   "g": "Fiction",
+   "sum": "A sprawling, kaleidoscopic novel tracing exile, family myth, and survival from mid-century Iran to the American Southwest.",
+   "img": "b15255668",
+   "aw": ["National Book Award: Fiction 2026"],
+   "ids": {
+    "gr": "236772703"
+   },
+   "s": {
+    "gr": [3.82, 2427, "2026-12-14"],
+    "amz": [4.3, 271, "2026-12-14"],
+    "aud": [4.2, 31, "2026-12-14"]
+   }
+  },
+  "huna-2026": {
+   "t": "Huna",
+   "y": 2026,
+   "by": "Abdelrahman ElGendy",
+   "g": "Memoir / History",
+   "sum": "An intimate account of political awakening, imprisonment in Egypt, and the struggle to rebuild an identity in exile.",
+   "img": "nb55",
+   "aw": ["National Book Award: Nonfiction 2026"],
+   "ids": {
+    "gr": "244714089"
+   },
+   "s": {
+    "gr": [4.6, 497, "2026-12-14"],
+    "amz": [4.9, 42, "2026-12-14"]
+   }
+  },
+  "the-finest-hotel-in-kabul-2025": {
+   "t": "The Finest Hotel in Kabul",
+   "y": 2025,
+   "by": "Lyse Doucet",
+   "g": "History",
+   "sum": "A people's history of modern Afghanistan told through fifty years inside Kabul's landmark Inter-Continental Hotel and the staff who kept it alive.",
+   "img": "nb56",
+   "aw": ["Women's Prize for Non-Fiction 2026"],
+   "ids": {
+    "gr": "222572307"
+   },
+   "s": {
+    "gr": [4.11, 5516, "2026-12-14"],
+    "amz": [4.4, 2049, "2026-12-14"],
+    "aud": [4.6, 41, "2026-12-14"]
+   }
+  },
+  "mother-mary-comes-to-me-2025": {
+   "t": "Mother Mary Comes to Me",
+   "y": 2025,
+   "by": "Arundhati Roy",
+   "g": "Memoir",
+   "sum": "A vivid memoir exploring Arundhati Roy's fierce, complicated bond with her mother and the rebellious spirit that shaped her life and writing.",
+   "img": "b14981460",
+   "aw": ["National Book Critics Circle Award: Autobiography 2026", "Women's Prize for Non-Fiction 2026 (nominee)"],
+   "ids": {
+    "gr": "224004055"
+   },
+   "s": {
+    "gr": [4.37, 45821, "2026-12-14"],
+    "amz": [4.5, 7158, "2026-12-14"],
+    "aud": [4.8, 850, "2026-12-14"]
+   }
+  },
+  "empire-of-ai-2025": {
+   "t": "Empire of AI",
+   "y": 2025,
+   "by": "Karen Hao",
+   "g": "Business / Science",
+   "sum": "An inside chronicle of OpenAI's rise from idealistic research lab to trillion-dollar powerhouse, tracing the power struggles reshaping artificial intelligence.",
+   "img": "b15092439",
+   "aw": ["National Book Critics Circle Award: Nonfiction 2026"],
+   "ids": {
+    "gr": "222725518"
+   },
+   "s": {
+    "gr": [4.02, 18247, "2026-12-14"],
+    "amz": [4.4, 2707, "2026-12-14"],
+    "aud": [4.2, 929, "2026-12-14"]
+   }
+  },
+  "we-do-not-part-2025": {
+   "t": "We Do Not Part",
+   "y": 2025,
+   "by": "Han Kang",
+   "g": "Historical Fiction / Fiction",
+   "sum": "A novelist travels to snowbound Jeju Island on a friend's urgent errand, uncovering memories of a silenced 1948 massacre.",
+   "img": "b14835467",
+   "aw": ["National Book Critics Circle Award: Fiction 2026"],
+   "ids": {
+    "gr": "205436018"
+   },
+   "s": {
+    "gr": [3.84, 44107, "2026-12-14"],
+    "amz": [3.9, 2253, "2026-12-14"],
+    "aud": [4.1, 176, "2026-12-14"]
+   }
+  },
+  "a-guardian-and-a-thief-2025": {
+   "t": "A Guardian and a Thief",
+   "y": 2025,
+   "by": "Megha Majumdar",
+   "g": "Fiction / Dystopian",
+   "sum": "In a flooded near-future city gripped by food scarcity, a mother planning to flee with her daughter clashes with a desperate teenager over a stolen bag.",
+   "img": "b15137825",
+   "aw": ["Carnegie Medal for Fiction 2026"],
+   "ids": {
+    "gr": "232207672"
+   },
+   "s": {
+    "gr": [3.73, 45909, "2026-12-14"],
+    "amz": [3.9, 3662, "2026-12-14"],
+    "aud": [4, 381, "2026-12-14"]
+   }
+  },
+  "kin-2026": {
+   "t": "Kin",
+   "y": 2026,
+   "by": "Tayari Jones",
+   "g": "Historical Fiction",
+   "sum": "Two childhood friends growing up in the segregated American South follow radically different paths—one staying rooted, the other searching for freedom abroad.",
+   "img": "b15220747",
+   "aw": ["Kirkus Prize: Fiction 2026", "Goodreads Choice: Historical Fiction 2026 (nominee)"],
+   "ids": {
+    "gr": "241126800"
+   },
+   "s": {
+    "gr": [4.2, 137692, "2026-12-14"],
+    "amz": [4.4, 21007, "2026-12-14"],
+    "aud": [4.7, 4686, "2026-12-14"]
+   }
+  },
+  "catch-the-devil-2026": {
+   "t": "Catch the Devil",
+   "y": 2026,
+   "by": "Pamela Colloff",
+   "g": "True Crime / History",
+   "sum": "A gripping true-crime investigation into a decades-old Gulf Coast murder case marked by coerced confessions, vanished evidence, and relentless families.",
+   "img": "nb57",
+   "aw": ["Kirkus Prize: Nonfiction 2026"],
+   "ids": {
+    "gr": "242765263"
+   },
+   "s": {
+    "gr": [4.16, 4960, "2026-12-14"],
+    "amz": [4.5, 691, "2026-12-14"],
+    "aud": [4.7, 116, "2026-12-14"]
+   }
+  },
+  "american-hagwon-2026": {
+   "t": "American Hagwon",
+   "y": 2026,
+   "by": "Min Jin Lee",
+   "g": "Historical Fiction / Fiction",
+   "sum": "A multigenerational drama examining ambition, sacrifice, and the fierce pressures of education through Korean-American families bound together by a cram school.",
+   "img": "b15264441",
+   "aw": ["Amazon Best Book of 2026", "Goodreads Choice: Historical Fiction 2026 (nominee)"],
+   "ids": {
+    "gr": "245886309"
+   },
+   "s": {
+    "gr": [4.23, 24869, "2026-12-14"],
+    "amz": [4.4, 4328, "2026-12-14"],
+    "aud": [4.6, 646, "2026-12-14"]
+   }
+  },
+  "whale-harbor-2026": {
+   "t": "Whale Harbor",
+   "y": 2026,
+   "by": "Mary Beth Keane",
+   "g": "Fiction",
+   "sum": "A sweeping family saga set on Long Island where decades of unspoken loyalties and buried mistakes surface around a fading seaside town.",
+   "img": "b12757253",
+   "aw": ["Barnes & Noble Book of the Year 2026"],
+   "ids": {
+    "gr": "248221505"
+   },
+   "s": {
+    "gr": [4.43, 16648, "2026-12-14"],
+    "amz": [4.6, 2615, "2026-12-14"],
+    "aud": [4.7, 298, "2026-12-14"]
+   }
+  },
+  "cool-machine-2026": {
+   "t": "Cool Machine",
+   "y": 2026,
+   "by": "Colson Whitehead",
+   "g": "Historical Fiction / Crime",
+   "sum": "In 1970s New York, Ray Carney faces the last, highest-stakes test of his crooked empire as old debts and changing times close in.",
+   "img": "b15288702",
+   "aw": ["Barnes & Noble Book of the Year 2026 (nominee)"],
+   "ids": {
+    "gr": "243042929"
+   },
+   "s": {
+    "gr": [4.23, 8529, "2026-12-14"],
+    "amz": [4.6, 2247, "2026-12-14"],
+    "aud": [4.7, 270, "2026-12-14"]
+   }
+  },
+  "exit-party-2026": {
+   "t": "Exit Party",
+   "y": 2026,
+   "by": "Emily St. John Mandel",
+   "g": "Science Fiction / Fiction",
+   "sum": "As global crises force quiet compromises, a circle of friends and strangers crosses paths at a coastal gathering where everyone is planning an escape.",
+   "img": "b15259341",
+   "aw": ["Goodreads Choice: Science Fiction 2026 (nominee)"],
+   "ids": {
+    "gr": "245325201"
+   },
+   "s": {
+    "gr": [3.9, 44917, "2026-12-14"],
+    "amz": [4.3, 5247, "2026-12-14"],
+    "aud": [4.1, 497, "2026-12-14"]
+   }
+  },
+  "partita-2026": {
+   "t": "Partita",
+   "y": 2026,
+   "by": "Barbara Kingsolver",
+   "g": "Fiction",
+   "sum": "A richly observed novel about art, music, and hard-won resilience as an aging family faces shifting fortunes in rural Appalachia.",
+   "img": "nb58",
+   "aw": ["Barnes & Noble Book of the Year 2026 (nominee)", "Goodreads Choice: Fiction 2026 (nominee)"],
+   "ids": {
+    "gr": "248116509"
+   },
+   "s": {
+    "gr": [4.05, 34267, "2026-12-14"],
+    "amz": [4.4, 4926, "2026-12-14"],
+    "aud": [4.4, 1125, "2026-12-14"]
+   }
+  },
+  "alexander-god-king-man-2026": {
+   "t": "Alexander: God, King, Man",
+   "y": 2026,
+   "by": "Edmund Richardson",
+   "g": "History / Biography",
+   "sum": "A bold reassessment of Alexander the Great separating ancient myth from reality across Greece, Persia, Egypt, and India.",
+   "img": "b2729630",
+   "aw": ["Baillie Gifford Prize 2026"],
+   "ids": {
+    "gr": "231127410"
+   },
+   "s": {
+    "gr": [4.42, 647, "2026-12-14"],
+    "amz": [4.6, 210, "2026-12-14"],
+    "aud": [4.7, 14, "2026-12-14"]
+   }
+  },
+  "the-infinity-machine-2026": {
+   "t": "The Infinity Machine",
+   "y": 2026,
+   "by": "Sebastian Mallaby",
+   "g": "Business / Science",
+   "sum": "The inside story of Demis Hassabis, DeepMind, and the high-stakes scientific race to build artificial general intelligence.",
+   "img": "b15203597",
+   "aw": ["FT Business Book of the Year 2026", "Goodreads Choice: History & Biography 2026 (nominee)"],
+   "ids": {
+    "gr": "241434373"
+   },
+   "s": {
+    "gr": [4.39, 5083, "2026-12-14"],
+    "amz": [4.7, 1722, "2026-12-14"],
+    "aud": [4.8, 669, "2026-12-14"]
+   }
+  },
+  "the-age-of-alchemy-2026": {
+   "t": "The Age of Alchemy",
+   "y": 2026,
+   "by": "Kit Chapman",
+   "g": "Science / History",
+   "sum": "A lively history of the curious experimenters, mystics, and tinkerers whose quest to transform matter gave birth to modern chemistry.",
+   "img": "nb59",
+   "aw": ["Royal Society Science Book Prize 2026"],
+   "ids": {
+    "gr": "244980963"
+   },
+   "s": {
+    "gr": [4.05, 166, "2026-12-14"],
+    "amz": [4.5, 11, "2026-12-14"],
+    "aud": [4.8, 5, "2026-12-14"]
+   }
+  },
+  "john-doe-chinaman-2025": {
+   "t": "John Doe Chinaman",
+   "y": 2025,
+   "by": "Beth Lew-Williams",
+   "g": "History",
+   "sum": "A landmark history uncovering how Chinese immigrants challenged discriminatory nineteenth-century American laws in courts and communities.",
+   "img": "nb60",
+   "aw": ["Cundill History Prize 2026", "Bancroft Prize 2026"],
+   "ids": {
+    "gr": "231286330"
+   },
+   "s": {
+    "gr": [4.38, 28, "2026-12-14"],
+    "amz": [5, 7, "2026-12-14"]
+   }
+  },
+  "a-marriage-at-sea-2025": {
+   "t": "A Marriage at Sea",
+   "y": 2025,
+   "by": "Sophie Elmhirst",
+   "g": "History / Adventure",
+   "sum": "The astonishing true story of a young British couple adrift in the Pacific for 117 days after a whale sank their sailboat.",
+   "img": "b14805268",
+   "aw": ["Libby Book Award: Adult Nonfiction 2026"],
+   "ids": {
+    "gr": "220239083"
+   },
+   "s": {
+    "gr": [3.78, 84227, "2026-12-14"],
+    "amz": [4.3, 15028, "2026-12-14"],
+    "aud": [4.2, 1066, "2026-12-14"]
+   }
+  },
+  "endling-2025": {
+   "t": "Endling",
+   "y": 2025,
+   "by": "Maria Reva",
+   "g": "Fiction",
+   "sum": "Three women and a rare endangered snail collide on a surreal road trip across Ukraine in a darkly witty tale of survival and defiance.",
+   "img": "b15179998",
+   "aw": ["Aspen Words Literary Prize 2026"],
+   "ids": {
+    "gr": "218460339"
+   },
+   "s": {
+    "gr": [3.82, 16998, "2026-12-14"],
+    "amz": [4, 1823, "2026-12-14"],
+    "aud": [3.8, 104, "2026-12-14"]
+   }
+  },
+  "gliff-2025": {
+   "t": "Gliff",
+   "y": 2025,
+   "by": "Ali Smith",
+   "g": "Fiction / Dystopian",
+   "sum": "In a near-future Britain ruled by surveillance and algorithmic sorting, two siblings hide in an abandoned house and discover a secret community.",
+   "img": "b14841804",
+   "aw": ["Dublin Literary Award 2026"],
+   "ids": {
+    "gr": "203164415"
+   },
+   "s": {
+    "gr": [3.87, 12376, "2026-12-14"],
+    "amz": [4.1, 729, "2026-12-14"],
+    "aud": [4.2, 24, "2026-12-14"]
+   }
+  },
+  "the-everlasting-2025": {
+   "t": "The Everlasting",
+   "y": 2025,
+   "by": "Alix E. Harrow",
+   "g": "Fantasy",
+   "sum": "A weary soldier-historian sent back in time to secure the legend of a doomed knight realizes his mission may trap them both.",
+   "img": "b15149875",
+   "aw": ["Hugo Award 2026", "Locus Award: Fantasy 2026", "World Fantasy Award 2026 (nominee)"],
+   "ids": {
+    "gr": "225699786"
+   },
+   "s": {
+    "gr": [4.14, 102081, "2026-12-14"],
+    "amz": [4.4, 6724, "2026-12-14"],
+    "aud": [4.6, 1352, "2026-12-14"]
+   }
+  },
+  "the-buffalo-hunter-hunter-2025": {
+   "t": "The Buffalo Hunter Hunter",
+   "y": 2025,
+   "by": "Stephen Graham Jones",
+   "g": "Horror / Historical Fiction",
+   "sum": "In 1912 Montana, a Lutheran pastor records the chilling confession of a Blackfeet man seeking bloody justice for a massacred band.",
+   "img": "b14853611",
+   "aw": ["Nebula Award 2026", "Bram Stoker Award 2026", "Locus Award: Horror 2026", "British Fantasy Award: Horror 2026"],
+   "ids": {
+    "gr": "214565614"
+   },
+   "s": {
+    "gr": [3.93, 84541, "2026-12-14"],
+    "amz": [4.1, 5961, "2026-12-14"],
+    "aud": [4.4, 2490, "2026-12-14"]
+   }
+  },
+  "death-of-the-author-2025": {
+   "t": "Death of the Author",
+   "y": 2025,
+   "by": "Nnedi Okorafor",
+   "g": "Science Fiction",
+   "sum": "A disabled Nigerian-American writer unexpectedly launches a sci-fi blockbuster—and finds the boundary between her life and her robots blurring.",
+   "img": "b15231876",
+   "aw": ["Locus Award: Science Fiction 2026", "Hugo Award 2026 (nominee)", "Nebula Award 2026 (nominee)"],
+   "ids": {
+    "gr": "214329001"
+   },
+   "s": {
+    "gr": [3.92, 28978, "2026-12-14"],
+    "amz": [4.3, 2668, "2026-12-14"],
+    "aud": [4.6, 688, "2026-12-14"]
+   }
+  },
+  "the-tainted-cup-2024": {
+   "t": "The Tainted Cup",
+   "y": 2024,
+   "img": "b15251529",
+   "aw": ["Hugo Award 2025"],
+   "ids": {
+    "gr": "150247395"
+   },
+   "s": {
+    "gr": [4.29, 122908, "2026-12-14"],
+    "amz": [4.5, 17476, "2026-12-14"],
+    "aud": [4.6, 2442, "2026-12-14"]
+   }
+  },
+  "a-drop-of-corruption-2025": {
+   "t": "A Drop of Corruption",
+   "y": 2025,
+   "img": "b14870214",
+   "aw": ["Hugo Award 2026 (nominee)", "Locus Award: Fantasy 2026 (nominee)"],
+   "ids": {
+    "gr": "213618143"
+   },
+   "s": {
+    "gr": [4.46, 64921, "2026-12-14"],
+    "amz": [4.7, 10414, "2026-12-14"],
+    "aud": [4.8, 1705, "2026-12-14"]
+   }
+  },
+  "the-raven-scholar-2025": {
+   "t": "The Raven Scholar",
+   "y": 2025,
+   "by": "Antonia Hodgson",
+   "g": "Fantasy",
+   "sum": "When a royal candidate is murdered before the imperial trials, a sharp-witted scholar must navigate seven deadly contests to expose a traitor.",
+   "img": "b15067081",
+   "aw": ["Hugo Award 2026 (nominee)", "Locus Award: Fantasy 2026 (nominee)"],
+   "ids": {
+    "gr": "212174157"
+   },
+   "s": {
+    "gr": [4.36, 78357, "2026-12-14"],
+    "amz": [4.6, 10836, "2026-12-14"],
+    "aud": [4.7, 1677, "2026-12-14"]
+   }
+  },
+  "shroud-2025": {
+   "t": "Shroud",
+   "y": 2025,
+   "by": "Adrian Tchaikovsky",
+   "g": "Science Fiction",
+   "sum": "Two scientists stranded in a lethal, crushing darkness beneath an alien moon's clouds must rely on experimental suits and each other to survive.",
+   "img": "b15093927",
+   "aw": ["Hugo Award 2026 (nominee)", "Locus Award: Science Fiction 2026 (nominee)"],
+   "ids": {
+    "gr": "210384823"
+   },
+   "s": {
+    "gr": [4.14, 18127, "2026-12-14"],
+    "amz": [4.6, 6852, "2026-12-14"],
+    "aud": [4.5, 1218, "2026-12-14"]
+   }
+  },
+  "the-devils-2025": {
+   "t": "The Devils",
+   "y": 2025,
+   "by": "Joe Abercrombie",
+   "g": "Fantasy",
+   "sum": "A disgraced monk is tasked with escorting a squad of monsters—vampires, werewolves, and sorcerers—toward a throne none of them deserves.",
+   "img": "b15275207",
+   "aw": ["Locus Award: Fantasy 2026 (nominee)"],
+   "ids": {
+    "gr": "233800039"
+   },
+   "s": {
+    "gr": [4.19, 97205, "2026-12-14"],
+    "amz": [4.5, 14085, "2026-12-14"],
+    "aud": [4.7, 8865, "2026-12-14"]
+   }
+  },
+  "once-was-willem-2025": {
+   "t": "Once Was Willem",
+   "y": 2025,
+   "by": "M.R. Carey",
+   "g": "Fantasy / Horror",
+   "sum": "In twelfth-century England, a dead boy raised by dark magic joins a band of outcasts to stop an encroaching supernatural tyranny.",
+   "img": "nb61",
+   "aw": ["World Fantasy Award 2026"],
+   "ids": {
+    "gr": "212987930"
+   },
+   "s": {
+    "gr": [4.03, 4746, "2026-12-14"],
+    "amz": [4.4, 1126, "2026-12-14"],
+    "aud": [4.4, 316, "2026-12-14"]
+   }
+  },
+  "when-there-are-wolves-again-2025": {
+   "t": "When There Are Wolves Again",
+   "y": 2025,
+   "by": "E.J. Swift",
+   "g": "Science Fiction",
+   "sum": "Spanning decades of climate collapse and rewilding in Britain, a speculative story of extinction, grief, and stubborn hope.",
+   "img": "b15212957",
+   "aw": ["Arthur C. Clarke Award 2026", "BSFA Award 2026"],
+   "ids": {
+    "gr": "217490523"
+   },
+   "s": {
+    "gr": [4.22, 1424, "2026-12-14"],
+    "amz": [4.4, 473, "2026-12-14"]
+   }
+  },
+  "the-river-has-roots-2025": {
+   "t": "The River Has Roots",
+   "y": 2025,
+   "by": "Amal El-Mohtar",
+   "g": "Fantasy",
+   "sum": "Two devoted sisters tending enchanted willows along a fairy-bordered river face a bargain that tests the power of grammar and song.",
+   "img": "nb62",
+   "aw": ["Hugo Award for Best Novella 2026", "World Fantasy Award: Novella 2026 (nominee)"],
+   "ids": {
+    "gr": "211004176"
+   },
+   "s": {
+    "gr": [3.93, 55915, "2026-12-14"],
+    "amz": [4.1, 2721, "2026-12-14"],
+    "aud": [4.4, 399, "2026-12-14"]
+   }
+  },
+  "king-sorrow-2025": {
+   "t": "King Sorrow",
+   "y": 2025,
+   "by": "Joe Hill",
+   "g": "Horror / Thriller",
+   "sum": "Six college friends coerced into summoning a dragon find their pact demands a new human sacrifice every year.",
+   "img": "b15212329",
+   "aw": ["Dragon Award: Horror 2026", "Bram Stoker Award 2026 (nominee)", "Locus Award: Horror 2026 (nominee)"],
+   "ids": {
+    "gr": "223420465"
+   },
+   "s": {
+    "gr": [4.33, 41086, "2026-12-14"],
+    "amz": [4.5, 7396, "2026-12-14"],
+    "aud": [4.6, 4843, "2026-12-14"]
+   }
+  },
+  "the-big-empty-2025": {
+   "t": "The Big Empty",
+   "y": 2025,
+   "by": "Robert Crais",
+   "g": "Mystery / Thriller",
+   "sum": "Private detective Elvis Cole and partner Joe Pike follow a missing-person trail into a desolate desert town hiding buried crimes.",
+   "img": "b14833777",
+   "aw": ["Edgar Award 2026", "ITW Thriller Award: Series 2026"],
+   "ids": {
+    "gr": "201750163"
+   },
+   "s": {
+    "gr": [4.5, 17192, "2026-12-14"],
+    "amz": [4.6, 16127, "2026-12-14"],
+    "aud": [4.6, 995, "2026-12-14"]
+   }
+  },
+  "murderland-2025": {
+   "t": "Murderland",
+   "y": 2025,
+   "by": "Caroline Fraser",
+   "g": "True Crime / History",
+   "sum": "True crime meets environmental history in an investigation of how industrial lead and arsenic poisoned the Pacific Northwest during the 1970s serial-killer era.",
+   "img": "b15096737",
+   "aw": ["Edgar Award: Fact Crime 2026"],
+   "ids": {
+    "gr": "217927444"
+   },
+   "s": {
+    "gr": [3.78, 16802, "2026-12-14"],
+    "amz": [4.3, 1696, "2026-12-14"],
+    "aud": [4.4, 700, "2026-12-14"]
+   }
+  },
+  "the-death-of-us-2025": {
+   "t": "The Death of Us",
+   "y": 2025,
+   "by": "Abigail Dean",
+   "g": "Thriller / Mystery",
+   "sum": "Fourteen years after surviving an attack together, two former lovers confront the trial—and the memories—that never truly ended.",
+   "img": "b7420452",
+   "aw": ["CWA Gold Dagger 2026"],
+   "ids": {
+    "gr": "216522696"
+   },
+   "s": {
+    "gr": [3.85, 13648, "2026-12-14"],
+    "amz": [4.2, 2368, "2026-12-14"],
+    "aud": [4.2, 147, "2026-12-14"]
+   }
+  },
+  "bat-eater-and-other-names-for-cora-zeng-2025": {
+   "t": "Bat Eater and Other Names for Cora Zeng",
+   "y": 2025,
+   "by": "Kylie Lee Baker",
+   "g": "Horror / Mystery",
+   "sum": "Working a crime-scene cleanup crew in pandemic-era Chinatown, a grieving woman begins seeing impossible horrors at every job.",
+   "img": "b15264937",
+   "aw": ["Shirley Jackson Award 2026"],
+   "ids": {
+    "gr": "218185743"
+   },
+   "s": {
+    "gr": [4.05, 67347, "2026-12-14"],
+    "amz": [4.2, 6482, "2026-12-14"],
+    "aud": [4.3, 639, "2026-12-14"]
+   }
+  },
+  "the-black-wolf-2025": {
+   "t": "The Black Wolf",
+   "y": 2025,
+   "by": "Louise Penny",
+   "g": "Mystery",
+   "sum": "Chief Inspector Armand Gamache uncovers a chilling conspiracy threatening Montreal's water supply while his own instincts are pushed to the limit.",
+   "img": "b15138053",
+   "aw": ["Anthony Award 2026"],
+   "ids": {
+    "gr": "222130196"
+   },
+   "s": {
+    "gr": [4.11, 48377, "2026-12-14"],
+    "amz": [4.4, 22797, "2026-12-14"],
+    "aud": [4.3, 1917, "2026-12-14"]
+   }
+  },
+  "twelve-months-2026": {
+   "t": "Twelve Months",
+   "y": 2026,
+   "by": "Jim Butcher",
+   "g": "Fantasy",
+   "sum": "After the devastation of Battle Ground, Harry Dresden must survive twelve months of magical politics, grief, and a deadly arranged betrothal.",
+   "img": "b15163787",
+   "aw": ["Dragon Award: Fantasy 2026"],
+   "ids": {
+    "gr": "230337028"
+   },
+   "s": {
+    "gr": [4.49, 27333, "2026-12-14"],
+    "amz": [4.8, 14754, "2026-12-14"],
+    "aud": [4.8, 3879, "2026-12-14"]
+   }
+  },
+  "operation-bounce-house-2026": {
+   "t": "Operation Bounce House",
+   "y": 2026,
+   "by": "Matt Dinniman",
+   "g": "Science Fiction",
+   "sum": "Earth's corporate overlords turn a remote colony's fight for survival into a paid video game where gamers pilot war machines from afar.",
+   "img": "b15260319",
+   "aw": ["Dragon Award: Science Fiction 2026"],
+   "ids": {
+    "gr": "233717212"
+   },
+   "s": {
+    "gr": [3.88, 49262, "2026-12-14"],
+    "amz": [4.5, 5755, "2026-12-14"],
+    "aud": [4.6, 7440, "2026-12-14"]
+   }
+  },
+  "king-of-ashes-2025": {
+   "t": "King of Ashes",
+   "y": 2025,
+   "by": "S.A. Cosby",
+   "g": "Thriller / Crime",
+   "sum": "Returning home to a small Southern town, a financier finds his brother in debt to ruthless criminals and his family's crematorium entangled in their violence.",
+   "img": "b15101761",
+   "aw": ["ITW Thriller Award: Audiobook 2026"],
+   "ids": {
+    "gr": "219833252"
+   },
+   "s": {
+    "gr": [3.95, 93994, "2026-12-14"],
+    "amz": [4.2, 10383, "2026-12-14"],
+    "aud": [4.6, 3931, "2026-12-14"]
+   }
+  },
+  "don-t-let-him-in-2025": {
+   "t": "Don't Let Him In",
+   "y": 2025,
+   "by": "Lisa Jewell",
+   "g": "Thriller / Mystery",
+   "sum": "A grieving widow suspects her daughter's charming new fiancé harbors a trail of missing women and stolen identities.",
+   "img": "b15104493",
+   "aw": ["Audie Award: Thriller 2026"],
+   "ids": {
+    "gr": "220160814"
+   },
+   "s": {
+    "gr": [3.74, 314441, "2026-12-14"],
+    "amz": [4.1, 46521, "2026-12-14"],
+    "aud": [4.4, 6113, "2026-12-14"]
+   }
+  },
+  "all-the-blues-in-the-sky-2025": {
+   "t": "All the Blues in the Sky",
+   "y": 2025,
+   "by": "Renée Watson",
+   "g": "Young Adult / Fiction",
+   "sum": "After losing her best friend, a thirteen-year-old girl navigates sorrow, art, and unexpected friendship in a tender coming-of-age story.",
+   "img": "b14841341",
+   "aw": ["Newbery Medal 2026"],
+   "ids": {
+    "gr": "211003794"
+   },
+   "s": {
+    "gr": [4.38, 5044, "2026-12-14"],
+    "amz": [4.5, 198, "2026-12-14"],
+    "aud": [4.5, 20, "2026-12-14"]
+   }
+  },
+  "peculiar-stars-2026": {
+   "t": "Peculiar Stars",
+   "y": 2026,
+   "by": "Rebecca Yarros",
+   "g": "Romance",
+   "sum": "When two guarded hearts collide under pressure, long-buried scars and fierce loyalty force a choice between safety and love.",
+   "img": "nb63",
+   "cw": 3,
+   "ids": {
+    "gr": "251612960"
+   },
+   "s": {
+    "gr": [4.64, 98236, "2026-12-14"],
+    "amz": [4.8, 43655, "2026-12-14"],
+    "aud": [4.8, 5617, "2026-12-14"]
+   }
+  },
+  "a-court-of-mist-and-fury-2016": {
+   "t": "A Court of Mist and Fury",
+   "y": 2016,
+   "img": "b14315081",
+   "ids": {
+    "gr": "50659468"
+   },
+   "s": {
+    "gr": [4.62, 3595024, "2026-12-14"],
+    "amz": [4.8, 330121, "2026-12-14"],
+    "aud": [4.8, 61331, "2026-12-14"]
+   }
+  },
+  "a-court-of-wings-and-ruin-2017": {
+   "t": "A Court of Wings and Ruin",
+   "y": 2017,
+   "img": "b8506724",
+   "ids": {
+    "gr": "50659472"
+   },
+   "s": {
+    "gr": [4.45, 3047130, "2026-12-14"],
+    "amz": [4.7, 309474, "2026-12-14"],
+    "aud": [4.8, 46743, "2026-12-14"]
+   }
+  },
+  "a-court-of-frost-and-starlight-2018": {
+   "t": "A Court of Frost and Starlight",
+   "y": 2018,
+   "img": "b8569939",
+   "ids": {
+    "gr": "50659471"
+   },
+   "s": {
+    "gr": [3.7, 2431152, "2026-12-14"],
+    "amz": [4.2, 207542, "2026-12-14"],
+    "aud": [4.4, 23895, "2026-12-14"]
+   }
+  },
+  "a-court-of-silver-flames-2021": {
+   "t": "A Court of Silver Flames",
+   "y": 2021,
+   "img": "b10643508",
+   "ids": {
+    "gr": "53138095"
+   },
+   "s": {
+    "gr": [4.45, 2391002, "2026-12-14"],
+    "amz": [4.8, 286575, "2026-12-14"],
+    "aud": [4.7, 41772, "2026-12-14"]
+   }
+  },
+  "a-court-of-splintered-harmony-2026": {
+   "t": "A Court of Splintered Harmony",
+   "y": 2026,
+   "img": "b15273593",
+   "aw": ["Goodreads Choice: Romantasy 2026 (nominee)", "Goodreads Choice: Audiobook 2026 (nominee)"],
+   "cw": 21,
+   "ids": {
+    "gr": "31050358"
+   },
+   "s": {
+    "gr": [3.76, 471930, "2026-12-14"],
+    "amz": [4.1, 61639, "2026-12-14"],
+    "aud": [4.3, 7771, "2026-12-14"]
+   }
+  },
+  "vine-of-hearts-2026": {
+   "t": "Vine of Hearts",
+   "y": 2026,
+   "by": "Julie Soto",
+   "g": "Romance / Fantasy",
+   "sum": "Bound by magic and rivalry in an enchanted court, two enemies discover that the curse uniting them may be the only thing keeping them alive.",
+   "img": "b15436751",
+   "ids": {
+    "gr": "237922419"
+   },
+   "s": {
+    "gr": [4.71, 12698, "2026-12-14"],
+    "amz": [4.8, 2646, "2026-12-14"],
+    "aud": [4.9, 348, "2026-12-14"]
+   }
+  },
+  "a-hymn-to-life-2026": {
+   "t": "A Hymn to Life",
+   "y": 2026,
+   "by": "Gisèle Pelicot",
+   "g": "Memoir",
+   "sum": "Gisèle Pelicot's candid memoir of survival, public courage, and the historic French trial that turned private shame back onto the perpetrators.",
+   "img": "b15157155",
+   "aw": ["Goodreads Choice: Memoir 2026 (nominee)"],
+   "ids": {
+    "gr": "236066320"
+   },
+   "s": {
+    "gr": [4.64, 49729, "2026-12-14"],
+    "amz": [4.7, 4924, "2026-12-14"],
+    "aud": [4.9, 1224, "2026-12-14"]
+   }
+  },
+  "hollywood-ending-2026": {
+   "t": "Hollywood, Ending",
+   "y": 2026,
+   "by": "John Green",
+   "g": "Fiction",
+   "sum": "A poignant story of ambition, friendship, and what survives when the stories we tell about ourselves finally collide with reality.",
+   "img": "b15266240",
+   "aw": ["Goodreads Choice: Fiction 2026 (nominee)"],
+   "ids": {
+    "gr": "249791551"
+   },
+   "s": {
+    "gr": [4, 75455, "2026-12-14"],
+    "amz": [4.2, 3679, "2026-12-14"],
+    "aud": [4.5, 747, "2026-12-14"]
+   }
+  },
+  "fruit-fly-2026": {
+   "t": "Fruit Fly",
+   "y": 2026,
+   "by": "Josh Silver",
+   "g": "Fiction",
+   "sum": "Witty and tender, a young man's chaotic summer forces him to confront grief, identity, and the family expectations he has tried to outrun.",
+   "img": "b15286510",
+   "aw": ["Goodreads Choice: Fiction 2026 (nominee)", "Goodreads Choice: Audiobook 2026 (nominee)"],
+   "ids": {
+    "gr": "243596291"
+   },
+   "s": {
+    "gr": [4.07, 117266, "2026-12-14"],
+    "amz": [4.3, 11563, "2026-12-14"],
+    "aud": [4.5, 1141, "2026-12-14"]
+   }
+  },
+  "big-little-truths-2026": {
+   "t": "Big Little Truths",
+   "y": 2026,
+   "by": "Liane Moriarty",
+   "g": "Mystery / Thriller",
+   "sum": "When secrets inside a tight-knit suburban neighborhood start unraveling, three women learn how fragile every happy facade can be.",
+   "img": "nb64",
+   "aw": ["Goodreads Choice: Mystery & Thriller 2026 (nominee)"],
+   "ids": {
+    "gr": "249186882"
+   },
+   "s": {
+    "gr": [4.09, 89729, "2026-12-14"],
+    "amz": [4.3, 22504, "2026-12-14"],
+    "aud": [4.5, 2897, "2026-12-14"]
+   }
+  },
+  "this-book-made-me-think-of-you-2026": {
+   "t": "This Book Made Me Think of You",
+   "y": 2026,
+   "by": "Libby Page",
+   "g": "Romance / Fiction",
+   "sum": "After a heartbreaking loss, a bookseller leaves behind curated books for a grieving friend to read over a year of healing and discovery.",
+   "img": "b10527843",
+   "aw": ["Goodreads Choice: Romance 2026 (nominee)"],
+   "ids": {
+    "gr": "232794526"
+   },
+   "s": {
+    "gr": [4.29, 194136, "2026-12-14"],
+    "amz": [4.5, 23053, "2026-12-14"],
+    "aud": [4.6, 3465, "2026-12-14"]
+   }
+  },
+  "we-burned-so-bright-2026": {
+   "t": "We Burned So Bright",
+   "y": 2026,
+   "by": "T.J. Klune",
+   "g": "Science Fiction / Fantasy",
+   "sum": "A heartfelt speculative tale of found family, second chances, and holding onto warmth as the world approaches an ending.",
+   "img": "b15132877",
+   "aw": ["Goodreads Choice: Science Fiction 2026 (nominee)"],
+   "ids": {
+    "gr": "231126885"
+   },
+   "s": {
+    "gr": [4.15, 66536, "2026-12-14"],
+    "amz": [4.4, 3909, "2026-12-14"],
+    "aud": [4.6, 740, "2026-12-14"]
+   }
+  },
+  "the-sixth-faction-2026": {
+   "t": "The Sixth Faction",
+   "y": 2026,
+   "by": "Veronica Roth",
+   "g": "Young Adult / Dystopian",
+   "sum": "In an alternate reimagining of the Choosing Ceremony, Tris Prior steps onto an uncharted path that fractures every faction rule.",
+   "img": "b15266390",
+   "aw": ["Goodreads Choice: Young Adult Fantasy & Sci-Fi 2026 (nominee)"],
+   "ids": {
+    "gr": "246301046"
+   },
+   "s": {
+    "gr": [4.01, 25755, "2026-12-14"],
+    "amz": [4.4, 1839, "2026-12-14"],
+    "aud": [4.6, 483, "2026-12-14"]
+   }
+  },
+  "in-her-own-league-2026": {
+   "t": "In Her Own League",
+   "y": 2026,
+   "by": "Liz Tomforde",
+   "g": "Romance",
+   "sum": "A driven sports reporter and a guarded pro athlete clash off the field while navigating ambition, public scrutiny, and undeniable chemistry.",
+   "img": "b15231721",
+   "aw": ["Goodreads Choice: Romance 2026 (nominee)"],
+   "ids": {
+    "gr": "230926478"
+   },
+   "s": {
+    "gr": [4.28, 244657, "2026-12-14"],
+    "amz": [4.5, 65776, "2026-12-14"],
+    "aud": [4.8, 3850, "2026-12-14"]
+   }
+  },
+  "this-kingdom-will-not-kill-me-2026": {
+   "t": "This Kingdom Will Not Kill Me",
+   "y": 2026,
+   "by": "Ilona Andrews",
+   "g": "Fantasy",
+   "sum": "Thrown into a brutal magical empire without her old powers, a fierce diplomat must survive royal intrigue, monsters, and a deadly mage.",
+   "img": "b15224784",
+   "aw": ["Goodreads Choice: Fantasy 2026 (nominee)"],
+   "ids": {
+    "gr": "231680045"
+   },
+   "s": {
+    "gr": [4.38, 68243, "2026-12-14"],
+    "amz": [4.7, 14346, "2026-12-14"],
+    "aud": [4.8, 2734, "2026-12-14"]
+   }
+  },
+  "the-book-witch-2026": {
+   "t": "The Book Witch",
+   "y": 2026,
+   "by": "Meg Shaffer",
+   "g": "Fantasy",
+   "sum": "In a quiet town where stories carry faint magic, a reclusive librarian discovers a cursed manuscript tied to a decades-old disappearance.",
+   "img": "b15208007",
+   "aw": ["Goodreads Choice: Fantasy 2026 (nominee)"],
+   "ids": {
+    "gr": "238226952"
+   },
+   "s": {
+    "gr": [3.99, 48617, "2026-12-14"],
+    "amz": [4.2, 3100, "2026-12-14"],
+    "aud": [4.6, 559, "2026-12-14"]
+   }
+  },
+  "protocols-2026": {
+   "t": "Protocols",
+   "y": 2026,
+   "by": "Andrew D. Huberman",
+   "g": "Science / Health",
+   "sum": "An evidence-based guide from neuroscientist Andrew Huberman distilling practical daily routines for sleep, focus, stress, and long-term health.",
+   "img": "b15143604",
+   "cw": 12,
+   "ids": {
+    "gr": "214151287"
+   },
+   "s": {
+    "gr": [4.13, 2757, "2026-12-14"],
+    "amz": [4.6, 1103, "2026-12-14"],
+    "aud": [4.5, 285, "2026-12-14"]
+   }
+  },
+  "blockers-2026": {
+   "t": "Blockers",
+   "y": 2026,
+   "by": "Michael Lewis",
+   "g": "Business / Nonfiction",
+   "sum": "Michael Lewis profiles the iconoclasts, engineers, and misfits fighting hidden bottlenecks across modern technology, finance, and government.",
+   "img": "b15273046",
+   "cw": 5,
+   "ids": {
+    "gr": "250243861"
+   },
+   "s": {
+    "gr": [4.16, 4013, "2026-12-14"],
+    "amz": [4.4, 1719, "2026-12-14"],
+    "aud": [4.7, 401, "2026-12-14"]
+   }
+  },
+  "beneath-a-midnight-moon-2026": {
+   "t": "Beneath a Midnight Moon",
+   "y": 2026,
+   "by": "Catherine Cowles",
+   "g": "Romance",
+   "sum": "Seeking shelter in a quiet mountain town, a woman hiding from her past crosses paths with a fiercely protective local.",
+   "img": "nb65",
+   "ids": {
+    "gr": "252778343"
+   },
+   "s": {
+    "gr": [4.35, 18651, "2026-12-14"],
+    "amz": [4.5, 7173, "2026-12-14"],
+    "aud": [4.8, 999, "2026-12-14"]
+   }
+  },
+  "the-fall-of-the-crowned-king-2026": {
+   "t": "The Fall of the Crowned King",
+   "y": 2026,
+   "by": "Amber V. Nicole",
+   "g": "Fantasy Romance",
+   "sum": "As kingdoms fracture and ancient oaths awaken, a cursed ruler and a rebel queen fight to survive the war they ignited.",
+   "img": "b15229185",
+   "ids": {
+    "gr": "249023037"
+   },
+   "s": {
+    "gr": [4.55, 6770, "2026-12-14"],
+    "amz": [4.6, 2820, "2026-12-14"],
+    "aud": [4.9, 259, "2026-12-14"]
+   }
+  },
+  "flesh-2025": {
+   "t": "Flesh",
+   "y": 2025,
+   "by": "David Szalay",
+   "g": "Fiction",
+   "sum": "Spanning decades from a Hungarian housing estate to London's elite circles, a quiet man's life is shaped by desire, money, and detachment.",
+   "img": "b15110590",
+   "aw": ["Booker Prize 2025"],
+   "ids": {
+    "gr": "214152261"
+   },
+   "s": {
+    "gr": [3.68, 113809, "2026-12-14"],
+    "amz": [4, 21841, "2026-12-14"],
+    "aud": [3.9, 485, "2026-12-14"]
+   }
+  },
+  "heart-lamp-2025": {
+   "t": "Heart Lamp",
+   "y": 2025,
+   "by": "Banu Mushtaq",
+   "g": "Fiction",
+   "sum": "Twelve sharp, compassionate stories illuminating the resilience, humor, and quiet rebellions of women across southern India.",
+   "img": "b15179945",
+   "aw": ["International Booker Prize 2025"],
+   "ids": {
+    "gr": "205544315"
+   },
+   "s": {
+    "gr": [3.78, 13181, "2026-12-14"],
+    "amz": [4.3, 2668, "2026-12-14"],
+    "aud": [3.8, 28, "2026-12-14"]
+   }
+  },
+  "the-true-true-story-of-raja-the-gullible-2025": {
+   "t": "The True True Story of Raja the Gullible",
+   "y": 2025,
+   "by": "Rabih Alameddine",
+   "g": "Fiction",
+   "sum": "A tender, darkly funny story of a sixty-three-year-old Lebanese philosophy teacher, his fiery octogenarian mother, and a baffling American trip.",
+   "img": "b15133619",
+   "aw": ["National Book Award: Fiction 2025"],
+   "ids": {
+    "gr": "228110355"
+   },
+   "s": {
+    "gr": [4.02, 16780, "2026-12-14"],
+    "amz": [4.4, 2677, "2026-12-14"],
+    "aud": [4.4, 250, "2026-12-14"]
+   }
+  },
+  "one-day-everyone-will-have-always-been-against-this-2025": {
+   "t": "One Day, Everyone Will Have Always Been Against This",
+   "y": 2025,
+   "by": "Omar El Akkad",
+   "g": "Memoir / History",
+   "sum": "An urgent moral reckoning on war, media silence, and exile by novelist and former journalist Omar El Akkad.",
+   "img": "b14833469",
+   "aw": ["National Book Award: Nonfiction 2025"],
+   "ids": {
+    "gr": "213870084"
+   },
+   "s": {
+    "gr": [4.54, 88430, "2026-12-14"],
+    "amz": [4.6, 4239, "2026-12-14"],
+    "aud": [4.8, 1499, "2026-12-14"]
+   }
+  },
+  "the-safekeep-2024": {
+   "t": "The Safekeep",
+   "y": 2024,
+   "by": "Yael van der Wouden",
+   "g": "Historical Fiction",
+   "sum": "In the summer of 1961, a guarded Dutch woman hosting her brother's lively girlfriend uncovers a hidden history inside their country house.",
+   "img": "b14631041",
+   "aw": ["Women's Prize for Fiction 2025", "Booker Prize 2024 (nominee)"],
+   "ids": {
+    "gr": "199798201"
+   },
+   "s": {
+    "gr": [4.04, 174188, "2026-12-14"],
+    "amz": [4.3, 21970, "2026-12-14"],
+    "aud": [4.2, 945, "2026-12-14"]
+   }
+  },
+  "the-story-of-a-heart-2024": {
+   "t": "The Story of a Heart",
+   "y": 2024,
+   "by": "Rachel Clarke",
+   "g": "Science / Health",
+   "sum": "Palliative-care doctor Rachel Clarke follows the parallel journeys of two children—and two families—bound together by a heart transplant.",
+   "img": "b8246219",
+   "aw": ["Women's Prize for Non-Fiction 2025"],
+   "ids": {
+    "gr": "207293869"
+   },
+   "s": {
+    "gr": [4.6, 5087, "2026-12-14"],
+    "amz": [4.7, 1444, "2026-12-14"],
+    "aud": [4.9, 30, "2026-12-14"]
+   }
+  },
+  "the-thinking-machine-2025": {
+   "t": "The Thinking Machine",
+   "y": 2025,
+   "by": "Stephen Witt",
+   "g": "Business / Science",
+   "sum": "How Jensen Huang built Nvidia from a scrappy graphics-chip startup into the indispensable engine of the global AI boom.",
+   "img": "b15131358",
+   "aw": ["FT Business Book of the Year 2025"],
+   "ids": {
+    "gr": "211399783"
+   },
+   "s": {
+    "gr": [4.27, 6815, "2026-12-14"],
+    "amz": [4.6, 1267, "2026-12-14"],
+    "aud": [4.7, 570, "2026-12-14"]
+   }
+  },
+  "wild-dark-shore-2025": {
+   "t": "Wild Dark Shore",
+   "y": 2025,
+   "by": "Charlotte McConaghy",
+   "g": "Fiction / Mystery",
+   "sum": "On a storm-battered subantarctic research island, a caretaker family pulls a mysterious woman from the sea as the ocean closes in.",
+   "img": "b15256799",
+   "aw": ["Book of the Month: Book of the Year 2025"],
+   "ids": {
+    "gr": "231127223"
+   },
+   "s": {
+    "gr": [4.04, 699838, "2026-12-14"],
+    "amz": [4.3, 78243, "2026-12-14"],
+    "aud": [4.2, 6689, "2026-12-14"]
+   }
+  },
+  "bury-our-bones-in-the-midnight-soil-2025": {
+   "t": "Bury Our Bones in the Midnight Soil",
+   "y": 2025,
+   "by": "V.E. Schwab",
+   "g": "Fantasy / Horror",
+   "sum": "Three women across centuries—in 1532 Spain, 1827 London, and 2019 Boston—are bound by hunger, rage, and dark immortality.",
+   "img": "b15093836",
+   "aw": ["Goodreads Choice: Fantasy 2025"],
+   "ids": {
+    "gr": "215020997"
+   },
+   "s": {
+    "gr": [3.86, 257756, "2026-12-14"],
+    "amz": [4.1, 16208, "2026-12-14"],
+    "aud": [4.4, 4260, "2026-12-14"]
+   }
+  },
+  "not-quite-dead-yet-2025": {
+   "t": "Not Quite Dead Yet",
+   "y": 2025,
+   "by": "Holly Jackson",
+   "g": "Mystery / Thriller",
+   "sum": "Given seven days to live after a brutal attack, a fiercely determined young woman sets out to solve her own murder before time runs out.",
+   "img": "b15138943",
+   "aw": ["Goodreads Choice: Mystery & Thriller 2025"],
+   "ids": {
+    "gr": "220223963"
+   },
+   "s": {
+    "gr": [3.97, 286774, "2026-12-14"],
+    "amz": [4.1, 18555, "2026-12-14"],
+    "aud": [4, 2058, "2026-12-14"]
+   }
+  },
+  "the-compound-2025": {
+   "t": "The Compound",
+   "y": 2025,
+   "by": "Aisling Rawle",
+   "g": "Science Fiction / Dystopian",
+   "sum": "Ten contestants on a brutal reality show inside an isolated desert compound play for luxury prizes—while the outside world seems to burn.",
+   "img": "b15162014",
+   "aw": ["Goodreads Choice: Science Fiction 2025"],
+   "ids": {
+    "gr": "218460337"
+   },
+   "s": {
+    "gr": [3.52, 186083, "2026-12-14"],
+    "amz": [3.7, 15692, "2026-12-14"],
+    "aud": [3.9, 1234, "2026-12-14"]
+   }
+  },
+  "witchcraft-for-wayward-girls-2025": {
+   "t": "Witchcraft for Wayward Girls",
+   "y": 2025,
+   "by": "Grady Hendrix",
+   "g": "Horror",
+   "sum": "Sent to a 1970 Florida home for unwed mothers, four teenagers discover an occult book that offers dangerous power over their captors.",
+   "img": "b14833775",
+   "aw": ["Goodreads Choice: Horror 2025", "Bram Stoker Award 2026 (nominee)"],
+   "ids": {
+    "gr": "207611566"
+   },
+   "s": {
+    "gr": [3.87, 168050, "2026-12-14"],
+    "amz": [4.2, 12479, "2026-12-14"],
+    "aud": [4.3, 3196, "2026-12-14"]
+   }
+  },
+  "alchemised-2025": {
+   "t": "Alchemised",
+   "y": 2025,
+   "by": "SenLinYu",
+   "g": "Fantasy Romance",
+   "sum": "In a war-ravaged world of necromancy and alchemy, an amnesiac healer is held captive by a ruthless commander guarding her buried memories.",
+   "img": "b15137810",
+   "aw": ["Goodreads Choice: Debut Novel 2025"],
+   "ids": {
+    "gr": "222490389"
+   },
+   "s": {
+    "gr": [4.29, 408988, "2026-12-14"],
+    "amz": [4.7, 45329, "2026-12-14"],
+    "aud": [4.6, 14377, "2026-12-14"]
+   }
+  },
+  "the-house-of-my-mother-2025": {
+   "t": "The House of My Mother",
+   "y": 2025,
+   "by": "Shari Franke",
+   "g": "Memoir",
+   "sum": "Shari Franke's candid memoir of growing up inside a viral family-vlog empire and breaking free from her mother's control.",
+   "img": "b15199952",
+   "aw": ["Goodreads Choice: Memoir 2025"],
+   "ids": {
+    "gr": "214151420"
+   },
+   "s": {
+    "gr": [4.25, 235283, "2026-12-14"],
+    "amz": [4.6, 16005, "2026-12-14"],
+    "aud": [4.8, 9514, "2026-12-14"]
+   }
+  },
+  "how-to-kill-a-witch-2025": {
+   "t": "How to Kill a Witch",
+   "y": 2025,
+   "by": "Claire Mitchell, Zoe Venditozzi",
+   "g": "History",
+   "sum": "A gripping history of Scotland's witch trials, reclaiming the real women accused and examining how fear and misogyny fueled the persecutions.",
+   "img": "b15208850",
+   "aw": ["Goodreads Choice: History & Biography 2025"],
+   "ids": {
+    "gr": "222476092"
+   },
+   "s": {
+    "gr": [3.82, 25357, "2026-12-14"],
+    "amz": [4.2, 1350, "2026-12-14"],
+    "aud": [4.4, 155, "2026-12-14"]
+   }
+  },
+  "fake-skating-2025": {
+   "t": "Fake Skating",
+   "y": 2025,
+   "by": "Lynn Painter",
+   "g": "Young Adult / Romance",
+   "sum": "When childhood friends reunite in a hockey-obsessed Minnesota town, a fake-dating pact quickly turns into real feelings on and off the ice.",
+   "img": "b15139935",
+   "aw": ["Goodreads Choice: Young Adult Fiction 2025"],
+   "ids": {
+    "gr": "223262140"
+   },
+   "s": {
+    "gr": [4.24, 152566, "2026-12-14"],
+    "amz": [4.5, 8258, "2026-12-14"],
+    "aud": [4.7, 447, "2026-12-14"]
    }
   }
  },
@@ -8420,7 +10505,7 @@
     },
     {
      "w": "the-ballad-of-falling-dragons-2026",
-     "no": "#2 · New"
+     "no": "#2"
     }
    ]
   },
@@ -8455,46 +10540,6 @@
     {
      "w": "the-exquisite-torment-of-loving-your-enemy-2026",
      "no": "#2 · New"
-    }
-   ]
-  },
-  "dungeon-crawler-carl-2": {
-   "t": "Dungeon Crawler Carl",
-   "by": "Matt Dinniman",
-   "g": "LitRPG / Fantasy",
-   "sum": "After an alien game show demolishes Earth, a man and his ex-girlfriend's prize-winning cat fight floor by floor through a deadly, absurdly funny dungeon broadcast to the galaxy.",
-   "members": [
-    {
-     "w": "dungeon-crawler-carl-2021",
-     "no": "#1"
-    },
-    {
-     "w": "carl-s-doomsday-scenario-2021",
-     "no": "#2"
-    },
-    {
-     "w": "the-dungeon-anarchist-s-cookbook-2021",
-     "no": "#3"
-    },
-    {
-     "w": "the-gate-of-the-feral-gods-2021",
-     "no": "#4"
-    },
-    {
-     "w": "the-butcher-s-masquerade-2022",
-     "no": "#5"
-    },
-    {
-     "w": "the-eye-of-the-bedlam-bride-2023",
-     "no": "#6"
-    },
-    {
-     "w": "this-inevitable-ruin-2025",
-     "no": "#7"
-    },
-    {
-     "w": "a-parade-of-horribles-2026",
-     "no": "#8 · New"
     }
    ]
   },
@@ -9641,11 +11686,115 @@
      "no": "#3"
     }
    ]
+  },
+  "shadow-of-the-leviathan": {
+   "t": "Shadow of the Leviathan",
+   "by": "Robert Jackson Bennett",
+   "g": "Fantasy / Mystery",
+   "sum": "In a rain-drenched empire engineered with monster blood and bio-alchemy, an eccentric, blindfolded investigator and her eidetic-memory apprentice untangle impossible murders.",
+   "members": [
+    {
+     "w": "the-tainted-cup-2024",
+     "no": "#1"
+    },
+    {
+     "w": "a-drop-of-corruption-2025",
+     "no": "#2"
+    },
+    {
+     "w": "a-trade-of-blood-2026",
+     "no": "#3"
+    }
+   ]
+  },
+  "shadow-of-the-leviathan-cur": {
+   "t": "Shadow of the Leviathan",
+   "by": "Robert Jackson Bennett",
+   "g": "Fantasy / Mystery",
+   "sum": "In a rain-drenched empire engineered with monster blood and bio-alchemy, an eccentric, blindfolded investigator and her eidetic-memory apprentice untangle impossible murders.",
+   "members": [
+    {
+     "w": "the-tainted-cup-2024",
+     "no": "#1"
+    },
+    {
+     "w": "a-drop-of-corruption-2025",
+     "no": "#2"
+    },
+    {
+     "w": "a-trade-of-blood-2026",
+     "no": "#3 · New"
+    }
+   ]
+  },
+  "a-court-of-thorns-and-roses": {
+   "t": "A Court of Thorns and Roses",
+   "by": "Sarah J. Maas",
+   "g": "Fantasy Romance",
+   "sum": "A mortal huntress drawn into the enchanted, treacherous realm of Prythian finds herself at the center of faerie court politics, ancient curses, and looming war.",
+   "members": [
+    {
+     "w": "a-court-of-thorns-and-roses-2015",
+     "no": "#1"
+    },
+    {
+     "w": "a-court-of-mist-and-fury-2016",
+     "no": "#2"
+    },
+    {
+     "w": "a-court-of-wings-and-ruin-2017",
+     "no": "#3"
+    },
+    {
+     "w": "a-court-of-frost-and-starlight-2018",
+     "no": "#4"
+    },
+    {
+     "w": "a-court-of-silver-flames-2021",
+     "no": "#5"
+    },
+    {
+     "w": "a-court-of-splintered-harmony-2026",
+     "no": "#6"
+    }
+   ]
+  },
+  "a-court-of-thorns-and-roses-cur": {
+   "t": "A Court of Thorns and Roses",
+   "by": "Sarah J. Maas",
+   "g": "Fantasy Romance",
+   "sum": "A mortal huntress drawn into the enchanted, treacherous realm of Prythian finds herself at the center of faerie court politics, ancient curses, and looming war.",
+   "members": [
+    {
+     "w": "a-court-of-thorns-and-roses-2015",
+     "no": "#1"
+    },
+    {
+     "w": "a-court-of-mist-and-fury-2016",
+     "no": "#2"
+    },
+    {
+     "w": "a-court-of-wings-and-ruin-2017",
+     "no": "#3"
+    },
+    {
+     "w": "a-court-of-frost-and-starlight-2018",
+     "no": "#4"
+    },
+    {
+     "w": "a-court-of-silver-flames-2021",
+     "no": "#5"
+    },
+    {
+     "w": "a-court-of-splintered-harmony-2026",
+     "no": "#6 · New"
+    }
+   ]
   }
  },
  "lists": {
-  "M": ["dungeon-crawler-carl", "harry-potter", "throne-of-glass", "the-empyrean", "the-hunger-games", "project-hail-mary-2021", "can-t-hurt-me-2018", "becoming-2018", "atomic-habits-2018", "born-a-crime-2016", "greenlights-2020", "the-martian-2011", "where-the-crawdads-sing-2018", "the-midnight-library-2020", "i-m-glad-my-mom-died-2022", "the-nightingale-2015", "house-of-earth-and-blood-2020", "theo-of-golden-2025", "the-correspondent-2025", "the-seven-husbands-of-evelyn-hugo-2017", "lessons-in-chemistry-2022", "a-court-of-thorns-and-roses-2015", "verity-2019", "the-invisible-life-of-addie-larue-2020", "all-the-light-we-cannot-see-2014", "the-let-them-theory-2024", "the-four-winds-2021", "the-love-hypothesis-2021", "malibu-rising-2021", "the-great-alone-2018", "the-women-2024", "remarkably-bright-creatures-2022", "daisy-jones-and-the-six-2019", "the-7-habits-of-highly-effective-people-1989", "educated-2018", "the-song-of-achilles-2011", "circe-2018", "the-book-thief-2005", "the-help-2009", "the-dutch-house-2019", "cloud-cuckoo-land-2021", "the-vanishing-half-2020", "anxious-people-2020", "the-lincoln-highway-2021", "tomorrow-and-tomorrow-and-tomorrow-2022", "demon-copperhead-2022", "carrie-soto-is-back-2022", "the-rose-code-2021", "the-alice-network-2017", "the-tattooist-of-auschwitz-2018", "a-promised-land-2020", "caste-2020", "sapiens-2011", "the-psychology-of-money-2020", "the-power-of-habit-2012", "shoe-dog-2016", "bad-blood-2018", "empire-of-pain-2021", "the-wager-2023", "killers-of-the-flower-moon-2017", "the-boys-in-the-boat-2013", "unbroken-2010", "the-immortal-life-of-henrietta-lacks-2010", "the-glass-castle-2005", "when-breath-becomes-air-2016", "outlive-2023", "why-we-sleep-2017", "the-subtle-art-of-not-giving-a-f-ck-2016", "gone-girl-2012", "the-girl-on-the-train-2015", "big-little-lies-2014", "the-silent-patient-2019", "the-maid-2022", "the-housemaid-2022", "none-of-this-is-true-2023", "the-guest-list-2020", "the-paris-apartment-2022", "the-thursday-murder-club-2020", "magpie-murders-2016", "the-lincoln-lawyer-2005", "atmosphere-2025", "the-calamity-club-2026", "mad-mabel-2026", "yesteryear-2026", "hollow-bones-2026", "the-french-illusion-2026", "a-man-called-ove-2012", "the-kite-runner-2003", "a-thousand-splendid-suns-2007", "pachinko-2017", "the-covenant-of-water-2023", "lonesome-dove-1985", "hamnet-2020", "the-road-2006", "life-of-pi-2001", "just-mercy-2014", "the-body-keeps-the-score-2014", "thinking-fast-and-slow-2011", "into-thin-air-1997", "the-pillars-of-the-earth-1989", "threshing-day-2026", "the-warmth-of-other-suns-2010", "the-new-jim-crow-2010", "say-nothing-2018", "evicted-2016", "team-of-rivals-2005", "never-split-the-difference-2016", "never-finished-2022", "daring-greatly-2012", "the-four-agreements-1997", "extreme-ownership-2015", "the-gifts-of-imperfection-2010", "the-stand-1978", "11-22-63-2011", "being-mortal-2014", "braiding-sweetgrass-2013", "adult-children-of-emotionally-immature-parents-2015", "cosmos-1980", "the-anxious-generation-2024", "how-not-to-die-2015", "an-immense-world-2022", "the-emperor-of-all-maladies-2010", "reminders-of-him-2022", "play-along-2024", "the-right-move-2023", "just-for-the-summer-2024", "yours-truly-2023", "part-of-your-world-2022", "the-notebook-1996", "love-and-other-words-2018", "the-stormlight-archive", "mistborn", "the-kingkiller-chronicle", "a-song-of-ice-and-fire", "six-of-crows", "percy-jackson-and-the-olympians", "hierarchy", "red-rising", "the-expanse", "the-murderbot-diaries", "arc-of-a-scythe", "bobiverse", "remembrance-of-earths-past", "boys-of-tommen-johnny-and-shannon", "it-ends-with-us", "me-before-you", "he-who-fights-with-monsters", "warformed-stormweaver", "the-primal-hunter", "defiance-of-the-fall", "all-the-skills", "completionist-chronicles", "awaken-online", "the-wandering-inn", "the-ripple-system", "system-universe", "james-2024", "the-god-of-the-woods-2024", "all-the-colors-of-the-dark-2024", "martyr-2024", "intermezzo-2024", "careless-people-2025", "my-friends-2025", "great-big-beautiful-life-2025", "katabasis-2025", "everything-is-tuberculosis-2025", "the-goldfinch-2013", "the-ocean-at-the-end-of-the-lane-2013", "and-the-mountains-echoed-2013", "wolf-hall-2009", "cutting-for-stone-2009", "the-sweetness-at-the-bottom-of-the-pie-2009", "the-guernsey-literary-and-potato-peel-pie-society-2008", "the-art-of-racing-in-the-rain-2008", "outliers-2008", "the-brief-wondrous-life-of-oscar-wao-2007", "water-for-elephants-2006", "world-war-z-2006", "the-looming-tower-2006", "cloud-atlas-2004", "jonathan-strange-and-mr-norrell-2004", "gilead-2004", "the-plot-against-america-2004", "my-sister-s-keeper-2004", "the-devil-in-the-white-city-2003", "the-time-traveler-s-wife-2003", "the-curious-incident-of-the-dog-in-the-night-time-2003", "moneyball-2003", "middlesex-2002", "coraline-2002", "the-lovely-bones-2002", "everything-is-illuminated-2002", "the-corrections-2001", "american-gods-2001", "atonement-2001", "the-shadow-of-the-wind-2001", "the-secret-life-of-bees-2001", "seabiscuit-2001", "the-amazing-adventures-of-kavalier-and-clay-2000", "kitchen-confidential-2000", "the-tipping-point-2000", "white-teeth-2000", "the-perks-of-being-a-wallflower-1999", "interpreter-of-maladies-1999", "holes-1998", "the-poisonwood-bible-1998", "angela-s-ashes-1996", "into-the-wild-1996", "blindness-1995", "a-fine-balance-1995", "the-diamond-age-1995", "midnight-in-the-garden-of-good-and-evil-1994", "the-hot-zone-1994", "snow-falling-on-cedars-1994", "the-giver-1993", "the-shipping-news-1993", "a-lesson-before-dying-1993", "the-secret-history-1992", "snow-crash-1992", "the-english-patient-1992", "wild-swans-1991", "sophie-s-world-1991", "jurassic-park-1990", "the-things-they-carried-1990", "good-omens-1990", "the-remains-of-the-day-1989", "the-joy-luck-club-1989", "the-alchemist-1988", "a-brief-history-of-time-1988", "matilda-1988", "beloved-1987", "norwegian-wood-1987", "misery-1987", "it-1986", "hatchet-1986", "howl-s-moving-castle-1986", "blood-meridian-1985", "neuromancer-1984", "the-unbearable-lightness-of-being-1984", "pet-sematary-1983", "the-mists-of-avalon-1983", "the-color-purple-1982", "the-house-of-the-spirits-1982", "midnight-s-children-1981", "red-dragon-1981", "the-name-of-the-rose-1980", "a-confederacy-of-dunces-1980", "kindred-1979", "the-world-according-to-garp-1978", "the-shining-1977", "song-of-solomon-1977", "the-silmarillion-1977", "the-selfish-gene-1976", "roots-1976", "shogun-1975", "salem-s-lot-1975", "carrie-1974", "gravity-s-rainbow-1973", "watership-down-1972", "invisible-cities-1972", "fear-and-loathing-in-las-vegas-1971", "the-lathe-of-heaven-1971", "the-bluest-eye-1970", "deliverance-1970", "sophie-s-choice-1979", "tinker-tailor-soldier-spy-1974", "breakfast-of-champions-1973", "the-48-laws-of-power-1998", "the-power-of-now-1997", "alexander-hamilton-2004", "ready-player-one-2011", "the-daily-stoic-2016", "friends-lovers-and-the-big-terrible-thing-2022", "1929-2025", "strangers-2026", "nobody-s-girl-2025", "the-handmaids-tale", "silo", "earthseed", "the-maze-runner", "divergent", "the-passage", "unwind", "legend", "maddaddam", "chaos-walking", "the-broken-earth", "station-eleven-2014", "never-let-me-go-2005", "swan-song-1987", "battle-royale-1999", "the-dog-stars-2012", "the-long-walk-1979", "the-running-man-1982", "the-girl-with-all-the-gifts-2014", "i-who-have-never-known-men-1995", "one-second-after-2009", "klara-and-the-sun-2021", "the-memory-police-1994", "tender-is-the-flesh-2017", "chain-gang-all-stars-2023", "the-children-of-men-1992"],
+  "M": ["dungeon-crawler-carl", "harry-potter", "throne-of-glass", "the-empyrean", "the-hunger-games", "project-hail-mary-2021", "can-t-hurt-me-2018", "becoming-2018", "atomic-habits-2018", "born-a-crime-2016", "greenlights-2020", "the-martian-2011", "where-the-crawdads-sing-2018", "the-midnight-library-2020", "i-m-glad-my-mom-died-2022", "the-nightingale-2015", "house-of-earth-and-blood-2020", "theo-of-golden-2025", "the-correspondent-2025", "the-seven-husbands-of-evelyn-hugo-2017", "lessons-in-chemistry-2022", "verity-2019", "the-invisible-life-of-addie-larue-2020", "all-the-light-we-cannot-see-2014", "the-let-them-theory-2024", "the-four-winds-2021", "the-love-hypothesis-2021", "malibu-rising-2021", "the-great-alone-2018", "the-women-2024", "remarkably-bright-creatures-2022", "daisy-jones-and-the-six-2019", "the-7-habits-of-highly-effective-people-1989", "educated-2018", "the-song-of-achilles-2011", "circe-2018", "the-book-thief-2005", "the-help-2009", "the-dutch-house-2019", "cloud-cuckoo-land-2021", "the-vanishing-half-2020", "anxious-people-2020", "the-lincoln-highway-2021", "tomorrow-and-tomorrow-and-tomorrow-2022", "demon-copperhead-2022", "carrie-soto-is-back-2022", "the-rose-code-2021", "the-alice-network-2017", "the-tattooist-of-auschwitz-2018", "a-promised-land-2020", "caste-2020", "sapiens-2011", "the-psychology-of-money-2020", "the-power-of-habit-2012", "shoe-dog-2016", "bad-blood-2018", "empire-of-pain-2021", "the-wager-2023", "killers-of-the-flower-moon-2017", "the-boys-in-the-boat-2013", "unbroken-2010", "the-immortal-life-of-henrietta-lacks-2010", "the-glass-castle-2005", "when-breath-becomes-air-2016", "outlive-2023", "why-we-sleep-2017", "the-subtle-art-of-not-giving-a-f-ck-2016", "gone-girl-2012", "the-girl-on-the-train-2015", "big-little-lies-2014", "the-silent-patient-2019", "the-maid-2022", "the-housemaid-2022", "none-of-this-is-true-2023", "the-guest-list-2020", "the-paris-apartment-2022", "the-thursday-murder-club-2020", "magpie-murders-2016", "the-lincoln-lawyer-2005", "atmosphere-2025", "the-calamity-club-2026", "mad-mabel-2026", "yesteryear-2026", "hollow-bones-2026", "the-french-illusion-2026", "a-man-called-ove-2012", "the-kite-runner-2003", "a-thousand-splendid-suns-2007", "pachinko-2017", "the-covenant-of-water-2023", "lonesome-dove-1985", "hamnet-2020", "the-road-2006", "life-of-pi-2001", "just-mercy-2014", "the-body-keeps-the-score-2014", "thinking-fast-and-slow-2011", "into-thin-air-1997", "the-pillars-of-the-earth-1989", "threshing-day-2026", "the-warmth-of-other-suns-2010", "the-new-jim-crow-2010", "say-nothing-2018", "evicted-2016", "team-of-rivals-2005", "never-split-the-difference-2016", "never-finished-2022", "daring-greatly-2012", "the-four-agreements-1997", "extreme-ownership-2015", "the-gifts-of-imperfection-2010", "the-stand-1978", "11-22-63-2011", "being-mortal-2014", "braiding-sweetgrass-2013", "adult-children-of-emotionally-immature-parents-2015", "cosmos-1980", "the-anxious-generation-2024", "how-not-to-die-2015", "an-immense-world-2022", "the-emperor-of-all-maladies-2010", "reminders-of-him-2022", "play-along-2024", "the-right-move-2023", "just-for-the-summer-2024", "yours-truly-2023", "part-of-your-world-2022", "the-notebook-1996", "love-and-other-words-2018", "the-stormlight-archive", "mistborn", "the-kingkiller-chronicle", "a-song-of-ice-and-fire", "six-of-crows", "percy-jackson-and-the-olympians", "hierarchy", "red-rising", "the-expanse", "the-murderbot-diaries", "arc-of-a-scythe", "bobiverse", "remembrance-of-earths-past", "boys-of-tommen-johnny-and-shannon", "it-ends-with-us", "me-before-you", "he-who-fights-with-monsters", "warformed-stormweaver", "the-primal-hunter", "defiance-of-the-fall", "all-the-skills", "completionist-chronicles", "awaken-online", "the-wandering-inn", "the-ripple-system", "system-universe", "james-2024", "the-god-of-the-woods-2024", "all-the-colors-of-the-dark-2024", "martyr-2024", "intermezzo-2024", "careless-people-2025", "my-friends-2025", "great-big-beautiful-life-2025", "katabasis-2025", "everything-is-tuberculosis-2025", "the-goldfinch-2013", "the-ocean-at-the-end-of-the-lane-2013", "and-the-mountains-echoed-2013", "wolf-hall-2009", "cutting-for-stone-2009", "the-sweetness-at-the-bottom-of-the-pie-2009", "the-guernsey-literary-and-potato-peel-pie-society-2008", "the-art-of-racing-in-the-rain-2008", "outliers-2008", "the-brief-wondrous-life-of-oscar-wao-2007", "water-for-elephants-2006", "world-war-z-2006", "the-looming-tower-2006", "cloud-atlas-2004", "jonathan-strange-and-mr-norrell-2004", "gilead-2004", "the-plot-against-america-2004", "my-sister-s-keeper-2004", "the-devil-in-the-white-city-2003", "the-time-traveler-s-wife-2003", "the-curious-incident-of-the-dog-in-the-night-time-2003", "moneyball-2003", "middlesex-2002", "coraline-2002", "the-lovely-bones-2002", "everything-is-illuminated-2002", "the-corrections-2001", "american-gods-2001", "atonement-2001", "the-shadow-of-the-wind-2001", "the-secret-life-of-bees-2001", "seabiscuit-2001", "the-amazing-adventures-of-kavalier-and-clay-2000", "kitchen-confidential-2000", "the-tipping-point-2000", "white-teeth-2000", "the-perks-of-being-a-wallflower-1999", "interpreter-of-maladies-1999", "holes-1998", "the-poisonwood-bible-1998", "angela-s-ashes-1996", "into-the-wild-1996", "blindness-1995", "a-fine-balance-1995", "the-diamond-age-1995", "midnight-in-the-garden-of-good-and-evil-1994", "the-hot-zone-1994", "snow-falling-on-cedars-1994", "the-giver-1993", "the-shipping-news-1993", "a-lesson-before-dying-1993", "the-secret-history-1992", "snow-crash-1992", "the-english-patient-1992", "wild-swans-1991", "sophie-s-world-1991", "jurassic-park-1990", "the-things-they-carried-1990", "good-omens-1990", "the-remains-of-the-day-1989", "the-joy-luck-club-1989", "the-alchemist-1988", "a-brief-history-of-time-1988", "matilda-1988", "beloved-1987", "norwegian-wood-1987", "misery-1987", "it-1986", "hatchet-1986", "howl-s-moving-castle-1986", "blood-meridian-1985", "neuromancer-1984", "the-unbearable-lightness-of-being-1984", "pet-sematary-1983", "the-mists-of-avalon-1983", "the-color-purple-1982", "the-house-of-the-spirits-1982", "midnight-s-children-1981", "red-dragon-1981", "the-name-of-the-rose-1980", "a-confederacy-of-dunces-1980", "kindred-1979", "the-world-according-to-garp-1978", "the-shining-1977", "song-of-solomon-1977", "the-silmarillion-1977", "the-selfish-gene-1976", "roots-1976", "shogun-1975", "salem-s-lot-1975", "carrie-1974", "gravity-s-rainbow-1973", "watership-down-1972", "invisible-cities-1972", "fear-and-loathing-in-las-vegas-1971", "the-lathe-of-heaven-1971", "the-bluest-eye-1970", "deliverance-1970", "sophie-s-choice-1979", "tinker-tailor-soldier-spy-1974", "breakfast-of-champions-1973", "the-48-laws-of-power-1998", "the-power-of-now-1997", "alexander-hamilton-2004", "ready-player-one-2011", "the-daily-stoic-2016", "friends-lovers-and-the-big-terrible-thing-2022", "1929-2025", "strangers-2026", "nobody-s-girl-2025", "the-handmaids-tale", "silo", "earthseed", "the-maze-runner", "divergent", "the-passage", "unwind", "legend", "maddaddam", "chaos-walking", "the-broken-earth", "station-eleven-2014", "never-let-me-go-2005", "swan-song-1987", "battle-royale-1999", "the-dog-stars-2012", "the-long-walk-1979", "the-running-man-1982", "the-girl-with-all-the-gifts-2014", "i-who-have-never-known-men-1995", "one-second-after-2009", "klara-and-the-sun-2021", "the-memory-police-1994", "tender-is-the-flesh-2017", "chain-gang-all-stars-2023", "the-children-of-men-1992", "the-night-we-met-2026", "the-midnight-train-2026", "kiss-slay-replay-2026", "release-me-2026", "heartstopper-volume-six-2026", "london-falling-2026", "ain-t-nobody-s-fool-2026", "angel-down-2025", "there-is-no-place-for-us-2025", "we-the-people-2025", "things-in-nature-merely-grow-2025", "pride-and-pleasure-2025", "the-end-of-everything-2026", "the-disappearers-2026", "the-things-we-never-say-2026", "john-of-john-2026", "taiwan-travelogue-2024", "paradiso-17-2026", "huna-2026", "the-finest-hotel-in-kabul-2025", "mother-mary-comes-to-me-2025", "empire-of-ai-2025", "we-do-not-part-2025", "a-guardian-and-a-thief-2025", "kin-2026", "catch-the-devil-2026", "american-hagwon-2026", "whale-harbor-2026", "cool-machine-2026", "exit-party-2026", "partita-2026", "alexander-god-king-man-2026", "the-infinity-machine-2026", "the-age-of-alchemy-2026", "john-doe-chinaman-2025", "a-marriage-at-sea-2025", "endling-2025", "gliff-2025", "the-everlasting-2025", "the-buffalo-hunter-hunter-2025", "death-of-the-author-2025", "the-raven-scholar-2025", "shroud-2025", "the-devils-2025", "once-was-willem-2025", "when-there-are-wolves-again-2025", "the-river-has-roots-2025", "king-sorrow-2025", "the-big-empty-2025", "murderland-2025", "the-death-of-us-2025", "bat-eater-and-other-names-for-cora-zeng-2025", "the-black-wolf-2025", "twelve-months-2026", "operation-bounce-house-2026", "king-of-ashes-2025", "don-t-let-him-in-2025", "all-the-blues-in-the-sky-2025", "peculiar-stars-2026", "vine-of-hearts-2026", "a-hymn-to-life-2026", "hollywood-ending-2026", "fruit-fly-2026", "big-little-truths-2026", "this-book-made-me-think-of-you-2026", "we-burned-so-bright-2026", "the-sixth-faction-2026", "in-her-own-league-2026", "this-kingdom-will-not-kill-me-2026", "the-book-witch-2026", "protocols-2026", "blockers-2026", "beneath-a-midnight-moon-2026", "the-fall-of-the-crowned-king-2026", "flesh-2025", "heart-lamp-2025", "the-true-true-story-of-raja-the-gullible-2025", "one-day-everyone-will-have-always-been-against-this-2025", "the-safekeep-2024", "the-story-of-a-heart-2024", "the-thinking-machine-2025", "wild-dark-shore-2025", "bury-our-bones-in-the-midnight-soil-2025", "not-quite-dead-yet-2025", "the-compound-2025", "witchcraft-for-wayward-girls-2025", "alchemised-2025", "the-house-of-my-mother-2025", "how-to-kill-a-witch-2025", "fake-skating-2025", "shadow-of-the-leviathan", "a-court-of-thorns-and-roses", "moonfall", "whistler-2026", "dolly-all-the-time-2026", "land-2026", "grim-tidings-2026", "daughters-of-the-sun-and-moon-2026", "trust-fall-2026", "the-wretched-divine-2026", "bad-words-2026", "dangerous-impulses-2026"],
   "C": ["the-lord-of-the-rings", "how-to-win-friends-and-influence-people-1936", "man-s-search-for-meaning-1946", "endurance-1959", "night-1956", "think-and-grow-rich-1937", "dune-1965", "the-hobbit-1937", "dracula-2026", "pride-and-prejudice-1813", "jane-eyre-1847", "wuthering-heights-1847", "frankenstein-1818", "moby-dick-1851", "great-expectations-1861", "les-miserables-1862", "the-count-of-monte-cristo-1844", "little-women-1868", "crime-and-punishment-1866", "anna-karenina-1877", "the-picture-of-dorian-gray-1890", "the-great-gatsby-1925", "to-kill-a-mockingbird-1960", "1984-1949", "animal-farm-1945", "brave-new-world-1932", "of-mice-and-men-1937", "east-of-eden-1952", "fahrenheit-451-1953", "the-catcher-in-the-rye-1951", "lord-of-the-flies-1954", "catch-22-1961", "slaughterhouse-five-1969", "one-hundred-years-of-solitude-1967", "rebecca-1938", "the-diary-of-a-young-girl-1947", "meditations-180", "in-cold-blood-1966", "silent-spring-1962", "a-clockwork-orange-1962", "we-1924", "the-man-in-the-high-castle-1962", "do-androids-dream-of-electric-sheep-1968", "a-canticle-for-leibowitz-1959", "i-am-legend-1954", "the-day-of-the-triffids-1951", "earth-abides-1949", "alas-babylon-1959"],
-  "N": ["the-poison-daughter-2026", "the-lion-and-the-deathless-dark-2026", "whistler-2026", "dolly-all-the-time-2026", "a-trade-of-blood-2026", "tempting-venom-2026", "land-2026", "grim-tidings-2026", "daughters-of-the-sun-and-moon-2026", "the-secrets-we-hide-2026", "moonfall", "the-stonewater-kingdom", "dearly-beloathed", "dungeon-crawler-carl-2", "threshing-day-2026", "in-the-shadow-of-eight-2026", "hollow-bones-2026", "the-washwoman-at-the-rivers-end-2026", "dead-beat-2026", "the-pirate-queen-2026", "into-the-fading-twilight-2026", "sunlight-finds-you-2026", "trust-fall-2026", "under-the-iron-sky-2026", "the-wretched-divine-2026", "bad-words-2026", "the-last-king-of-faerie-2026", "dangerous-impulses-2026", "defy-the-dusk-2026", "victorious-2026"]
+  "N": ["a-court-of-thorns-and-roses-cur", "peculiar-stars-2026", "heartstopper-volume-six-2026", "threshing-day-2026", "in-the-shadow-of-eight-2026", "the-poison-daughter-2026", "shadow-of-the-leviathan-cur", "hollow-bones-2026", "the-washwoman-at-the-rivers-end-2026", "dearly-beloathed", "vine-of-hearts-2026", "tempting-venom-2026", "the-lion-and-the-deathless-dark-2026", "dead-beat-2026", "the-pirate-queen-2026", "the-stonewater-kingdom", "whale-harbor-2026", "under-the-iron-sky-2026", "beneath-a-midnight-moon-2026", "the-fall-of-the-crowned-king-2026", "protocols-2026", "victorious-2026", "defy-the-dusk-2026", "the-secrets-we-hide-2026", "into-the-fading-twilight-2026", "blockers-2026", "the-last-king-of-faerie-2026", "sunlight-finds-you-2026", "american-hagwon-2026", "cool-machine-2026"]
  }
 }
